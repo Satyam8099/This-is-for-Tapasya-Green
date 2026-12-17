@@ -2,7 +2,7 @@ import { PRODUCT_DETAILS as _PRODUCT_DETAILS, CATEGORIES as _CATEGORIES, FEATURE
 
 export const IMAGES = {
   machinery_1:
-    "https://images.unsplash.com/photo-1513828583688-c52646db42da?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHw0fHxzdGFpbmxlc3MlMjBzdGVlbCUyMGluZHVzdHJpYWwlMjBtYWNoaW5lcnl8ZW58MHx8fHwxNzg0MTIxMTE3fDA&ixlib=rb-4.1.0&q=85",
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Industrial%20Facility%20Exterior%20Without%20Signboard.png",
   machinery_2:
     "https://images.unsplash.com/photo-1513828646384-e4d8ec30d2bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxzdGFpbmxlc3MlMjBzdGVlbCUyMGluZHVzdHJpYWwlMjBtYWNoaW5lcnl8ZW58MHx8fHwxNzg0MTIxMTE3fDA&ixlib=rb-4.1.0&q=85",
   machinery_3:
