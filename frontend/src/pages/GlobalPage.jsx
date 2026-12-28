@@ -7,11 +7,11 @@ import { IMAGES } from "@/lib/site-data";
 
 const REGIONS = [
   { region: "South Asia", countries: ["India (HQ)", "Bangladesh", "Sri Lanka", "Nepal"] },
-  { region: "Middle East", countries: ["UAE", "Saudi Arabia", "Oman", "Jordan"] },
-  { region: "Africa", countries: ["Kenya", "Nigeria", "Egypt", "South Africa", "Morocco"] },
-  { region: "South East Asia", countries: ["Vietnam", "Indonesia", "Malaysia", "Philippines", "Thailand"] },
-  { region: "Europe", countries: ["Germany", "Turkey", "Poland", "Spain"] },
-  { region: "Americas", countries: ["Brazil", "Mexico", "Colombia"] },
+  { region: "Middle East", countries: ["UAE", "Saudi Arabia", "Oman", "Jordan", "Ymen", "Iran", "Turkey"] },
+  { region: "Africa", countries: ["Kenya", "Nigeria", "Egypt", "South Africa", "Morocco", "Algeria", "Ethiopia"] },
+  { region: "South East Asia", countries: ["Vietnam", "Indonesia", "Malaysia", "Philippines", "Thailand", "Bhutan", "Russia"] },
+  //{ region: "Europe", countries: ["Germany", "Turkey", "Poland", "Spain"] },
+  { region: "America", countries: ["Brazil", "Mexico", "Colombia", "Canada"] },
 ];
 
 const PROJECTS = [
@@ -111,7 +111,7 @@ export default function GlobalPage() {
       <Section dark index={6} kicker="Global Service & Support" title="Support that follows the machine." testid="section-global-service">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
           <div>
-            <img src={IMAGES.plant_1} alt="" className="w-full aspect-[4/3] object-cover border border-white/15 opacity-90" />
+            <img src={IMAGES.global} alt="" className="w-full aspect-[4/3] object-cover border border-white/15 opacity-90" />
           </div>
           <ul className="space-y-4">
             {[

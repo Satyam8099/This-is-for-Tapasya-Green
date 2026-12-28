@@ -65,7 +65,7 @@ export default function Capabilities() {
 
           {/* sticky image reveal */}
           <div className="lg:col-span-5">
-            <div className="lg:sticky lg:top-28 aspect-[4/5] w-full overflow-hidden bg-background border border-black/10">
+            <div className="lg:sticky lg:top-28 aspect-[3/2] w-full overflow-hidden bg-background border border-black/10">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={active}
