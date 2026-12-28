@@ -1,6 +1,12 @@
 import axios from "axios";
 
-const baseURL = `${process.env.REACT_APP_BACKEND_URL}/api` || 'https://this-is-for-tapasya-green.onrender.com/api';
+const apiOrigin = (
+  process.env.REACT_APP_BACKEND_URL ||
+  process.env.REACT_APP_API_URL ||
+  "https://this-is-for-tapasya-green.onrender.com"
+).replace(/\/+$/, "");
+
+const baseURL = apiOrigin.endsWith("/api") ? apiOrigin : `${apiOrigin}/api`;
 
 const api = axios.create({ baseURL });
 
