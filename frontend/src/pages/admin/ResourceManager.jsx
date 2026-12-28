@@ -304,7 +304,10 @@ export default function ResourceManager({
         delete payload.id;
         delete payload._id;
       }
-      await api.put(adminEndpoint, payload);
+      const res = await api.put(adminEndpoint, payload);
+      if (res?.data?.id) {
+        setCurrent((prev) => (prev ? { ...prev, id: res.data.id } : prev));
+      }
       setMsg({ text: "Saved", error: false });
       await load();
       refreshSiteData();

@@ -17,10 +17,16 @@ export function resolveMedia(keyOrUrl) {
   return resolveAssetUrl(keyOrUrl);
 }
 
-function normalizeDownloads(prod) {
+function normalizeDownloads(prod, fromApi) {
   const staticFallback = STATIC_PRODUCT_DETAILS[prod.slug]?.downloads || [];
-  const rawDownloads = Array.isArray(prod.downloads) && prod.downloads.length > 0 ? prod.downloads : staticFallback;
+  const hasExplicitDownloads = fromApi && Array.isArray(prod.downloads);
+  const rawDownloads = hasExplicitDownloads
+    ? prod.downloads
+    : Array.isArray(prod.downloads) && prod.downloads.length > 0
+      ? prod.downloads
+      : staticFallback;
   const dsUrl = resolveAssetUrl(prod.datasheet || "");
+  const hasDatasheetField = fromApi && Object.prototype.hasOwnProperty.call(prod, "datasheet");
 
   let foundDatasheet = false;
   const next = rawDownloads.map((d) => {
@@ -36,6 +42,11 @@ function normalizeDownloads(prod) {
           href: dsUrl,
           filename: d.filename || `${prod.slug}-datasheet.pdf`,
         };
+      }
+      // If admin explicitly cleared datasheet on this product, remove the old auto-seeded href
+      if (hasDatasheetField && !dsUrl) {
+        const { href, ...rest } = d;
+        return { ...rest, size: prod.datasheetSize || "" };
       }
       return d.href ? { ...d, href: resolveAssetUrl(d.href) } : d;
     }
@@ -54,36 +65,42 @@ function normalizeDownloads(prod) {
   return next;
 }
 
-function normalizeProduct(prod, categoryNameMap) {
-  const fallback = STATIC_PRODUCT_DETAILS[prod.slug] || {};
-  const catName = prod.categoryName || categoryNameMap[prod.category] || fallback.categoryName || prod.category || "";
+function pickArray(prod, key, fallback, fromApi) {
+  if (fromApi && Array.isArray(prod[key])) return prod[key];
+  if (Array.isArray(prod[key]) && prod[key].length > 0) return prod[key];
+  return Array.isArray(fallback[key]) ? fallback[key] : [];
+}
 
-  const rawGallery = Array.isArray(prod.gallery)
-    ? prod.gallery
-    : fallback.gallery || [];
+function normalizeProduct(prod, categoryNameMap, fromApi) {
+  const fallback = fromApi ? {} : STATIC_PRODUCT_DETAILS[prod.slug] || {};
+  const catName = prod.categoryName || categoryNameMap[prod.category] || STATIC_PRODUCT_DETAILS[prod.slug]?.categoryName || prod.category || "";
 
   const models =
-    prod.models && Array.isArray(prod.models.headers) && Array.isArray(prod.models.rows) && prod.models.rows.length > 0
+    prod.models && Array.isArray(prod.models.headers) && Array.isArray(prod.models.rows)
       ? prod.models
-      : fallback.models || { headers: [], rows: [] };
+      : fallback.models && Array.isArray(fallback.models.headers) && Array.isArray(fallback.models.rows)
+        ? fallback.models
+        : { headers: [], rows: [] };
 
   return {
     ...fallback,
     ...prod,
     categoryName: catName,
-    hero: prod.hero || fallback.hero || "",
-    gallery: rawGallery.length > 0 ? rawGallery : fallback.gallery || [],
-    quickSpecs: Array.isArray(prod.quickSpecs) && prod.quickSpecs.length > 0 ? prod.quickSpecs : fallback.quickSpecs || [],
-    keyFeatures: Array.isArray(prod.keyFeatures) && prod.keyFeatures.length > 0 ? prod.keyFeatures : fallback.keyFeatures || [],
-    techSpecs: Array.isArray(prod.techSpecs) && prod.techSpecs.length > 0 ? prod.techSpecs : fallback.techSpecs || [],
+    hero: prod.hero ?? fallback.hero ?? "",
+    hero1: prod.hero1 ?? fallback.hero1 ?? "",
+    motion: prod.motion ?? fallback.motion ?? "",
+    gallery: pickArray(prod, "gallery", fallback, fromApi),
+    quickSpecs: pickArray(prod, "quickSpecs", fallback, fromApi),
+    keyFeatures: pickArray(prod, "keyFeatures", fallback, fromApi),
+    techSpecs: pickArray(prod, "techSpecs", fallback, fromApi),
     models,
-    applications: Array.isArray(prod.applications) && prod.applications.length > 0 ? prod.applications : fallback.applications || [],
-    howItWorks: Array.isArray(prod.howItWorks) && prod.howItWorks.length > 0 ? prod.howItWorks : fallback.howItWorks || [],
-    compliance: Array.isArray(prod.compliance) && prod.compliance.length > 0 ? prod.compliance : fallback.compliance || [],
-    integration: Array.isArray(prod.integration) && prod.integration.length > 0 ? prod.integration : fallback.integration || [],
-    customisation: Array.isArray(prod.customisation) && prod.customisation.length > 0 ? prod.customisation : fallback.customisation || [],
-    faq: Array.isArray(prod.faq) && prod.faq.length > 0 ? prod.faq : fallback.faq || [],
-    downloads: normalizeDownloads(prod),
+    applications: pickArray(prod, "applications", fallback, fromApi),
+    howItWorks: pickArray(prod, "howItWorks", fallback, fromApi),
+    compliance: pickArray(prod, "compliance", fallback, fromApi),
+    integration: pickArray(prod, "integration", fallback, fromApi),
+    customisation: pickArray(prod, "customisation", fallback, fromApi),
+    faq: pickArray(prod, "faq", fallback, fromApi),
+    downloads: normalizeDownloads(prod, fromApi),
     related: Array.isArray(prod.related) ? prod.related : fallback.related || [],
   };
 }
@@ -101,19 +118,18 @@ function buildCategories(apiCategories, productList) {
 
 function buildFeaturedProducts(productList, fromApi) {
   if (!fromApi) return STATIC_FEATURED_PRODUCTS;
-  const featured = productList
+  return productList
     .filter((p) => p.featured)
-    .sort((a, b) => (a.featuredOrder ?? 999) - (b.featuredOrder ?? 999));
-  if (featured.length === 0) return STATIC_FEATURED_PRODUCTS;
-  return featured.map((p) => ({
-    slug: p.slug,
-    name: p.name,
-    tag: p.categoryName || p.tag || "",
-    img: p.hero,
-    to: `/product/${p.slug}`,
-    span: p.span || "md:col-span-4",
-    feature: Boolean(p.feature),
-  }));
+    .sort((a, b) => (a.featuredOrder ?? 999) - (b.featuredOrder ?? 999))
+    .map((p) => ({
+      slug: p.slug,
+      name: p.name,
+      tag: p.categoryName || p.tag || "",
+      img: p.hero,
+      to: `/product/${p.slug}`,
+      span: p.span || "md:col-span-4",
+      feature: Boolean(p.feature),
+    }));
 }
 
 function mergePages(apiPages) {
@@ -194,9 +210,8 @@ export function SiteDataProvider({ children }) {
         ? payload.products
         : Object.values(STATIC_PRODUCT_DETAILS);
 
-    const products = rawProducts.map((p) => normalizeProduct(p, categoryNameMap));
+    const products = rawProducts.map((p) => normalizeProduct(p, categoryNameMap, fromApi));
 
-    // Attach dynamic related products if none explicitly set
     const productMap = {};
     for (const p of products) {
       productMap[p.slug] = p;

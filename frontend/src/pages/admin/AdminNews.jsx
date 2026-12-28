@@ -28,7 +28,10 @@ export default function AdminNews() {
 
   const save = async () => {
     try {
-      await api.put(adminEndpoint, current);
+      const res = await api.put(adminEndpoint, current);
+      if (res?.data?.id) {
+        setCurrent((prev) => (prev ? { ...prev, id: res.data.id } : prev));
+      }
       setMsg("Saved");
       await load();
       refreshSiteData();

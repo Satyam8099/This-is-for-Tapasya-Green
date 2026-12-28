@@ -58,7 +58,7 @@
       "quickSpecs": [
         {
           "label": "Bowl Volume",
-          "value": "10 – 1200 L"
+          "value": "10 \u2013 1200 L"
         },
         {
           "label": "Discharge",
@@ -83,15 +83,15 @@
       "techSpecs": [
         {
           "k": "Bowl Volume",
-          "v": "10 L – 1200 L"
+          "v": "10 L \u2013 1200 L"
         },
         {
           "k": "Working Volume",
-          "v": "30 – 70 %"
+          "v": "30 \u2013 70 %"
         },
         {
           "k": "Impeller Speed",
-          "v": "50 – 300 rpm"
+          "v": "50 \u2013 300 rpm"
         },
         {
           "k": "Chopper Speed",
@@ -99,11 +99,11 @@
         },
         {
           "k": "Motor (Impeller)",
-          "v": "3 – 75 kW"
+          "v": "3 \u2013 75 kW"
         },
         {
           "k": "Motor (Chopper)",
-          "v": "1.1 – 11 kW"
+          "v": "1.1 \u2013 11 kW"
         },
         {
           "k": "Contact Parts",
@@ -125,25 +125,25 @@
           [
             "HSMG-10",
             "10",
-            "2 – 6",
+            "2 \u2013 6",
             "1.5"
           ],
           [
             "HSMG-150",
             "150",
-            "30 – 90",
+            "30 \u2013 90",
             "11"
           ],
           [
             "HSMG-400",
             "400",
-            "80 – 240",
+            "80 \u2013 240",
             "22"
           ],
           [
             "HSMG-800",
             "800",
-            "160 – 480",
+            "160 \u2013 480",
             "45"
           ]
         ]
@@ -177,7 +177,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -190,7 +190,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -198,7 +198,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -257,7 +257,7 @@
       "category": "granulating",
       "categoryName": "Granulating",
       "name": "High Shear Mixer Granulator - R2T",
-      "tag": "R2T · Lab & Pilot Scale",
+      "tag": "R2T \u00b7 Lab & Pilot Scale",
       "hero": "/products/high-shear-mixer-granulator-r2t/1.jpg",
       "hero1": "/products/high-shear-mixer-granulator-r2t/2.jpg",
       "short": "Compact R2T high-shear mixer granulator for formulation development, scale-up trials and small-batch production.",
@@ -272,7 +272,7 @@
       "quickSpecs": [
         {
           "label": "Bowl Volume",
-          "value": "2 – 25 L"
+          "value": "2 \u2013 25 L"
         },
         {
           "label": "Impeller",
@@ -297,15 +297,15 @@
       "techSpecs": [
         {
           "k": "Bowl Volume",
-          "v": "2 L – 25 L (interchangeable)"
+          "v": "2 L \u2013 25 L (interchangeable)"
         },
         {
           "k": "Working Volume",
-          "v": "30 – 70 %"
+          "v": "30 \u2013 70 %"
         },
         {
           "k": "Impeller Speed",
-          "v": "50 – 500 rpm (VFD)"
+          "v": "50 \u2013 500 rpm (VFD)"
         },
         {
           "k": "Chopper Speed",
@@ -330,22 +330,22 @@
           [
             "R2T-2",
             "2",
-            "0.4 – 1.2"
+            "0.4 \u2013 1.2"
           ],
           [
             "R2T-6",
             "6",
-            "1.2 – 3.6"
+            "1.2 \u2013 3.6"
           ],
           [
             "R2T-10",
             "10",
-            "2 – 6"
+            "2 \u2013 6"
           ],
           [
             "R2T-25",
             "25",
-            "5 – 15"
+            "5 \u2013 15"
           ]
         ]
       },
@@ -378,7 +378,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -391,7 +391,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -399,7 +399,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -471,7 +471,7 @@
       "quickSpecs": [
         {
           "label": "Volume",
-          "value": "25 – 1000 L"
+          "value": "25 \u2013 1000 L"
         },
         {
           "label": "Jacket",
@@ -496,7 +496,7 @@
       "techSpecs": [
         {
           "k": "Working Volume",
-          "v": "25 L – 1000 L"
+          "v": "25 L \u2013 1000 L"
         },
         {
           "k": "Jacket",
@@ -504,11 +504,11 @@
         },
         {
           "k": "Agitator Speed",
-          "v": "20 – 120 rpm (VFD)"
+          "v": "20 \u2013 120 rpm (VFD)"
         },
         {
           "k": "Design Temp",
-          "v": "Up to 95 °C"
+          "v": "Up to 95 \u00b0C"
         },
         {
           "k": "Contact Parts",
@@ -573,7 +573,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -586,7 +586,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -594,7 +594,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -669,11 +669,11 @@
       "quickSpecs": [
         {
           "label": "Batch",
-          "value": "5 – 500 kg"
+          "value": "5 \u2013 500 kg"
         },
         {
           "label": "Inlet Air",
-          "value": "Up to 120 °C"
+          "value": "Up to 120 \u00b0C"
         },
         {
           "label": "Filters",
@@ -694,15 +694,15 @@
       "techSpecs": [
         {
           "k": "Batch Capacity",
-          "v": "5 – 500 kg"
+          "v": "5 \u2013 500 kg"
         },
         {
           "k": "Inlet Air Temperature",
-          "v": "40 – 120 °C"
+          "v": "40 \u2013 120 \u00b0C"
         },
         {
           "k": "Air Volume",
-          "v": "500 – 15 000 m³/hr"
+          "v": "500 \u2013 15 000 m\u00b3/hr"
         },
         {
           "k": "Bag Filter",
@@ -721,31 +721,31 @@
         "headers": [
           "Model",
           "Batch (kg)",
-          "Air (m³/hr)",
+          "Air (m\u00b3/hr)",
           "Heater (kW)"
         ],
         "rows": [
           [
             "FBE-30",
-            "5 – 30",
+            "5 \u2013 30",
             "1 200",
             "24"
           ],
           [
             "FBE-120",
-            "30 – 120",
+            "30 \u2013 120",
             "3 500",
             "60"
           ],
           [
             "FBE-250",
-            "80 – 250",
+            "80 \u2013 250",
             "7 000",
             "120"
           ],
           [
             "FBE-500",
-            "150 – 500",
+            "150 \u2013 500",
             "12 000",
             "180"
           ]
@@ -781,7 +781,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -794,7 +794,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -802,7 +802,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -875,7 +875,7 @@
       "quickSpecs": [
         {
           "label": "Trays",
-          "value": "12 – 192"
+          "value": "12 \u2013 192"
         },
         {
           "label": "Air",
@@ -887,7 +887,7 @@
         },
         {
           "label": "Temp",
-          "value": "Up to 130 °C"
+          "value": "Up to 130 \u00b0C"
         }
       ],
       "keyFeatures": [
@@ -904,11 +904,11 @@
         },
         {
           "k": "Tray Size",
-          "v": "812 × 406 × 32 mm (std.)"
+          "v": "812 \u00d7 406 \u00d7 32 mm (std.)"
         },
         {
           "k": "Operating Temp",
-          "v": "40 – 130 °C"
+          "v": "40 \u2013 130 \u00b0C"
         },
         {
           "k": "Heating",
@@ -978,7 +978,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -991,7 +991,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -999,7 +999,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -1056,7 +1056,7 @@
       "category": "drying",
       "categoryName": "Drying",
       "name": "Roto Cone Vacuum Dryer",
-      "tag": "RCVD · Low-Temperature Drying",
+      "tag": "RCVD \u00b7 Low-Temperature Drying",
       "hero": "/products/roto-cone-vacuum-dryer/1.jpg",
       "hero1": "/products/roto-cone-vacuum-dryer/2.jpg",
       "short": "Rotating double-cone vacuum dryer for gentle, low-temperature drying of heat-sensitive APIs with solvent recovery.",
@@ -1071,7 +1071,7 @@
       "quickSpecs": [
         {
           "label": "Volume",
-          "value": "50 – 4000 L"
+          "value": "50 \u2013 4000 L"
         },
         {
           "label": "Vacuum",
@@ -1079,7 +1079,7 @@
         },
         {
           "label": "Temp",
-          "value": "40 – 90 °C"
+          "value": "40 \u2013 90 \u00b0C"
         },
         {
           "label": "Recovery",
@@ -1096,7 +1096,7 @@
       "techSpecs": [
         {
           "k": "Volume",
-          "v": "50 – 4000 L"
+          "v": "50 \u2013 4000 L"
         },
         {
           "k": "Vacuum",
@@ -1108,7 +1108,7 @@
         },
         {
           "k": "Rotation",
-          "v": "2 – 8 rpm (VFD)"
+          "v": "2 \u2013 8 rpm (VFD)"
         },
         {
           "k": "Contact Parts",
@@ -1168,7 +1168,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -1181,7 +1181,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -1189,7 +1189,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -1261,11 +1261,11 @@
       "quickSpecs": [
         {
           "label": "Screen",
-          "value": "0.2 – 20 mm"
+          "value": "0.2 \u2013 20 mm"
         },
         {
           "label": "Speed",
-          "value": "500 – 3000 rpm"
+          "value": "500 \u2013 3000 rpm"
         },
         {
           "label": "Output",
@@ -1273,7 +1273,7 @@
         },
         {
           "label": "Motor",
-          "value": "3 – 15 HP"
+          "value": "3 \u2013 15 HP"
         }
       ],
       "keyFeatures": [
@@ -1286,11 +1286,11 @@
       "techSpecs": [
         {
           "k": "Screen Range",
-          "v": "0.2 – 20 mm"
+          "v": "0.2 \u2013 20 mm"
         },
         {
           "k": "Speed",
-          "v": "500 – 3000 rpm"
+          "v": "500 \u2013 3000 rpm"
         },
         {
           "k": "Output",
@@ -1298,7 +1298,7 @@
         },
         {
           "k": "Motor",
-          "v": "3 – 15 HP"
+          "v": "3 \u2013 15 HP"
         },
         {
           "k": "Contact Parts",
@@ -1315,17 +1315,17 @@
           [
             "TCM-3",
             "3",
-            "50 – 150"
+            "50 \u2013 150"
           ],
           [
             "TCM-7.5",
             "7.5",
-            "200 – 500"
+            "200 \u2013 500"
           ],
           [
             "TCM-15",
             "15",
-            "500 – 1000"
+            "500 \u2013 1000"
           ]
         ]
       },
@@ -1359,7 +1359,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -1372,7 +1372,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -1380,7 +1380,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -1450,11 +1450,11 @@
       "quickSpecs": [
         {
           "label": "Screen",
-          "value": "0.3 – 10 mm"
+          "value": "0.3 \u2013 10 mm"
         },
         {
           "label": "Speed",
-          "value": "1000 – 3000 rpm"
+          "value": "1000 \u2013 3000 rpm"
         },
         {
           "label": "Layout",
@@ -1475,15 +1475,15 @@
       "techSpecs": [
         {
           "k": "Screen Range",
-          "v": "0.3 – 10 mm"
+          "v": "0.3 \u2013 10 mm"
         },
         {
           "k": "Speed",
-          "v": "1000 – 3000 rpm (VFD)"
+          "v": "1000 \u2013 3000 rpm (VFD)"
         },
         {
           "k": "Motor",
-          "v": "2.2 – 11 kW"
+          "v": "2.2 \u2013 11 kW"
         },
         {
           "k": "Contact Parts",
@@ -1500,17 +1500,17 @@
           [
             "UDCM-100",
             "2.2",
-            "100 – 300"
+            "100 \u2013 300"
           ],
           [
             "UDCM-300",
             "5.5",
-            "300 – 700"
+            "300 \u2013 700"
           ],
           [
             "UDCM-600",
             "11",
-            "600 – 1200"
+            "600 \u2013 1200"
           ]
         ]
       },
@@ -1542,7 +1542,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -1555,7 +1555,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -1563,7 +1563,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -1634,7 +1634,7 @@
       "quickSpecs": [
         {
           "label": "Motor",
-          "value": "3 – 7.5 HP"
+          "value": "3 \u2013 7.5 HP"
         },
         {
           "label": "Speed",
@@ -1642,11 +1642,11 @@
         },
         {
           "label": "Screen",
-          "value": "0.5 – 25 mm"
+          "value": "0.5 \u2013 25 mm"
         },
         {
           "label": "Output",
-          "value": "25 – 250 kg/hr"
+          "value": "25 \u2013 250 kg/hr"
         }
       ],
       "keyFeatures": [
@@ -1667,11 +1667,11 @@
         },
         {
           "k": "Screen Range",
-          "v": "0.5 – 25 mm"
+          "v": "0.5 \u2013 25 mm"
         },
         {
           "k": "Output",
-          "v": "25 – 250 kg / hr"
+          "v": "25 \u2013 250 kg / hr"
         },
         {
           "k": "Contact Parts",
@@ -1688,17 +1688,17 @@
           [
             "MM-3",
             "3",
-            "25 – 80"
+            "25 \u2013 80"
           ],
           [
             "MM-5",
             "5",
-            "80 – 150"
+            "80 \u2013 150"
           ],
           [
             "MM-7.5",
             "7.5",
-            "150 – 250"
+            "150 \u2013 250"
           ]
         ]
       },
@@ -1731,7 +1731,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -1744,7 +1744,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -1752,7 +1752,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -1823,7 +1823,7 @@
       "quickSpecs": [
         {
           "label": "Motor",
-          "value": "3 – 7.5 HP"
+          "value": "3 \u2013 7.5 HP"
         },
         {
           "label": "Sifter",
@@ -1831,7 +1831,7 @@
         },
         {
           "label": "Screen",
-          "value": "0.5 – 25 mm"
+          "value": "0.5 \u2013 25 mm"
         },
         {
           "label": "Layout",
@@ -1856,11 +1856,11 @@
         },
         {
           "k": "Screen Range",
-          "v": "0.5 – 25 mm"
+          "v": "0.5 \u2013 25 mm"
         },
         {
           "k": "Output",
-          "v": "25 – 250 kg / hr"
+          "v": "25 \u2013 250 kg / hr"
         },
         {
           "k": "Contact Parts",
@@ -1877,17 +1877,17 @@
           [
             "SCM-3",
             "3",
-            "25 – 80"
+            "25 \u2013 80"
           ],
           [
             "SCM-5",
             "5",
-            "80 – 150"
+            "80 \u2013 150"
           ],
           [
             "SCM-7.5",
             "7.5",
-            "150 – 250"
+            "150 \u2013 250"
           ]
         ]
       },
@@ -1920,7 +1920,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -1933,7 +1933,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -1941,7 +1941,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -2014,15 +2014,15 @@
       "quickSpecs": [
         {
           "label": "Sieve Range",
-          "value": "0.5 – 6 mm"
+          "value": "0.5 \u2013 6 mm"
         },
         {
           "label": "Output",
-          "value": "10 – 250 kg/hr"
+          "value": "10 \u2013 250 kg/hr"
         },
         {
           "label": "Rotor",
-          "value": "± 90° oscillation"
+          "value": "\u00b1 90\u00b0 oscillation"
         },
         {
           "label": "Motor",
@@ -2039,19 +2039,19 @@
       "techSpecs": [
         {
           "k": "Sieve Size",
-          "v": "0.5 – 6 mm"
+          "v": "0.5 \u2013 6 mm"
         },
         {
           "k": "Rotor Angle",
-          "v": "± 90°"
+          "v": "\u00b1 90\u00b0"
         },
         {
           "k": "Output",
-          "v": "10 – 250 kg / hr"
+          "v": "10 \u2013 250 kg / hr"
         },
         {
           "k": "Motor",
-          "v": "1.1 – 2.2 kW"
+          "v": "1.1 \u2013 2.2 kW"
         },
         {
           "k": "Contact Parts",
@@ -2067,18 +2067,18 @@
         "rows": [
           [
             "OG-100",
-            "0.5 – 4",
-            "50 – 100"
+            "0.5 \u2013 4",
+            "50 \u2013 100"
           ],
           [
             "OG-200",
-            "0.5 – 6",
-            "100 – 200"
+            "0.5 \u2013 6",
+            "100 \u2013 200"
           ],
           [
             "OG-300",
-            "1 – 6",
-            "150 – 250"
+            "1 \u2013 6",
+            "150 \u2013 250"
           ]
         ]
       },
@@ -2111,7 +2111,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -2124,7 +2124,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -2132,7 +2132,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -2206,11 +2206,11 @@
       "quickSpecs": [
         {
           "label": "Decks",
-          "value": "1 – 3"
+          "value": "1 \u2013 3"
         },
         {
           "label": "Diameter",
-          "value": "600 – 1500 mm"
+          "value": "600 \u2013 1500 mm"
         },
         {
           "label": "Mesh",
@@ -2218,7 +2218,7 @@
         },
         {
           "label": "Output",
-          "value": "20 – 500 kg/hr"
+          "value": "20 \u2013 500 kg/hr"
         }
       ],
       "keyFeatures": [
@@ -2235,15 +2235,15 @@
         },
         {
           "k": "Decks",
-          "v": "1 – 3"
+          "v": "1 \u2013 3"
         },
         {
           "k": "Mesh Range",
-          "v": "10 – 400 mesh"
+          "v": "10 \u2013 400 mesh"
         },
         {
           "k": "Motor",
-          "v": "0.25 – 1.5 kW vibratory"
+          "v": "0.25 \u2013 1.5 kW vibratory"
         },
         {
           "k": "Contact Parts",
@@ -2260,22 +2260,22 @@
           [
             "VS-600",
             "600",
-            "1 – 2"
+            "1 \u2013 2"
           ],
           [
             "VS-900",
             "900",
-            "1 – 3"
+            "1 \u2013 3"
           ],
           [
             "VS-1200",
             "1200",
-            "1 – 3"
+            "1 \u2013 3"
           ],
           [
             "VS-1500",
             "1500",
-            "1 – 3"
+            "1 \u2013 3"
           ]
         ]
       },
@@ -2309,7 +2309,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -2322,7 +2322,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -2330,7 +2330,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -2429,11 +2429,11 @@
         },
         {
           "k": "Rotor Speed",
-          "v": "60 – 180 rpm"
+          "v": "60 \u2013 180 rpm"
         },
         {
           "k": "Motor",
-          "v": "1.5 – 7.5 kW"
+          "v": "1.5 \u2013 7.5 kW"
         },
         {
           "k": "Contact Parts",
@@ -2455,12 +2455,12 @@
           [
             "DL-400",
             "3.7",
-            "300 – 900"
+            "300 \u2013 900"
           ],
           [
             "DL-600",
             "7.5",
-            "900 – 2000"
+            "900 \u2013 2000"
           ]
         ]
       },
@@ -2493,7 +2493,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -2506,7 +2506,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -2514,7 +2514,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -2587,7 +2587,7 @@
       "quickSpecs": [
         {
           "label": "Capacity",
-          "value": "25 – 2000 L"
+          "value": "25 \u2013 2000 L"
         },
         {
           "label": "Fill",
@@ -2595,7 +2595,7 @@
         },
         {
           "label": "Speed",
-          "value": "12 – 24 rpm"
+          "value": "12 \u2013 24 rpm"
         },
         {
           "label": "Intensifier",
@@ -2611,15 +2611,15 @@
       "techSpecs": [
         {
           "k": "Capacity",
-          "v": "25 – 2000 L"
+          "v": "25 \u2013 2000 L"
         },
         {
           "k": "Speed",
-          "v": "12 – 24 rpm"
+          "v": "12 \u2013 24 rpm"
         },
         {
           "k": "Motor",
-          "v": "1.5 – 11 kW"
+          "v": "1.5 \u2013 11 kW"
         },
         {
           "k": "Contact Parts",
@@ -2679,7 +2679,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -2692,7 +2692,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -2700,7 +2700,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -2773,11 +2773,11 @@
       "quickSpecs": [
         {
           "label": "Container",
-          "value": "25 – 3000 L"
+          "value": "25 \u2013 3000 L"
         },
         {
           "label": "Speed",
-          "value": "2 – 20 rpm"
+          "value": "2 \u2013 20 rpm"
         },
         {
           "label": "Load",
@@ -2798,11 +2798,11 @@
       "techSpecs": [
         {
           "k": "Container Range",
-          "v": "25 – 3000 L"
+          "v": "25 \u2013 3000 L"
         },
         {
           "k": "Tumble Speed",
-          "v": "2 – 20 rpm"
+          "v": "2 \u2013 20 rpm"
         },
         {
           "k": "Load / Unload",
@@ -2874,7 +2874,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -2887,7 +2887,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -2895,7 +2895,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -2967,7 +2967,7 @@
       "quickSpecs": [
         {
           "label": "Capacity",
-          "value": "50 – 5000 L"
+          "value": "50 \u2013 5000 L"
         },
         {
           "label": "Fill",
@@ -2975,7 +2975,7 @@
         },
         {
           "label": "Speed",
-          "value": "8 – 15 rpm"
+          "value": "8 \u2013 15 rpm"
         },
         {
           "label": "Discharge",
@@ -2991,7 +2991,7 @@
       "techSpecs": [
         {
           "k": "Working Capacity",
-          "v": "50 – 5000 L"
+          "v": "50 \u2013 5000 L"
         },
         {
           "k": "Fill Volume",
@@ -2999,7 +2999,7 @@
         },
         {
           "k": "Speed",
-          "v": "8 – 15 rpm"
+          "v": "8 \u2013 15 rpm"
         },
         {
           "k": "Contact Parts",
@@ -3058,7 +3058,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -3071,7 +3071,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -3079,7 +3079,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -3152,7 +3152,7 @@
       "quickSpecs": [
         {
           "label": "Capacity",
-          "value": "25 – 5000 L"
+          "value": "25 \u2013 5000 L"
         },
         {
           "label": "Fill",
@@ -3160,7 +3160,7 @@
         },
         {
           "label": "Speed",
-          "value": "6 – 15 rpm"
+          "value": "6 \u2013 15 rpm"
         },
         {
           "label": "Discharge",
@@ -3176,7 +3176,7 @@
       "techSpecs": [
         {
           "k": "Working Capacity",
-          "v": "25 – 5000 L"
+          "v": "25 \u2013 5000 L"
         },
         {
           "k": "Fill Volume",
@@ -3184,7 +3184,7 @@
         },
         {
           "k": "Speed",
-          "v": "6 – 15 rpm (VFD)"
+          "v": "6 \u2013 15 rpm (VFD)"
         },
         {
           "k": "Discharge",
@@ -3254,7 +3254,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -3267,7 +3267,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -3275,7 +3275,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -3347,11 +3347,11 @@
       "quickSpecs": [
         {
           "label": "Capacity",
-          "value": "25 – 10 000 L"
+          "value": "25 \u2013 10 000 L"
         },
         {
           "label": "Cycle",
-          "value": "5 – 15 min"
+          "value": "5 \u2013 15 min"
         },
         {
           "label": "Discharge",
@@ -3371,7 +3371,7 @@
       "techSpecs": [
         {
           "k": "Batch Capacity",
-          "v": "25 L – 10 000 L"
+          "v": "25 L \u2013 10 000 L"
         },
         {
           "k": "Drive",
@@ -3383,7 +3383,7 @@
         },
         {
           "k": "Cycle Time",
-          "v": "5 – 15 minutes"
+          "v": "5 \u2013 15 minutes"
         },
         {
           "k": "Contact Parts",
@@ -3449,7 +3449,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -3462,7 +3462,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -3470,7 +3470,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -3542,11 +3542,11 @@
       "quickSpecs": [
         {
           "label": "Capacity",
-          "value": "50 – 8000 L"
+          "value": "50 \u2013 8000 L"
         },
         {
           "label": "Cycle",
-          "value": "2 – 8 min"
+          "value": "2 \u2013 8 min"
         },
         {
           "label": "Choppers",
@@ -3567,11 +3567,11 @@
       "techSpecs": [
         {
           "k": "Working Capacity",
-          "v": "50 – 8000 L"
+          "v": "50 \u2013 8000 L"
         },
         {
           "k": "Main Drive",
-          "v": "3 – 90 kW"
+          "v": "3 \u2013 90 kW"
         },
         {
           "k": "Chopper",
@@ -3579,7 +3579,7 @@
         },
         {
           "k": "Cycle Time",
-          "v": "2 – 8 minutes"
+          "v": "2 \u2013 8 minutes"
         },
         {
           "k": "Contact Parts",
@@ -3645,7 +3645,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -3658,7 +3658,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -3666,7 +3666,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -3738,7 +3738,7 @@
       "quickSpecs": [
         {
           "label": "Load",
-          "value": "100 – 1500 kg"
+          "value": "100 \u2013 1500 kg"
         },
         {
           "label": "Lift",
@@ -3763,7 +3763,7 @@
       "techSpecs": [
         {
           "k": "Load Capacity",
-          "v": "100 – 1500 kg"
+          "v": "100 \u2013 1500 kg"
         },
         {
           "k": "Lift Height",
@@ -3830,7 +3830,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -3843,7 +3843,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -3851,7 +3851,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -3919,7 +3919,7 @@
       "quickSpecs": [
         {
           "label": "Load",
-          "value": "100 – 800 kg"
+          "value": "100 \u2013 800 kg"
         },
         {
           "label": "Lift",
@@ -3943,7 +3943,7 @@
       "techSpecs": [
         {
           "k": "Load Capacity",
-          "v": "100 – 800 kg"
+          "v": "100 \u2013 800 kg"
         },
         {
           "k": "Lift Height",
@@ -4011,7 +4011,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -4024,7 +4024,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -4032,7 +4032,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -4100,7 +4100,7 @@
       "quickSpecs": [
         {
           "label": "Rate",
-          "value": "50 – 2000 kg/hr"
+          "value": "50 \u2013 2000 kg/hr"
         },
         {
           "label": "Distance",
@@ -4124,7 +4124,7 @@
       "techSpecs": [
         {
           "k": "Transfer Rate",
-          "v": "50 – 2000 kg / hr"
+          "v": "50 \u2013 2000 kg / hr"
         },
         {
           "k": "Distance",
@@ -4184,7 +4184,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -4197,7 +4197,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -4205,7 +4205,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -4273,11 +4273,11 @@
       "quickSpecs": [
         {
           "label": "Volume",
-          "value": "25 – 3000 L"
+          "value": "25 \u2013 3000 L"
         },
         {
           "label": "Cone",
-          "value": "60° / 70°"
+          "value": "60\u00b0 / 70\u00b0"
         },
         {
           "label": "Valve",
@@ -4290,7 +4290,7 @@
       ],
       "keyFeatures": [
         "Closed transfer between dispensary, granulation, blending and compression",
-        "Choice of 60° / 70° cone angle for varied flow characteristics",
+        "Choice of 60\u00b0 / 70\u00b0 cone angle for varied flow characteristics",
         "Compatible with split-butterfly and RTP valves for containment",
         "Blending-rated shells for use inside conta blenders",
         "Recessed lifting lugs and forklift channels"
@@ -4298,11 +4298,11 @@
       "techSpecs": [
         {
           "k": "Volume Range",
-          "v": "25 – 3000 L"
+          "v": "25 \u2013 3000 L"
         },
         {
           "k": "Cone Angle",
-          "v": "60° or 70°"
+          "v": "60\u00b0 or 70\u00b0"
         },
         {
           "k": "Contact Parts",
@@ -4310,7 +4310,7 @@
         },
         {
           "k": "Finish",
-          "v": "Ra ≤ 0.4 µm mirror"
+          "v": "Ra \u2264 0.4 \u00b5m mirror"
         }
       ],
       "models": {
@@ -4323,22 +4323,22 @@
           [
             "IBC-100",
             "100",
-            "60°"
+            "60\u00b0"
           ],
           [
             "IBC-500",
             "500",
-            "60°"
+            "60\u00b0"
           ],
           [
             "IBC-1500",
             "1500",
-            "70°"
+            "70\u00b0"
           ],
           [
             "IBC-3000",
             "3000",
-            "70°"
+            "70\u00b0"
           ]
         ]
       },
@@ -4371,7 +4371,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -4384,7 +4384,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -4392,7 +4392,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -4464,7 +4464,7 @@
         },
         {
           "label": "Accuracy",
-          "value": "± 0.1 %"
+          "value": "\u00b1 0.1 %"
         },
         {
           "label": "Display",
@@ -4476,7 +4476,7 @@
         }
       ],
       "keyFeatures": [
-        "Weigh while you move — eliminates separate floor-scale trips",
+        "Weigh while you move \u2014 eliminates separate floor-scale trips",
         "Stainless-steel load cells with IP67 protection",
         "Tare, accumulation and piece-count functions",
         "Printer and bar-code options for batch records",
@@ -4489,7 +4489,7 @@
         },
         {
           "k": "Accuracy",
-          "v": "± 0.1 % of applied load"
+          "v": "\u00b1 0.1 % of applied load"
         },
         {
           "k": "Fork Length",
@@ -4545,7 +4545,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -4558,7 +4558,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -4566,7 +4566,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -4638,7 +4638,7 @@
         },
         {
           "label": "Cycle",
-          "value": "15 – 45 min"
+          "value": "15 \u2013 45 min"
         },
         {
           "label": "Drying",
@@ -4650,7 +4650,7 @@
         }
       ],
       "keyFeatures": [
-        "Rotating spray nozzles with 360° coverage of interior and exterior",
+        "Rotating spray nozzles with 360\u00b0 coverage of interior and exterior",
         "Validated wash recipes: pre-rinse, detergent, final rinse, dry",
         "Pass-through design maintains clean / dirty side separation",
         "Water recirculation and dosing for reduced utility consumption",
@@ -4663,11 +4663,11 @@
         },
         {
           "k": "Wash Pressure",
-          "v": "2 – 6 bar"
+          "v": "2 \u2013 6 bar"
         },
         {
           "k": "Drying",
-          "v": "HEPA-filtered hot air, 60 – 90 °C"
+          "v": "HEPA-filtered hot air, 60 \u2013 90 \u00b0C"
         },
         {
           "k": "Control",
@@ -4688,17 +4688,17 @@
           [
             "BWS-500",
             "500",
-            "15 – 25"
+            "15 \u2013 25"
           ],
           [
             "BWS-1500",
             "1500",
-            "20 – 35"
+            "20 \u2013 35"
           ],
           [
             "BWS-3000",
             "3000",
-            "25 – 45"
+            "25 \u2013 45"
           ]
         ]
       },
@@ -4731,7 +4731,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -4744,7 +4744,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -4752,7 +4752,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -4802,7 +4802,8 @@
         "title": "Bin Wash System | Prochem Tapasya",
         "description": "Automatic bin wash system for validated cleaning and drying of IBCs, bins, drums and process containers.",
         "keywords": ""
-      }
+      },
+      "motion": "plant_3"
     },
     {
       "slug": "cip-wip-skid",
@@ -4820,11 +4821,11 @@
       "quickSpecs": [
         {
           "label": "Tanks",
-          "value": "1 – 3"
+          "value": "1 \u2013 3"
         },
         {
           "label": "Flow",
-          "value": "5 – 30 m³/hr"
+          "value": "5 \u2013 30 m\u00b3/hr"
         },
         {
           "label": "Heating",
@@ -4845,15 +4846,15 @@
       "techSpecs": [
         {
           "k": "Tank Volume",
-          "v": "200 – 2000 L per tank"
+          "v": "200 \u2013 2000 L per tank"
         },
         {
           "k": "Flow Rate",
-          "v": "5 – 30 m³ / hr"
+          "v": "5 \u2013 30 m\u00b3 / hr"
         },
         {
           "k": "Temperature",
-          "v": "Up to 85 °C"
+          "v": "Up to 85 \u00b0C"
         },
         {
           "k": "Instrumentation",
@@ -4868,23 +4869,23 @@
         "headers": [
           "Model",
           "Tanks",
-          "Flow (m³/hr)"
+          "Flow (m\u00b3/hr)"
         ],
         "rows": [
           [
             "CIP-1",
             "1",
-            "5 – 10"
+            "5 \u2013 10"
           ],
           [
             "CIP-2",
             "2",
-            "10 – 20"
+            "10 \u2013 20"
           ],
           [
             "CIP-3",
             "3",
-            "20 – 30"
+            "20 \u2013 30"
           ]
         ]
       },
@@ -4918,7 +4919,7 @@
       ],
       "compliance": [
         "cGMP construction with SS 316 / 316L product-contact parts",
-        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "Ra \u2264 0.4 \u00b5m on contact surfaces, Ra \u2264 0.8 \u00b5m on non-contact",
         "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
         "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
         "ATEX / hazardous-area variants available on request"
@@ -4931,7 +4932,7 @@
       ],
       "customisation": [
         "Working volume tailored to batch size and scale-up ratio",
-        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Contact-parts finish (Ra \u2264 0.4 / 0.6 \u00b5m) and passivation",
         "Explosion-proof motors and IECEx / ATEX instrumentation",
         "Data historian, MES / batch record integration",
         "Skid-mounted, split-execution or fully-piped layouts"
@@ -4939,7 +4940,7 @@
       "faq": [
         {
           "q": "What is the typical lead time?",
-          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+          "a": "Standard lead time is 12\u201320 weeks depending on batch size, options, finish and documentation scope."
         },
         {
           "q": "Do you provide qualification documents?",
@@ -5005,7 +5006,7 @@
       "body": [
         {
           "type": "p",
-          "text": "Wet granulation is deceptively simple until scale-up. A 25 L pilot batch that behaved perfectly at 220 rpm impeller speed rarely reproduces on a 400 L Saizoner without recalibration. Endpoint torque, impeller tip speed and binder-addition profile all change with vessel geometry — and the process is more sensitive than most teams plan for."
+          "text": "Wet granulation is deceptively simple until scale-up. A 25 L pilot batch that behaved perfectly at 220 rpm impeller speed rarely reproduces on a 400 L Saizoner without recalibration. Endpoint torque, impeller tip speed and binder-addition profile all change with vessel geometry \u2014 and the process is more sensitive than most teams plan for."
         },
         {
           "type": "h",
@@ -5021,7 +5022,7 @@
         },
         {
           "type": "p",
-          "text": "We recommend running scale-up batches with live torque and load-cell logging enabled from the start. It costs nothing, but it means the operator sees the same endpoint curve every batch — and the process team has data to defend during a regulator inspection."
+          "text": "We recommend running scale-up batches with live torque and load-cell logging enabled from the start. It costs nothing, but it means the operator sees the same endpoint curve every batch \u2014 and the process team has data to defend during a regulator inspection."
         },
         {
           "type": "list",
@@ -5053,7 +5054,7 @@
       "body": [
         {
           "type": "p",
-          "text": "A poorly tuned FBD is the single largest source of avoidable energy cost on a granulation line. In audits we've run across 40+ plants, the average cycle can be shortened by 15 – 20 % — without any capex — by adjusting five operating variables that most sites overlook."
+          "text": "A poorly tuned FBD is the single largest source of avoidable energy cost on a granulation line. In audits we've run across 40+ plants, the average cycle can be shortened by 15 \u2013 20 % \u2014 without any capex \u2014 by adjusting five operating variables that most sites overlook."
         },
         {
           "type": "h",
@@ -5062,16 +5063,16 @@
         {
           "type": "list",
           "items": [
-            "Filter shake frequency — over-shaking loads the bag, under-shaking chokes the bed",
-            "Inlet damper trim — most FBDs run 8 – 12 % over-drawn against nameplate",
-            "Bed temperature vs. product temperature — you're likely controlling the wrong one",
-            "Batch mass vs. bowl volume — 60 – 70 % fill is the sweet spot for most granules",
-            "Bag cleaning cycle — schedule it on turbidity, not on operator judgement"
+            "Filter shake frequency \u2014 over-shaking loads the bag, under-shaking chokes the bed",
+            "Inlet damper trim \u2014 most FBDs run 8 \u2013 12 % over-drawn against nameplate",
+            "Bed temperature vs. product temperature \u2014 you're likely controlling the wrong one",
+            "Batch mass vs. bowl volume \u2014 60 \u2013 70 % fill is the sweet spot for most granules",
+            "Bag cleaning cycle \u2014 schedule it on turbidity, not on operator judgement"
           ]
         },
         {
           "type": "p",
-          "text": "Small, evidence-based changes here also feed into your OEE story — cycle time reductions of even 10 % typically pay back the instrumentation investment inside a quarter."
+          "text": "Small, evidence-based changes here also feed into your OEE story \u2014 cycle time reductions of even 10 % typically pay back the instrumentation investment inside a quarter."
         }
       ],
       "status": "published",
@@ -5106,7 +5107,7 @@
             "Verify calibration currency on every load cell, temperature probe and RTD",
             "Print out the last 20 batch reports and check operator sign-offs are intact",
             "Confirm audit trail on the PLC / HMI is enabled and not overwritten",
-            "Cross-reference URS to as-built P&IDs — flag any changes",
+            "Cross-reference URS to as-built P&IDs \u2014 flag any changes",
             "Ensure spare-parts inventory matches the change-control log"
           ]
         },
@@ -5116,7 +5117,7 @@
         },
         {
           "type": "p",
-          "text": "Retrofitting older machines to 21 CFR Part 11 — audit trail, user roles, e-signature — is one of the most common upgrade requests we get in the last four weeks before an audit. It's an increasingly manageable retrofit on Siemens or Allen-Bradley control platforms, but it needs planning, not panic."
+          "text": "Retrofitting older machines to 21 CFR Part 11 \u2014 audit trail, user roles, e-signature \u2014 is one of the most common upgrade requests we get in the last four weeks before an audit. It's an increasingly manageable retrofit on Siemens or Allen-Bradley control platforms, but it needs planning, not panic."
         }
       ],
       "status": "published",
@@ -5133,7 +5134,7 @@
       "date": "2026-05-12",
       "tag": "Milestone",
       "title": "500th Saizoner delivered.",
-      "body": "Our 500th Saizoner high-shear mixer granulator was dispatched this week — this unit joins a solid dosage line in the Middle East.",
+      "body": "Our 500th Saizoner high-shear mixer granulator was dispatched this week \u2014 this unit joins a solid dosage line in the Middle East.",
       "image": "",
       "attachment": ""
     },
@@ -5170,7 +5171,7 @@
       "title": "CPHI South East Asia 2026",
       "venue": "Bangkok, Thailand",
       "hall": "Booth F-14",
-      "body": "Meet our engineering team at CPHI SEA — we'll be showcasing the Saizoner platform and the new pellet-coating suite.",
+      "body": "Meet our engineering team at CPHI SEA \u2014 we'll be showcasing the Saizoner platform and the new pellet-coating suite.",
       "cta": "Book a meeting",
       "image": "",
       "attachment": ""
@@ -5191,9 +5192,9 @@
       "date": "2026-11-14",
       "tag": "Webinar",
       "title": "Scale-up strategy for wet granulation.",
-      "venue": "Online · 60 minutes",
+      "venue": "Online \u00b7 60 minutes",
       "hall": "Registration required",
-      "body": "Our senior process engineer walks through Saizoner scale-up methodology — Q&A included.",
+      "body": "Our senior process engineer walks through Saizoner scale-up methodology \u2014 Q&A included.",
       "cta": "Register",
       "image": "",
       "attachment": ""
@@ -5211,13 +5212,13 @@
       },
       "sections": {
         "hero": {
-          "kicker": "Est. 1962 — Granulation Engineering",
+          "kicker": "Est. 1962 \u2014 Granulation Engineering",
           "lines": [
             "INTEGRATED",
             "PROCESS",
             "SOLUTIONS"
           ],
-          "intro": "An innovative granulation company partnering pharmaceutical, nutraceutical and food entities worldwide — from lab scale to many tonnes a day.",
+          "intro": "An innovative granulation company partnering pharmaceutical, nutraceutical and food entities worldwide \u2014 from lab scale to many tonnes a day.",
           "ctaLabel": "Explore Machines"
         },
         "stats": [
@@ -5247,7 +5248,7 @@
             {
               "n": "01",
               "title": "Our Vision",
-              "body": "To be a world-class enterprise providing integrated solutions to the pharmaceutical and allied industries — engineered without compromise."
+              "body": "To be a world-class enterprise providing integrated solutions to the pharmaceutical and allied industries \u2014 engineered without compromise."
             },
             {
               "n": "02",
@@ -5263,7 +5264,7 @@
         },
         "capabilities": {
           "heading": "Process\nCapabilities",
-          "note": "Six core competencies, one integrated line — engineered end to end.",
+          "note": "Six core competencies, one integrated line \u2014 engineered end to end.",
           "items": [
             {
               "n": "01",
@@ -5306,7 +5307,7 @@
         "products": {
           "kicker": "(Products)",
           "heading": "The Machine Line",
-          "note": "Twelve validated systems covering the complete solid dosage workflow — built for lab scale to commercial output."
+          "note": "Twelve validated systems covering the complete solid dosage workflow \u2014 built for lab scale to commercial output."
         },
         "industries": [
           "Pharmaceutical",
@@ -5348,7 +5349,7 @@
           "kicker": "(Start a Project)",
           "heading": "Engineering the\nFuture of Pharma",
           "tagline": "An innovative granulation company offering integrated process & validated solutions since 1962.",
-          "stripText": "Granulation · Drying · Milling · Blending · Coating"
+          "stripText": "Granulation \u00b7 Drying \u00b7 Milling \u00b7 Blending \u00b7 Coating"
         }
       }
     },
@@ -5365,7 +5366,7 @@
         "hero": {
           "kicker": "About",
           "title": "Six decades of\ngranulation engineering.",
-          "intro": "Prochem Tapasya is an innovative granulation company offering integrated process and validated solutions to pharmaceutical, nutraceutical, food, chemical and cosmetics manufacturers worldwide — from lab scale to many tonnes a day."
+          "intro": "Prochem Tapasya is an innovative granulation company offering integrated process and validated solutions to pharmaceutical, nutraceutical, food, chemical and cosmetics manufacturers worldwide \u2014 from lab scale to many tonnes a day."
         },
         "whoWeAre": {
           "title": "A single-stop solution provider.",
@@ -5389,14 +5390,14 @@
           "title": "Solid formulation, end to end.",
           "note": "From dispensary to compression, we deliver individual machines and complete integrated lines.",
           "items": [
-            "Granulation — wet & dry, high-shear & rapid",
-            "Drying — fluid bed, tray, vacuum",
-            "Milling & sizing — multi, cone, oscillating",
-            "Blending — bin, conta, ribbon, tumble",
-            "Coating — perforated pan, pellet coating",
-            "Pelletising — extrusion & spheronisation",
-            "Micronising — air-jet & fluid-energy",
-            "Bins & material handling — IBCs, tippers, lifters"
+            "Granulation \u2014 wet & dry, high-shear & rapid",
+            "Drying \u2014 fluid bed, tray, vacuum",
+            "Milling & sizing \u2014 multi, cone, oscillating",
+            "Blending \u2014 bin, conta, ribbon, tumble",
+            "Coating \u2014 perforated pan, pellet coating",
+            "Pelletising \u2014 extrusion & spheronisation",
+            "Micronising \u2014 air-jet & fluid-energy",
+            "Bins & material handling \u2014 IBCs, tippers, lifters"
           ]
         },
         "expertise": [
@@ -5406,7 +5407,7 @@
           },
           {
             "title": "Sanitary Fabrication",
-            "body": "SS 316 / 316L construction with Ra ≤ 0.4 µm on contact parts."
+            "body": "SS 316 / 316L construction with Ra \u2264 0.4 \u00b5m on contact parts."
           },
           {
             "title": "Validation Support",
@@ -5481,7 +5482,7 @@
         "hero": {
           "kicker": "Capabilities",
           "title": "Design, build,\ninstall, support.",
-          "intro": "Nine capabilities delivered under one roof — from initial URS through decades of on-site support. Every project is scoped end-to-end so you deal with a single engineering team."
+          "intro": "Nine capabilities delivered under one roof \u2014 from initial URS through decades of on-site support. Every project is scoped end-to-end so you deal with a single engineering team."
         },
         "blocks": [
           {
@@ -5503,7 +5504,7 @@
             "items": [
               "TIG welding with pickling & passivation",
               "CNC machining and electropolishing",
-              "Ra ≤ 0.4 µm contact-surface finishing",
+              "Ra \u2264 0.4 \u00b5m contact-surface finishing",
               "Clean assembly area with utilities"
             ],
             "img": "InHouseFabrication"
@@ -5523,7 +5524,7 @@
           {
             "kicker": "Custom Engineering",
             "title": "Bespoke, when needed.",
-            "body": "Special executions built to URS — containment, ATEX, non-standard capacities, product-specific tooling.",
+            "body": "Special executions built to URS \u2014 containment, ATEX, non-standard capacities, product-specific tooling.",
             "items": [
               "OEB-4 / OEB-5 containment executions",
               "ATEX / IECEx variants",
@@ -5583,9 +5584,9 @@
           {
             "kicker": "Turnkey Solutions",
             "title": "End-to-end lines.",
-            "body": "Complete solid-formulation lines — dispensary, granulation, drying, milling, blending, compression interfaces and packaging tie-in.",
+            "body": "Complete solid-formulation lines \u2014 dispensary, granulation, drying, milling, blending, compression interfaces and packaging tie-in.",
             "items": [
-              "Dispensary → compression scope",
+              "Dispensary \u2192 compression scope",
               "Common PLC / SCADA layer",
               "Utilities & HVAC coordination",
               "Single project responsibility"
@@ -5608,7 +5609,7 @@
         "hero": {
           "kicker": "Global",
           "title": "Engineered in India.\nTrusted worldwide.",
-          "intro": "Prochem Tapasya machines run across pharma, nutraceutical, food and chemical sites in 30+ countries — backed by responsive service and validated documentation."
+          "intro": "Prochem Tapasya machines run across pharma, nutraceutical, food and chemical sites in 30+ countries \u2014 backed by responsive service and validated documentation."
         },
         "stats": [
           {
@@ -5696,17 +5697,17 @@
           "Sea and air freight coordination via preferred forwarders",
           "Rust-preventive packing and desiccant sachets",
           "Photo-documented handover before dispatch",
-          "Incoterms flexibility — EXW, FOB, CIF, DAP, DDP",
+          "Incoterms flexibility \u2014 EXW, FOB, CIF, DAP, DDP",
           "Insurance-ready documentation and packing lists"
         ],
         "projects": [
           {
             "client": "Top-5 Indian Pharma",
-            "scope": "Complete solid-dosage line — dispensary to compression, 400 L Saizoner + FBD + coating."
+            "scope": "Complete solid-dosage line \u2014 dispensary to compression, 400 L Saizoner + FBD + coating."
           },
           {
             "client": "African Nutraceutical Group",
-            "scope": "150 L RMG, 120 kg FBD, bin blender and material transfer — 12-week delivery."
+            "scope": "150 L RMG, 120 kg FBD, bin blender and material transfer \u2014 12-week delivery."
           },
           {
             "client": "European Contract Manufacturer",
@@ -5749,7 +5750,7 @@
         "hero": {
           "kicker": "Spares & Service",
           "title": "Keep every machine\nrunning.",
-          "intro": "Genuine OEM spares, preventive-maintenance contracts and rapid breakdown support for every Prochem Tapasya machine — regardless of installation year or geography."
+          "intro": "Genuine OEM spares, preventive-maintenance contracts and rapid breakdown support for every Prochem Tapasya machine \u2014 regardless of installation year or geography."
         },
         "spareTypes": [
           {
@@ -5758,7 +5759,7 @@
           },
           {
             "title": "Wear Parts",
-            "body": "Fast-moving items — screens, blades, gaskets, seals, filter bags."
+            "body": "Fast-moving items \u2014 screens, blades, gaskets, seals, filter bags."
           },
           {
             "title": "Replacement Parts",
@@ -5766,12 +5767,12 @@
           }
         ],
         "oemItems": [
-          "Impellers, choppers and shafts — Saizoner / RMG / RG",
+          "Impellers, choppers and shafts \u2014 Saizoner / RMG / RG",
           "FBD product containers, bag filters and gaskets",
           "Blender container clamps, seals and drive components",
           "Coating pan drives, spray guns and nozzles",
           "PLC / HMI panels and I/O cards",
-          "Instrumentation — load cells, RTDs, pressure transducers"
+          "Instrumentation \u2014 load cells, RTDs, pressure transducers"
         ],
         "wearItems": [
           "Screens & sieves",
@@ -5790,18 +5791,18 @@
           },
           {
             "title": "Breakdown Support",
-            "body": "24 × 7 breakdown hotline with remote diagnostics and field-engineer dispatch."
+            "body": "24 \u00d7 7 breakdown hotline with remote diagnostics and field-engineer dispatch."
           },
           {
             "title": "Machine Upgrades",
-            "body": "Retrofits — HMI upgrade, PLC replacement, containment retrofits, 21 CFR compliance."
+            "body": "Retrofits \u2014 HMI upgrade, PLC replacement, containment retrofits, 21 CFR compliance."
           }
         ],
         "upgradeItems": [
           "Legacy relay-logic to modern PLC (Siemens / Allen-Bradley)",
           "Colour HMI upgrade with recipe control and audit trail",
           "21 CFR Part 11 compliance retrofit",
-          "Containment retrofit — split-butterfly / RTP valves",
+          "Containment retrofit \u2014 split-butterfly / RTP valves",
           "Load-cell & torque monitoring for endpoint detection",
           "Energy-efficiency retrofit on drives (VFD conversion)"
         ],
@@ -5821,7 +5822,7 @@
         "hero": {
           "kicker": "Contact",
           "title": "Let's talk\nengineering.",
-          "intro": "Sales, technical, spare parts or service — one team responds within one business day."
+          "intro": "Sales, technical, spare parts or service \u2014 one team responds within one business day."
         },
         "offices": [
           {

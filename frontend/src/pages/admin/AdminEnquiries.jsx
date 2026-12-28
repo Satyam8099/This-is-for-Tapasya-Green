@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import api from "@/lib/api";
 import { Trash2, Check } from "lucide-react";
 
@@ -20,15 +20,15 @@ export default function AdminEnquiries() {
   const [busy, setBusy] = useState(false);
   const [selected, setSelected] = useState(null);
 
-  const load = () => {
+  const load = useCallback(() => {
     setBusy(true);
     api
       .get("/admin/enquiries", { params: type ? { type } : {} })
       .then((r) => setList(r.data))
       .finally(() => setBusy(false));
-  };
+  }, [type]);
 
-  useEffect(() => { load(); }, [type]);
+  useEffect(() => { load(); }, [load]);
 
   const setStatus = async (id, status) => {
     await api.patch(`/admin/enquiries/${id}`, { status });

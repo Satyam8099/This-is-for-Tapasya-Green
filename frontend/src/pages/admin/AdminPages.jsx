@@ -322,7 +322,11 @@ export default function AdminPages() {
     if (!p.id) return;
     if (!window.confirm(`Delete page "${p.title || p.slug}"? Built-in pages will revert to defaults.`)) return;
     await api.delete(`/admin/pages/${p.id}`);
-    await load();
+    const list = await load();
+    if (current?.id === p.id) {
+      if (list.length > 0) selectPage(list[0]);
+      else setCurrent(null);
+    }
     refreshSiteData();
   };
 

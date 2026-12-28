@@ -49,6 +49,7 @@ async def seed_defaults(db):
         for field in (
             "categoryName",
             "hero1",
+            "motion",
             "overview",
             "gallery",
             "quickSpecs",
@@ -113,8 +114,10 @@ async def seed_defaults(db):
         updates = {}
         if "company_brochure" not in existing_settings:
             updates["company_brochure"] = default_settings.get("company_brochure", "")
-        contact = existing_settings.get("contact") or {}
-        if not contact.get("aboutemail"):
+        contact = existing_settings.get("contact")
+        if contact is None:
+            updates["contact"] = default_settings.get("contact", {})
+        elif isinstance(contact, dict) and not contact.get("aboutemail"):
             updates["contact.aboutemail"] = default_settings.get("contact", {}).get("aboutemail", "")
         if updates:
             await db.settings.update_one({"_id": "site"}, {"$set": updates})

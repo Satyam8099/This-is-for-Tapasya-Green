@@ -238,15 +238,27 @@ export default function ProductPage() {
           />
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-7">
-              <p className="text-lg md:text-xl text-ink/80 leading-relaxed">
-                The {p.name} is engineered as part of a coordinated {p.categoryName.toLowerCase()} line. Every unit is
-                designed for pharmaceutical-grade construction, straightforward operation and full
-                validation support.
-              </p>
-              <p className="mt-6 text-lg md:text-xl text-ink/70 leading-relaxed">
-                Machines are sized to match your batch profile and are shipped with the
-                documentation package required by regulated environments — from URS through PQ.
-              </p>
+              {p.overview && String(p.overview).trim() ? (
+                String(p.overview)
+                  .split(/\n{2,}/)
+                  .map((para, i) => (
+                    <p key={i} className={`${i > 0 ? "mt-6 text-ink/70" : "text-ink/80"} text-lg md:text-xl leading-relaxed`}>
+                      {para}
+                    </p>
+                  ))
+              ) : (
+                <>
+                  <p className="text-lg md:text-xl text-ink/80 leading-relaxed">
+                    The {p.name} is engineered as part of a coordinated {(p.categoryName || "process").toLowerCase()} line. Every unit is
+                    designed for pharmaceutical-grade construction, straightforward operation and full
+                    validation support.
+                  </p>
+                  <p className="mt-6 text-lg md:text-xl text-ink/70 leading-relaxed">
+                    Machines are sized to match your batch profile and are shipped with the
+                    documentation package required by regulated environments — from URS through PQ.
+                  </p>
+                </>
+              )}
             </div>
             <div className="md:col-span-5">
               <div className="border-l border-black/10 pl-6">
@@ -320,7 +332,7 @@ export default function ProductPage() {
             className="relative aspect-[16/9] overflow-hidden border border-white/15 group"
           >
             <motion.img
-              src={img(p.motion)}
+              src={img(p.motion || p.hero1 || p.hero)}
               alt=""
               initial={{ scale: 1.08 }}
               whileInView={{ scale: 1 }}
@@ -405,62 +417,68 @@ export default function ProductPage() {
             note="Standard model range. Custom sizing available on request."
           />
 
-          <div className="flex flex-wrap gap-2 mb-8">
-            {p.models.rows.map((row, i) => (
-              <button
-                key={row[0]}
-                data-testid={`model-tab-${i}`}
-                onClick={() => setSelectedModel(i)}
-                className={`px-4 py-2 border font-mono uppercase text-[0.7rem] tracking-[0.2em] transition-colors ${
-                  selectedModel === i
-                    ? "border-prochem-red bg-prochem-red text-white"
-                    : "border-black/15 text-ink/70 hover:border-ink"
-                }`}
-              >
-                {row[0]}
-              </button>
-            ))}
-          </div>
-
-          <div className="overflow-x-auto border border-black/10">
-            <table className="w-full text-left">
-              <thead className="bg-ink text-white">
-                <tr>
-                  {p.models.headers.map((h) => (
-                    <th
-                      key={h}
-                      className="font-mono uppercase text-[0.65rem] tracking-[0.2em] px-6 py-4"
-                    >
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {p.models.rows.map((row, i) => (
-                  <tr
-                    key={row[0]}
-                    className={`${
-                      selectedModel === i ? "bg-prochem-red/5" : "bg-white"
-                    } border-t border-black/10`}
+          {(p.models?.rows || []).length === 0 ? (
+            <p className="text-ink/60 text-lg">Standard and custom models available on request.</p>
+          ) : (
+            <>
+              <div className="flex flex-wrap gap-2 mb-8">
+                {(p.models?.rows || []).map((row, i) => (
+                  <button
+                    key={`${row[0]}-${i}`}
+                    data-testid={`model-tab-${i}`}
+                    onClick={() => setSelectedModel(i)}
+                    className={`px-4 py-2 border font-mono uppercase text-[0.7rem] tracking-[0.2em] transition-colors ${
+                      selectedModel === i
+                        ? "border-prochem-red bg-prochem-red text-white"
+                        : "border-black/15 text-ink/70 hover:border-ink"
+                    }`}
                   >
-                    {row.map((cell, j) => (
-                      <td
-                        key={j}
-                        className={`px-6 py-4 ${
-                          j === 0
-                            ? "font-display uppercase tracking-tight text-ink"
-                            : "text-ink/75"
-                        }`}
-                      >
-                        {cell}
-                      </td>
-                    ))}
-                  </tr>
+                    {row[0]}
+                  </button>
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </div>
+
+              <div className="overflow-x-auto border border-black/10">
+                <table className="w-full text-left">
+                  <thead className="bg-ink text-white">
+                    <tr>
+                      {(p.models?.headers || []).map((h, hi) => (
+                        <th
+                          key={`${h}-${hi}`}
+                          className="font-mono uppercase text-[0.65rem] tracking-[0.2em] px-6 py-4"
+                        >
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(p.models?.rows || []).map((row, i) => (
+                      <tr
+                        key={`${row[0]}-${i}`}
+                        className={`${
+                          selectedModel === i ? "bg-prochem-red/5" : "bg-white"
+                        } border-t border-black/10`}
+                      >
+                        {row.map((cell, j) => (
+                          <td
+                            key={j}
+                            className={`px-6 py-4 ${
+                              j === 0
+                                ? "font-display uppercase tracking-tight text-ink"
+                                : "text-ink/75"
+                            }`}
+                          >
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
         </div>
       </section>
 
