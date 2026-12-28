@@ -1,5 +1,5 @@
 import { NavLink, Outlet, Navigate, Link } from "react-router-dom";
-import { LayoutDashboard, Inbox, Package, FileText, Newspaper, FileEdit, Settings, Users, LogOut } from "lucide-react";
+import { LayoutDashboard, Inbox, Package, FileText, Newspaper, FileEdit, Settings, Users, LogOut, Image as ImageIcon, ExternalLink } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 
 const NAV = [
@@ -9,6 +9,7 @@ const NAV = [
   { to: "/admin/blog", label: "Blog", icon: FileText },
   { to: "/admin/news", label: "News & Events", icon: Newspaper },
   { to: "/admin/pages", label: "Pages", icon: FileEdit },
+  { to: "/admin/media", label: "Media Library", icon: ImageIcon },
   { to: "/admin/users", label: "Users", icon: Users, adminOnly: true },
   { to: "/admin/settings", label: "Settings", icon: Settings, adminOnly: true },
 ];
@@ -45,6 +46,14 @@ export default function AdminShell() {
           ))}
         </nav>
         <div className="p-4 border-t border-white/10">
+          <Link
+            to="/"
+            target="_blank"
+            rel="noreferrer"
+            className="mb-3 w-full flex items-center justify-center gap-2 border border-white/20 py-2 font-mono uppercase text-[0.6rem] tracking-[0.2em] text-white/80 hover:bg-white/10"
+          >
+            <ExternalLink size={12} /> View Live Site
+          </Link>
           <p className="font-mono text-[0.65rem] text-white/50 truncate">{user.email}</p>
           <p className="font-mono uppercase text-[0.55rem] tracking-widest text-white/80">{user.role}</p>
           <button

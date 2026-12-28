@@ -1,45 +1,59 @@
-"""Emergent object storage helpers (per integration playbook)."""
-import os
+"""MongoDB GridFS storage helpers for images, PDFs, and document uploads."""
+import io
+from bson import ObjectId
+from gridfs.errors import NoFile
+from motor.motor_asyncio import AsyncIOMotorGridFSBucket
 
-import requests
-
-STORAGE_BASE = (os.environ.get("INTEGRATION_PROXY_URL") or "").strip() or "https://integrations.emergentagent.com"
-STORAGE_URL = STORAGE_BASE.rstrip("/") + "/objstore/api/v1/storage"
-EMERGENT_KEY = os.environ.get("EMERGENT_LLM_KEY")
 APP_NAME = "prochem-tapasya"
-
-storage_key = None  # Module-level, set once and reused globally
-
-
-def init_storage(force: bool = False):
-    """Call ONCE at startup. Returns a session-scoped, reusable storage_key."""
-    global storage_key
-    if storage_key and not force:
-        return storage_key
-    resp = requests.post(f"{STORAGE_URL}/init", json={"emergent_key": EMERGENT_KEY}, timeout=30)
-    resp.raise_for_status()
-    storage_key = resp.json()["storage_key"]
-    return storage_key
+BUCKET_NAME = "media"
 
 
-def put_object(path: str, data: bytes, content_type: str) -> dict:
-    """Upload file. Returns {"path": "...", "size": 123, "etag": "..."}"""
-    key = init_storage()
-    resp = requests.put(
-        f"{STORAGE_URL}/objects/{path}",
-        headers={"X-Storage-Key": key, "Content-Type": content_type},
-        data=data, timeout=120,
+def get_bucket(db) -> AsyncIOMotorGridFSBucket:
+    return AsyncIOMotorGridFSBucket(db, bucket_name=BUCKET_NAME)
+
+
+async def put_object(db, filename: str, data: bytes, content_type: str, metadata: dict | None = None) -> dict:
+    """Store bytes in MongoDB GridFS and return {"file_id": str, "size": int}."""
+    bucket = get_bucket(db)
+    meta = {
+        "content_type": content_type,
+        **(metadata or {}),
+    }
+    grid_id = await bucket.upload_from_stream(
+        filename,
+        io.BytesIO(data),
+        metadata=meta,
     )
-    resp.raise_for_status()
-    return resp.json()
+    return {"file_id": str(grid_id), "size": len(data)}
 
 
-def get_object(path: str) -> tuple[bytes, str]:
-    """Download file. Returns (content_bytes, content_type)."""
-    key = init_storage()
-    resp = requests.get(
-        f"{STORAGE_URL}/objects/{path}",
-        headers={"X-Storage-Key": key}, timeout=60,
-    )
-    resp.raise_for_status()
-    return resp.content, resp.headers.get("Content-Type", "application/octet-stream")
+async def get_object(db, file_id: str) -> tuple[bytes, str, str]:
+    """Read bytes from MongoDB GridFS. Returns (content_bytes, content_type, filename)."""
+    bucket = get_bucket(db)
+    try:
+        oid = ObjectId(file_id)
+    except Exception as exc:
+        raise FileNotFoundError(f"Invalid file id: {file_id}") from exc
+    try:
+        stream = await bucket.open_download_stream(oid)
+        data = await stream.read()
+        meta = stream.metadata or {}
+        content_type = meta.get("content_type") or "application/octet-stream"
+        filename = stream.filename or "file"
+        return data, content_type, filename
+    except NoFile as exc:
+        raise FileNotFoundError(f"GridFS file not found: {file_id}") from exc
+
+
+async def delete_object(db, file_id: str) -> bool:
+    """Delete a file from MongoDB GridFS. Returns True if deleted."""
+    bucket = get_bucket(db)
+    try:
+        oid = ObjectId(file_id)
+    except Exception:
+        return False
+    try:
+        await bucket.delete(oid)
+        return True
+    except NoFile:
+        return False

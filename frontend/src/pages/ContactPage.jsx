@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Mail, Phone, MapPin, MessageCircle, ArrowUpRight, Send, Check } from "lucide-react";
 import PageShell from "@/components/site/PageShell";
 import { PageHero, Section } from "@/components/site/PageParts";
-import { CONTACT } from "@/lib/site-data";
+import { useSiteData, usePageSeo } from "@/contexts/SiteDataContext";
 import api from "@/lib/api";
 
 const ENQUIRY_CHANNELS = [
@@ -12,16 +12,25 @@ const ENQUIRY_CHANNELS = [
   { key: "technical", title: "International Enquiry", body: "Process, specification, scale-up or validation questions.", subject: "Technical Enquiry" },
 ];
 
-const OFFICES = [
-  { region: "Headquarters", name: "Pune, India", address: " Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra", phone: CONTACT.phone },
-  { region: "Regional Office", name: "Mumbai India", address: "Door No. A 212, Wagle Industrial Estate, Road No. 30, Wagle Estate, Thane West - 400604, Maharashtra", phone: "+971 4 000 0000" },
-  //{ region: "Regional Partner", name: "South East Asia", address: "Singapore", phone: "+65 6000 0000" },
-  { region: "Regional Partner", name: "Manufacturing Unit", address: "Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra", phone: "+254 700 000 000" },
-];
-
-const WHATSAPP = CONTACT.whatsapp.replace(/[^0-9]/g, "");
+const renderLines = (text) =>
+  String(text || "")
+    .split("\n")
+    .map((line, i, arr) => (
+      <span key={i}>
+        {line}
+        {i < arr.length - 1 && <br />}
+      </span>
+    ));
 
 export default function ContactPage() {
+  usePageSeo("contact");
+  const { contact, getPage } = useSiteData();
+  const s = getPage("contact").sections || {};
+  const hero = s.hero || {};
+  const offices = Array.isArray(s.offices) ? s.offices : [];
+  const mapEmbedUrl = s.mapEmbedUrl || "https://www.google.com/maps?q=Prochem%20Tapasya%20Private%20Limited&output=embed";
+  const whatsappDigits = String(contact.whatsapp || "").replace(/[^0-9]/g, "");
+
   const [form, setForm] = useState({
     type: "sales",
     name: "",
@@ -58,7 +67,7 @@ export default function ContactPage() {
     } catch {
       const subject = `${channel?.subject || "Enquiry"} · ${form.company || form.name || "Prochem Tapasya"}`;
       const body = `Enquiry Type: ${channel?.title}\nName: ${form.name}\nCompany: ${form.company}\nEmail: ${form.email}\nPhone: ${form.phone}\nCountry: ${form.country}\n\nMessage:\n${form.message}\n`;
-      window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
   };
 
@@ -68,30 +77,30 @@ export default function ContactPage() {
   return (
     <PageShell testid="contact-page">
       <PageHero
-        kicker="Contact"
-        title={<>Let's talk<br />engineering.</>}
-        intro="Sales, technical, spare parts or service — one team responds within one business day."
+        kicker={hero.kicker || "Contact"}
+        title={renderLines(hero.title || "Let's talk\nengineering.")}
+        intro={hero.intro || "Sales, technical, spare parts or service — one team responds within one business day."}
         testid="contact-hero"
       />
 
       {/* 01 Contact information + quick reach strip */}
       <Section index={1} kicker="Contact Information" title="Reach us directly." testid="section-contact-info">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <a href={`mailto:${CONTACT.email}`} data-testid="contact-email" className="group flex items-start gap-4 bg-white border border-black/10 p-6 hover:border-ink transition-colors">
+          <a href={`mailto:${contact.email}`} data-testid="contact-email" className="group flex items-start gap-4 bg-white border border-black/10 p-6 hover:border-ink transition-colors">
             <Mail size={22} className="text-prochem-red mt-0.5" />
             <div>
               <p className="font-mono uppercase text-[0.65rem] tracking-[0.25em] text-ink/40">Email</p>
-              <p className="mt-2 font-display uppercase tracking-tight text-lg text-ink group-hover:text-prochem-red transition-colors">{CONTACT.email}</p>
+              <p className="mt-2 font-display uppercase tracking-tight text-lg text-ink group-hover:text-prochem-red transition-colors">{contact.email}</p>
             </div>
           </a>
-          <a href={`tel:${CONTACT.phone.replace(/\s+/g, "")}`} data-testid="contact-phone" className="group flex items-start gap-4 bg-white border border-black/10 p-6 hover:border-ink transition-colors">
+          <a href={`tel:${(contact.phone || "").replace(/\s+/g, "")}`} data-testid="contact-phone" className="group flex items-start gap-4 bg-white border border-black/10 p-6 hover:border-ink transition-colors">
             <Phone size={22} className="text-prochem-red mt-0.5" />
             <div>
               <p className="font-mono uppercase text-[0.65rem] tracking-[0.25em] text-ink/40">Phone</p>
-              <p className="mt-2 font-display uppercase tracking-tight text-lg text-ink group-hover:text-prochem-red transition-colors">{CONTACT.phone}</p>
+              <p className="mt-2 font-display uppercase tracking-tight text-lg text-ink group-hover:text-prochem-red transition-colors">{contact.phone}</p>
             </div>
           </a>
-          <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer" data-testid="contact-whatsapp" className="group flex items-start gap-4 bg-white border border-black/10 p-6 hover:border-ink transition-colors">
+          <a href={`https://wa.me/${whatsappDigits}`} target="_blank" rel="noreferrer" data-testid="contact-whatsapp" className="group flex items-start gap-4 bg-white border border-black/10 p-6 hover:border-ink transition-colors">
             <MessageCircle size={22} className="text-prochem-red mt-0.5" />
             <div>
               <p className="font-mono uppercase text-[0.65rem] tracking-[0.25em] text-ink/40">WhatsApp</p>
@@ -109,7 +118,7 @@ export default function ContactPage() {
             <a
               key={c.key}
               data-testid={`enquiry-${c.key}`}
-              href={`mailto:${CONTACT.email}?subject=${encodeURIComponent(c.subject)}`}
+              href={`mailto:${contact.email}?subject=${encodeURIComponent(c.subject)}`}
               className="group bg-white border border-black/10 p-6 hover:border-ink transition-colors"
             >
               <p className="font-mono uppercase text-[0.65rem] tracking-[0.25em] text-prochem-red">
@@ -130,19 +139,21 @@ export default function ContactPage() {
 
       {/* 06 Offices */}
       <Section index={6} kicker="Global Offices / Locations" title="Where we are." testid="section-offices">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-          {OFFICES.map((o) => (
-            <div key={o.name} className="bg-white border border-black/10 p-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {offices.map((o, i) => (
+            <div key={`${o.name}-${i}`} className="bg-white border border-black/10 p-6">
               <p className="font-mono uppercase text-[0.65rem] tracking-[0.25em] text-prochem-red">{o.region}</p>
               <h3 className="mt-3 font-display uppercase tracking-tight text-xl text-ink">{o.name}</h3>
               <p className="mt-3 text-ink/70 text-sm flex items-start gap-2">
                 <MapPin size={14} className="text-tapasya-blue mt-1 shrink-0" />
                 {o.address}
               </p>
-              <p className="mt-2 text-ink/70 text-sm flex items-center gap-2">
-                <Phone size={14} className="text-tapasya-blue shrink-0" />
-                {o.phone}
-              </p>
+              {o.phone && (
+                <p className="mt-2 text-ink/70 text-sm flex items-center gap-2">
+                  <Phone size={14} className="text-tapasya-blue shrink-0" />
+                  {o.phone}
+                </p>
+              )}
             </div>
           ))}
         </div>
@@ -150,7 +161,7 @@ export default function ContactPage() {
 
       {/* 07 Contact form */}
       <Section alt index={7} kicker="Contact Form" title="Send us a note." testid="section-contact-form"
-        note="On submit, we'll open your email client pre-filled — no data is stored on this website.">
+        note="Share your requirement and our engineering team will respond within one business day.">
         <form data-testid="contact-form" onSubmit={submit} className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl">
           <div className="md:col-span-2">
             <label className="font-mono uppercase text-[0.65rem] tracking-[0.25em] text-ink/50">Enquiry Type</label>
@@ -203,7 +214,7 @@ export default function ContactPage() {
           <iframe
             title="Prochem Tapasya location"
             data-testid="contact-map"
-            src="https://www.google.com/maps?q=Prochem%20Tapasya%20Private%20Limited&output=embed"
+            src={mapEmbedUrl}
             width="100%"
             height="100%"
             style={{ border: 0 }}
@@ -216,20 +227,20 @@ export default function ContactPage() {
       {/* 09 Quick contact strip */}
       <Section dark index={9} kicker="WhatsApp · Phone · Email" title="Reach us any way." testid="section-quick-contact">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <a data-testid="quick-whatsapp" href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer" className="group border border-white/20 p-6 hover:border-white transition-colors">
+          <a data-testid="quick-whatsapp" href={`https://wa.me/${whatsappDigits}`} target="_blank" rel="noreferrer" className="group border border-white/20 p-6 hover:border-white transition-colors">
             <MessageCircle size={22} className="text-prochem-red" />
             <p className="mt-5 font-mono uppercase text-[0.65rem] tracking-[0.25em] text-white/50">WhatsApp</p>
             <p className="mt-2 font-display uppercase tracking-tight text-2xl text-white group-hover:text-prochem-red transition-colors">Chat now</p>
           </a>
-          <a data-testid="quick-phone" href={`tel:${CONTACT.phone.replace(/\s+/g, "")}`} className="group border border-white/20 p-6 hover:border-white transition-colors">
+          <a data-testid="quick-phone" href={`tel:${(contact.phone || "").replace(/\s+/g, "")}`} className="group border border-white/20 p-6 hover:border-white transition-colors">
             <Phone size={22} className="text-prochem-red" />
             <p className="mt-5 font-mono uppercase text-[0.65rem] tracking-[0.25em] text-white/50">Phone</p>
-            <p className="mt-2 font-display uppercase tracking-tight text-2xl text-white group-hover:text-prochem-red transition-colors">{CONTACT.phone}</p>
+            <p className="mt-2 font-display uppercase tracking-tight text-2xl text-white group-hover:text-prochem-red transition-colors">{contact.phone}</p>
           </a>
-          <a data-testid="quick-email" href={`mailto:${CONTACT.email}`} className="group border border-white/20 p-6 hover:border-white transition-colors">
+          <a data-testid="quick-email" href={`mailto:${contact.email}`} className="group border border-white/20 p-6 hover:border-white transition-colors">
             <Mail size={22} className="text-prochem-red" />
             <p className="mt-5 font-mono uppercase text-[0.65rem] tracking-[0.25em] text-white/50">Email</p>
-            <p className="mt-2 font-display uppercase tracking-tight text-2xl text-white group-hover:text-prochem-red transition-colors">{CONTACT.email}</p>
+            <p className="mt-2 font-display uppercase tracking-tight text-2xl text-white group-hover:text-prochem-red transition-colors">{contact.email}</p>
           </a>
         </div>
       </Section>

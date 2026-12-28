@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Send, Check } from "lucide-react";
-import { CONTACT } from "@/lib/site-data";
+import { useSiteData } from "@/contexts/SiteDataContext";
 import api from "@/lib/api";
 
 const inputCls =
@@ -19,17 +19,8 @@ function inferType(subject = "") {
 }
 
 /**
- * Reusable page-specific enquiry form. Submits by opening a pre-filled
- * mailto: to CONTACT.email. No backend writes.
- *
- * Props:
- *   testid: string
- *   index: number   -> section (NN) kicker
- *   kicker: string  -> section kicker label
- *   title: node
- *   description: string
- *   subject: string  -> mailto subject prefix
- *   fields: [{ name, label, placeholder?, type?, required?, options?, colspan? }]
+ * Reusable page-specific enquiry form. Submits to POST /api/enquiries
+ * and falls back to mailto: if the API call fails.
  */
 export default function EnquiryForm({
   testid,
@@ -41,6 +32,7 @@ export default function EnquiryForm({
   fields,
   submitLabel = "Send Enquiry",
 }) {
+  const { contact } = useSiteData();
   const initial = Object.fromEntries(fields.map((f) => [f.name, f.defaultValue || ""]));
   const [values, setValues] = useState(initial);
   const [status, setStatus] = useState({ state: "idle", msg: "" });
@@ -74,7 +66,7 @@ export default function EnquiryForm({
       const lines = fields.filter((f) => f.name !== "message").map((f) => `${f.label}: ${values[f.name] || "-"}`);
       const body = `Enquiry: ${subject}\n\n${lines.join("\n")}${values.message ? `\n\nMessage:\n${values.message}\n` : "\n"}`;
       const finalSubject = `${subject}${values.company ? ` · ${values.company}` : ""}`;
-      window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(finalSubject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(finalSubject)}&body=${encodeURIComponent(body)}`;
     }
   };
 

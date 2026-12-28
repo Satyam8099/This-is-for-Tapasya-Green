@@ -1,60 +1,84 @@
 import { motion } from "framer-motion";
-import { Wrench, Cog, Zap, ShieldCheck, Truck, Timer, ArrowUpRight } from "lucide-react";
+import { Wrench, Cog, Zap, ShieldCheck, Truck, Timer, ArrowUpRight, Download } from "lucide-react";
 import PageShell from "@/components/site/PageShell";
 import { PageHero, Section, reveal } from "@/components/site/PageParts";
 import EnquiryForm from "@/components/site/EnquiryForm";
-import { CONTACT } from "@/lib/site-data";
+import { useSiteData, usePageSeo } from "@/contexts/SiteDataContext";
 
-const enquiryHref = (subject) =>
-  `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}`;
+const SPARE_ICONS = [Cog, Wrench, ShieldCheck];
+const SERVICE_ICONS = [Timer, Zap, Truck];
 
-const SPARE_TYPES = [
-  { icon: Cog, title: "OEM Parts", body: "Genuine parts manufactured to the original drawing, material and finish spec." },
-  { icon: Wrench, title: "Wear Parts", body: "Fast-moving items — screens, blades, gaskets, seals, filter bags." },
-  { icon: ShieldCheck, title: "Replacement Parts", body: "Like-for-like replacements with traceability and inspection certificate." },
-];
-
-const SERVICE_TYPES = [
-  { icon: Timer, title: "Preventive Maintenance", body: "AMC contracts with scheduled visits, part replacements and calibration." },
-  { icon: Zap, title: "Breakdown Support", body: "24 × 7 breakdown hotline with remote diagnostics and field-engineer dispatch." },
-  { icon: Truck, title: "Machine Upgrades", body: "Retrofits — HMI upgrade, PLC replacement, containment retrofits, 21 CFR compliance." },
-];
+const renderLines = (text) =>
+  String(text || "")
+    .split("\n")
+    .map((line, i, arr) => (
+      <span key={i}>
+        {line}
+        {i < arr.length - 1 && <br />}
+      </span>
+    ));
 
 export default function SparesPage() {
+  usePageSeo("spares");
+  const { getPage, contact, resolveAssetUrl } = useSiteData();
+  const s = getPage("spares").sections || {};
+  const hero = s.hero || {};
+  const spareTypes = Array.isArray(s.spareTypes) ? s.spareTypes : [];
+  const oemItems = Array.isArray(s.oemItems) ? s.oemItems : [];
+  const wearItems = Array.isArray(s.wearItems) ? s.wearItems : [];
+  const serviceTypes = Array.isArray(s.serviceTypes) ? s.serviceTypes : [];
+  const upgradeItems = Array.isArray(s.upgradeItems) ? s.upgradeItems : [];
+  const brochureUrl = resolveAssetUrl(s.brochurePdf || "");
+
+  const enquiryHref = (subject) => `mailto:${contact.email}?subject=${encodeURIComponent(subject)}`;
+
   return (
     <PageShell testid="spares-page">
       <PageHero
-        kicker="Spares & Service"
-        title={<>Keep every machine<br />running.</>}
-        intro="Genuine OEM spares, preventive-maintenance contracts and rapid breakdown support for every Prochem Tapasya machine — regardless of installation year or geography."
+        kicker={hero.kicker || "Spares & Service"}
+        title={renderLines(hero.title || "Keep every machine\nrunning.")}
+        intro={hero.intro}
         testid="spares-hero"
       />
+
+      {brochureUrl && (
+        <section className="bg-white border-b border-black/10">
+          <div className="mx-auto max-w-[1600px] px-6 md:px-12 py-6 flex items-center justify-between flex-wrap gap-4">
+            <span className="font-mono uppercase text-xs tracking-[0.25em] text-ink/60">Spares & AMC Catalogue</span>
+            <a
+              href={brochureUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="spares-brochure-pdf"
+              className="inline-flex items-center gap-2 bg-ink text-white px-5 py-3 font-mono uppercase text-xs tracking-[0.15em] hover:bg-prochem-red transition-colors"
+            >
+              <Download size={14} /> Download Brochure (PDF)
+            </a>
+          </div>
+        </section>
+      )}
 
       <Section index={1} kicker="Spare Parts" title="Available for every machine we've built." testid="section-spare-parts"
         note="Send us the machine tag or GA number and we'll return an availability & delivery quote within one business day.">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {SPARE_TYPES.map((s, i) => (
-            <motion.div key={s.title} custom={i} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true }} className="bg-white border border-black/10 p-6">
-              <s.icon size={24} className="text-prochem-red" />
-              <h3 className="mt-5 font-display uppercase tracking-tight text-2xl text-ink">{s.title}</h3>
-              <p className="mt-3 text-ink/70">{s.body}</p>
-            </motion.div>
-          ))}
+          {spareTypes.map((sp, i) => {
+            const Icon = SPARE_ICONS[i % SPARE_ICONS.length];
+            return (
+              <motion.div key={`${sp.title}-${i}`} custom={i} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true }} className="bg-white border border-black/10 p-6">
+                <Icon size={24} className="text-prochem-red" />
+                <h3 className="mt-5 font-display uppercase tracking-tight text-2xl text-ink">{sp.title}</h3>
+                <p className="mt-3 text-ink/70">{sp.body}</p>
+              </motion.div>
+            );
+          })}
         </div>
       </Section>
 
       <Section alt index={2} kicker="OEM Parts" title="Genuine parts, unchanged specs." testid="section-oem"
         note="Every OEM part is manufactured against the original drawing with material traceability and inspection report.">
         <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-16">
-          {[
-            "Impellers, choppers and shafts — Saizoner / RMG / RG",
-            "FBD product containers, bag filters and gaskets",
-            "Blender container clamps, seals and drive components",
-            "Coating pan drives, spray guns and nozzles",
-            "PLC / HMI panels and I/O cards",
-            "Instrumentation — load cells, RTDs, pressure transducers",
-          ].map((li) => (
-            <li key={li} className="flex items-start gap-3 border-b border-black/10 py-4">
+          {oemItems.map((li, i) => (
+            <li key={`${li}-${i}`} className="flex items-start gap-3 border-b border-black/10 py-4">
               <span className="font-mono text-xs text-prochem-red pt-1">•</span>
               <span className="text-ink/80 text-lg">{li}</span>
             </li>
@@ -64,9 +88,9 @@ export default function SparesPage() {
 
       <Section index={3} kicker="Wear & Replacement Parts" title="Fast movers, always stocked." testid="section-wear">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-          {["Screens & sieves", "Beaters & blades", "Filter bags", "Gaskets & O-rings", "Bushings & seals", "Spray nozzles", "Load-cell cables", "Sight-glass sets"].map((i) => (
-            <span key={i} className="border border-black/15 bg-white px-4 py-3 font-mono uppercase text-xs tracking-[0.15em] text-ink/70">
-              {i}
+          {wearItems.map((w, i) => (
+            <span key={`${w}-${i}`} className="border border-black/15 bg-white px-4 py-3 font-mono uppercase text-xs tracking-[0.15em] text-ink/70">
+              {w}
             </span>
           ))}
         </div>
@@ -74,28 +98,24 @@ export default function SparesPage() {
 
       <Section dark index={4} kicker="Service" title="Preventive & responsive." testid="section-service">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {SERVICE_TYPES.map((s, i) => (
-            <motion.div key={s.title} custom={i} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true }} className="border border-white/15 p-6">
-              <s.icon size={24} className="text-prochem-red" />
-              <h3 className="mt-5 font-display uppercase tracking-tight text-2xl text-white">{s.title}</h3>
-              <p className="mt-3 text-white/70">{s.body}</p>
-            </motion.div>
-          ))}
+          {serviceTypes.map((sv, i) => {
+            const Icon = SERVICE_ICONS[i % SERVICE_ICONS.length];
+            return (
+              <motion.div key={`${sv.title}-${i}`} custom={i} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true }} className="border border-white/15 p-6">
+                <Icon size={24} className="text-prochem-red" />
+                <h3 className="mt-5 font-display uppercase tracking-tight text-2xl text-white">{sv.title}</h3>
+                <p className="mt-3 text-white/70">{sv.body}</p>
+              </motion.div>
+            );
+          })}
         </div>
       </Section>
 
       <Section index={5} kicker="Machine Upgrades" title="Modernise, don't replace." testid="section-upgrades"
         note="Extend the life of your installed base with targeted upgrades.">
         <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-16">
-          {[
-            "Legacy relay-logic to modern PLC (Siemens / Allen-Bradley)",
-            "Colour HMI upgrade with recipe control and audit trail",
-            "21 CFR Part 11 compliance retrofit",
-            "Containment retrofit — split-butterfly / RTP valves",
-            "Load-cell & torque monitoring for endpoint detection",
-            "Energy-efficiency retrofit on drives (VFD conversion)",
-          ].map((li) => (
-            <li key={li} className="flex items-start gap-3 border-b border-black/10 py-4">
+          {upgradeItems.map((li, i) => (
+            <li key={`${li}-${i}`} className="flex items-start gap-3 border-b border-black/10 py-4">
               <span className="font-mono text-xs text-prochem-red pt-1">→</span>
               <span className="text-ink/80 text-lg">{li}</span>
             </li>
@@ -138,7 +158,7 @@ export default function SparesPage() {
           { name: "company", label: "Company", placeholder: "Site / plant name", required: true },
           { name: "email", label: "Email", placeholder: "you@company.com", type: "email", required: true },
           { name: "phone", label: "Phone", placeholder: "+91 ..." },
-          { name: "machine-model", label: "Machine Model", placeholder: "e.g. Saizoner SZ-400", required: true },
+          { name: "machine-model", label: "Machine Model", placeholder: "e.g. HSMG-400", required: true },
           { name: "tag-ga", label: "Machine Tag / GA No.", placeholder: "Nameplate tag or GA number" },
           { name: "part-required", label: "Part Required", placeholder: "e.g. FBD polyester bag filter, 5 nos.", required: true },
           { name: "quantity", label: "Quantity", placeholder: "e.g. 5" },

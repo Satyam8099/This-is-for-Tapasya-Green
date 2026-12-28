@@ -1,43 +1,50 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import { PRODUCTS, img } from "@/lib/site-data";
+import { useSiteData } from "@/contexts/SiteDataContext";
 
 export default function Products() {
   const navigate = useNavigate();
+  const { featuredProducts, getPage, resolveImg } = useSiteData();
+  const section = getPage("home").sections?.products || {};
+  const kicker = section.kicker || "(Products)";
+  const heading = section.heading || "The Machine Line";
+  const note =
+    section.note ||
+    "Twelve validated systems covering the complete solid dosage workflow — built for lab scale to commercial output.";
+
   return (
     <section id="products" data-testid="products-section" className="bg-background">
       <div className="mx-auto max-w-[1600px] px-6 md:px-12 py-28 md:py-40">
         <div className="mb-16 flex items-end justify-between flex-wrap gap-6">
           <div>
             <span className="font-mono uppercase text-xs tracking-[0.3em] text-prochem-red">
-              (Products)
+              {kicker}
             </span>
             <h2 className="mt-4 font-display font-bold uppercase tracking-tighter leading-none text-5xl md:text-7xl text-ink">
-              The Machine Line
+              {heading}
             </h2>
           </div>
           <p className="max-w-sm text-ink/60 text-base md:text-lg">
-            Twelve validated systems covering the complete solid dosage workflow — built for
-            lab scale to commercial output.
+            {note}
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6">
-          {PRODUCTS.map((p, i) => (
+          {featuredProducts.map((p, i) => (
             <motion.article
-              key={p.name}
+              key={`${p.slug || p.name}-${i}`}
               data-testid={`product-card-${i}`}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.6, delay: (i % 3) * 0.08, ease: [0.16, 1, 0.3, 1] }}
               onClick={p.to ? () => navigate(p.to) : undefined}
-              className={`group relative ${p.span} bg-white border border-black/10 overflow-hidden ${p.to ? "cursor-pointer" : ""}`}
+              className={`group relative ${p.span || "md:col-span-4"} bg-white border border-black/10 overflow-hidden ${p.to ? "cursor-pointer" : ""}`}
             >
               <div className={`clip-frame ${p.feature ? "aspect-[16/10]" : "aspect-[4/3]"}`}>
                 <img
-                  src={img(p.img)}
+                  src={resolveImg(p.img)}
                   alt={p.name}
                   loading="lazy"
                   className="h-full w-full object-cover grayscale-[35%] group-hover:grayscale-0"

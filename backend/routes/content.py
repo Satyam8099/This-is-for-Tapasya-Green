@@ -2,7 +2,7 @@ from fastapi import APIRouter, HTTPException, Depends
 from bson import ObjectId
 from datetime import datetime, timezone
 
-from auth import require_staff, require_admin
+from auth import require_staff
 
 router = APIRouter()
 
@@ -11,13 +11,31 @@ def _now():
     return datetime.now(timezone.utc).isoformat()
 
 
+def _serialize(doc):
+    if not doc:
+        return doc
+    d = dict(doc)
+    d["id"] = str(d.pop("_id"))
+    return d
+
+
+def _parse_oid(doc_id: str) -> ObjectId:
+    try:
+        return ObjectId(doc_id)
+    except Exception:
+        raise HTTPException(status_code=400, detail="Invalid document id")
+
+
 # ---------- Generic slug CRUD helpers ----------
-async def _list(coll, q=None):
+async def _list(coll, q=None, sort_spec=None):
     from server import db
-    docs = await db[coll].find(q or {}).sort("created_at", -1).to_list(1000)
-    for d in docs:
-        d["id"] = str(d.pop("_id"))
-    return docs
+    cursor = db[coll].find(q or {})
+    if sort_spec:
+        cursor = cursor.sort(sort_spec)
+    else:
+        cursor = cursor.sort("created_at", -1)
+    docs = await cursor.to_list(1000)
+    return [_serialize(d) for d in docs]
 
 
 async def _get_by_slug(coll, slug):
@@ -25,34 +43,65 @@ async def _get_by_slug(coll, slug):
     d = await db[coll].find_one({"slug": slug})
     if not d:
         raise HTTPException(status_code=404, detail=f"{coll[:-1]} not found")
-    d["id"] = str(d.pop("_id"))
-    return d
+    return _serialize(d)
 
 
 async def _upsert_by_slug(coll, payload):
     from server import db
-    if "slug" not in payload:
+    slug = (payload.get("slug") or "").strip()
+    if not slug:
         raise HTTPException(status_code=400, detail="slug required")
-    payload = {**payload, "updated_at": _now()}
-    existing = await db[coll].find_one({"slug": payload["slug"]})
+    clean = {k: v for k, v in payload.items() if k not in ("id", "_id")}
+    clean["slug"] = slug
+    clean["updated_at"] = _now()
+    existing = await db[coll].find_one({"slug": slug})
     if existing:
-        await db[coll].update_one({"_id": existing["_id"]}, {"$set": payload})
+        await db[coll].update_one({"_id": existing["_id"]}, {"$set": clean})
         return {"id": str(existing["_id"]), "created": False}
-    payload["created_at"] = _now()
-    res = await db[coll].insert_one(payload)
+    clean["created_at"] = _now()
+    res = await db[coll].insert_one(clean)
     return {"id": str(res.inserted_id), "created": True}
 
 
 async def _delete_by_id(coll, doc_id):
     from server import db
-    r = await db[coll].delete_one({"_id": ObjectId(doc_id)})
+    r = await db[coll].delete_one({"_id": _parse_oid(doc_id)})
     return {"ok": r.deleted_count == 1}
+
+
+# ============ SITE BOOTSTRAP (single request for public site) ============
+@router.get("/site-bootstrap", tags=["public"])
+async def site_bootstrap():
+    from server import db
+
+    settings_doc = await db.settings.find_one({"_id": "site"})
+    if settings_doc:
+        settings_doc.pop("_id", None)
+    else:
+        settings_doc = {"contact": {}, "social": {}, "seo": {}}
+
+    categories = await _list("categories", sort_spec=[("order", 1), ("created_at", 1)])
+    products = await _list("products", sort_spec=[("order", 1), ("created_at", 1)])
+    pages = await _list("pages", sort_spec=[("slug", 1)])
+    blog = await _list("blog_posts", {"status": {"$ne": "draft"}}, sort_spec=[("date", -1), ("created_at", -1)])
+    news = await _list("news_items", sort_spec=[("date", -1), ("created_at", -1)])
+    events = await _list("events", sort_spec=[("date", 1), ("created_at", 1)])
+
+    return {
+        "settings": settings_doc,
+        "categories": categories,
+        "products": products,
+        "pages": pages,
+        "blog": blog,
+        "news": news,
+        "events": events,
+    }
 
 
 # ============ PRODUCTS ============
 @router.get("/products", tags=["public"])
 async def list_products():
-    return await _list("products")
+    return await _list("products", sort_spec=[("order", 1), ("created_at", 1)])
 
 
 @router.get("/products/{slug}", tags=["public"])
@@ -73,7 +122,7 @@ async def delete_product(doc_id: str, staff=Depends(require_staff)):
 # ============ CATEGORIES ============
 @router.get("/categories", tags=["public"])
 async def list_categories():
-    return await _list("categories")
+    return await _list("categories", sort_spec=[("order", 1), ("created_at", 1)])
 
 
 @router.put("/admin/categories", tags=["admin"])
@@ -89,7 +138,7 @@ async def delete_category(doc_id: str, staff=Depends(require_staff)):
 # ============ BLOG ============
 @router.get("/blog", tags=["public"])
 async def list_blog():
-    return await _list("blog_posts")
+    return await _list("blog_posts", sort_spec=[("date", -1), ("created_at", -1)])
 
 
 @router.get("/blog/{slug}", tags=["public"])
@@ -125,23 +174,21 @@ async def delete_blog_cat(doc_id: str, staff=Depends(require_staff)):
 # ============ NEWS & EVENTS ============
 @router.get("/news", tags=["public"])
 async def list_news():
-    from server import db
-    docs = await db.news_items.find({}).sort("date", -1).to_list(200)
-    for d in docs:
-        d["id"] = str(d.pop("_id"))
-    return docs
+    return await _list("news_items", sort_spec=[("date", -1), ("created_at", -1)])
 
 
 @router.put("/admin/news", tags=["admin"])
 async def upsert_news(payload: dict, staff=Depends(require_staff)):
     from server import db
-    if "id" in payload and payload["id"]:
-        _id = ObjectId(payload.pop("id"))
-        payload["updated_at"] = _now()
-        await db.news_items.update_one({"_id": _id}, {"$set": payload})
+    clean = {k: v for k, v in payload.items() if k != "_id"}
+    doc_id = clean.pop("id", None)
+    if doc_id:
+        _id = _parse_oid(doc_id)
+        clean["updated_at"] = _now()
+        await db.news_items.update_one({"_id": _id}, {"$set": clean})
         return {"id": str(_id), "created": False}
-    payload["created_at"] = _now()
-    res = await db.news_items.insert_one(payload)
+    clean["created_at"] = _now()
+    res = await db.news_items.insert_one(clean)
     return {"id": str(res.inserted_id), "created": True}
 
 
@@ -152,23 +199,21 @@ async def delete_news(doc_id: str, staff=Depends(require_staff)):
 
 @router.get("/events", tags=["public"])
 async def list_events():
-    from server import db
-    docs = await db.events.find({}).sort("date", 1).to_list(200)
-    for d in docs:
-        d["id"] = str(d.pop("_id"))
-    return docs
+    return await _list("events", sort_spec=[("date", 1), ("created_at", 1)])
 
 
 @router.put("/admin/events", tags=["admin"])
 async def upsert_event(payload: dict, staff=Depends(require_staff)):
     from server import db
-    if "id" in payload and payload["id"]:
-        _id = ObjectId(payload.pop("id"))
-        payload["updated_at"] = _now()
-        await db.events.update_one({"_id": _id}, {"$set": payload})
+    clean = {k: v for k, v in payload.items() if k != "_id"}
+    doc_id = clean.pop("id", None)
+    if doc_id:
+        _id = _parse_oid(doc_id)
+        clean["updated_at"] = _now()
+        await db.events.update_one({"_id": _id}, {"$set": clean})
         return {"id": str(_id), "created": False}
-    payload["created_at"] = _now()
-    res = await db.events.insert_one(payload)
+    clean["created_at"] = _now()
+    res = await db.events.insert_one(clean)
     return {"id": str(res.inserted_id), "created": True}
 
 
@@ -184,18 +229,22 @@ async def get_page(slug: str):
     d = await db.pages.find_one({"slug": slug})
     if not d:
         return {"slug": slug, "seo": {}, "sections": {}}
-    d["id"] = str(d.pop("_id"))
-    return d
+    return _serialize(d)
 
 
 @router.get("/admin/pages", tags=["admin"])
 async def list_pages(staff=Depends(require_staff)):
-    return await _list("pages")
+    return await _list("pages", sort_spec=[("slug", 1)])
 
 
 @router.put("/admin/pages", tags=["admin"])
 async def upsert_page(payload: dict, staff=Depends(require_staff)):
     return await _upsert_by_slug("pages", payload)
+
+
+@router.delete("/admin/pages/{doc_id}", tags=["admin"])
+async def delete_page(doc_id: str, staff=Depends(require_staff)):
+    return await _delete_by_id("pages", doc_id)
 
 
 # ============ SETTINGS ============
@@ -212,6 +261,7 @@ async def get_settings():
 @router.put("/admin/settings", tags=["admin"])
 async def update_settings(payload: dict, staff=Depends(require_staff)):
     from server import db
-    payload["updated_at"] = _now()
-    await db.settings.update_one({"_id": "site"}, {"$set": payload}, upsert=True)
+    clean = {k: v for k, v in payload.items() if k not in ("_id", "id")}
+    clean["updated_at"] = _now()
+    await db.settings.update_one({"_id": "site"}, {"$set": clean}, upsert=True)
     return {"ok": True}

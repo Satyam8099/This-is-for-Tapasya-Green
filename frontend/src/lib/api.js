@@ -1,12 +1,14 @@
 import axios from "axios";
 
-const apiOrigin = (
+export const API_ORIGIN = (
   process.env.REACT_APP_BACKEND_URL ||
   process.env.REACT_APP_API_URL ||
   "https://this-is-for-tapasya-green.onrender.com"
-).replace(/\/+$/, "");
+)
+  .replace(/\/+$/, "")
+  .replace(/\/api$/, "");
 
-const baseURL = apiOrigin.endsWith("/api") ? apiOrigin : `${apiOrigin}/api`;
+const baseURL = `${API_ORIGIN}/api`;
 
 const api = axios.create({ baseURL });
 
@@ -29,6 +31,20 @@ api.interceptors.response.use(
     return Promise.reject(err);
   },
 );
+
+/**
+ * Turn backend-relative asset paths (/api/files/...) into absolute URLs
+ * pointing at API_ORIGIN so images & PDFs work when frontend and backend
+ * live on different domains.
+ */
+export function resolveAssetUrl(value) {
+  if (!value || typeof value !== "string") return "";
+  const trimmed = value.trim();
+  if (!trimmed) return "";
+  if (trimmed.startsWith("/api/files/")) return `${API_ORIGIN}${trimmed}`;
+  if (trimmed.startsWith("api/files/")) return `${API_ORIGIN}/${trimmed}`;
+  return trimmed;
+}
 
 export function formatApiError(detail) {
   if (detail == null) return "Something went wrong. Please try again.";

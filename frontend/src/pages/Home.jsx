@@ -10,9 +10,11 @@ import Products from "@/components/site/Products";
 import EditorialMarquee from "@/components/site/EditorialMarquee";
 import GlobalOps from "@/components/site/GlobalOps";
 import Footer from "@/components/site/Footer";
+import { usePageSeo } from "@/contexts/SiteDataContext";
 
 export default function Home() {
   useLenis();
+  usePageSeo("home");
   const location = useLocation();
 
   useEffect(() => {

@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import { NAV_LINKS, CATEGORIES } from "@/lib/site-data";
+import { NAV_LINKS } from "@/lib/site-data";
+import { useSiteData } from "@/contexts/SiteDataContext";
 import { useNavigate } from "react-router-dom";
 
 const Logo = () => (
@@ -20,6 +21,7 @@ const Logo = () => (
 );
 
 function MegaMenu({ open, onClose }) {
+  const { categories: CATEGORIES } = useSiteData();
   const [active, setActive] = useState(0);
   const navigate = useNavigate();
 
@@ -35,7 +37,8 @@ function MegaMenu({ open, onClose }) {
     navigate(`/product/${slug}`);
   };
 
-  const category = CATEGORIES[active];
+  const safeIdx = active < CATEGORIES.length ? active : 0;
+  const category = CATEGORIES[safeIdx] || { name: "", tagline: "", products: [] };
 
   return (
     <AnimatePresence>
@@ -143,6 +146,7 @@ function MegaMenu({ open, onClose }) {
 }
 
 function MobileMenu({ open, onClose }) {
+  const { categories: CATEGORIES } = useSiteData();
   const [openCat, setOpenCat] = useState(null);
   const navigate = useNavigate();
 

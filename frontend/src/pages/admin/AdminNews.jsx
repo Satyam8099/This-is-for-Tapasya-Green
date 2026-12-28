@@ -1,9 +1,12 @@
 import { useEffect, useState } from "react";
 import api from "@/lib/api";
+import { useSiteData } from "@/contexts/SiteDataContext";
 import { Save, Plus, Trash2 } from "lucide-react";
+import { ImageField, FileField } from "./ResourceManager";
 
 /* News & Events combined page — news_items and events collections */
 export default function AdminNews() {
+  const { refreshSiteData } = useSiteData();
   const [tab, setTab] = useState("news");
   const [items, setItems] = useState([]);
   const [current, setCurrent] = useState(null);
@@ -13,29 +16,61 @@ export default function AdminNews() {
   const adminEndpoint = tab === "news" ? "/admin/news" : "/admin/events";
 
   const load = () => api.get(endpoint).then((r) => setItems(r.data));
-  useEffect(() => { load(); }, [tab]);
+  useEffect(() => {
+    load();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tab]);
 
-  const empty = () => tab === "news"
-    ? { date: "", tag: "", title: "", body: "" }
-    : { date: "", endDate: "", tag: "", title: "", venue: "", hall: "", body: "", cta: "" };
+  const empty = () =>
+    tab === "news"
+      ? { date: "", tag: "", title: "", body: "", image: "", attachment: "" }
+      : { date: "", endDate: "", tag: "", title: "", venue: "", hall: "", body: "", cta: "", image: "", attachment: "" };
 
   const save = async () => {
-    try { await api.put(adminEndpoint, current); setMsg("Saved"); load(); setTimeout(() => setMsg(""), 1500); }
-    catch (e) { setMsg(e.response?.data?.detail || "Save failed"); }
+    try {
+      await api.put(adminEndpoint, current);
+      setMsg("Saved");
+      await load();
+      refreshSiteData();
+      setTimeout(() => setMsg(""), 1500);
+    } catch (e) {
+      setMsg(e.response?.data?.detail || "Save failed");
+    }
   };
+
   const remove = async (it) => {
     if (!window.confirm("Delete?")) return;
     await api.delete(`${adminEndpoint}/${it.id}`);
     if (current?.id === it.id) setCurrent(null);
-    load();
+    await load();
+    refreshSiteData();
   };
 
   const inputCls = "w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue";
   const label = "font-mono uppercase text-[0.6rem] tracking-[0.2em] text-ink/50 block mb-1";
 
-  const fields = tab === "news"
-    ? [{ n: "date", l: "Date", t: "date" }, { n: "tag", l: "Tag" }, { n: "title", l: "Title", w: 2 }, { n: "body", l: "Body", t: "textarea", w: 2 }]
-    : [{ n: "date", l: "Start Date", t: "date" }, { n: "endDate", l: "End Date", t: "date" }, { n: "tag", l: "Tag" }, { n: "cta", l: "CTA Label" }, { n: "title", l: "Title", w: 2 }, { n: "venue", l: "Venue" }, { n: "hall", l: "Hall / Booth" }, { n: "body", l: "Body", t: "textarea", w: 2 }];
+  const fields =
+    tab === "news"
+      ? [
+          { n: "date", l: "Date", t: "date" },
+          { n: "tag", l: "Tag" },
+          { n: "title", l: "Title", w: 2 },
+          { n: "body", l: "Body", t: "textarea", w: 2 },
+          { n: "image", l: "Image (optional)", t: "image", w: 2 },
+          { n: "attachment", l: "PDF Attachment (optional)", t: "file", w: 2 },
+        ]
+      : [
+          { n: "date", l: "Start Date", t: "date" },
+          { n: "endDate", l: "End Date", t: "date" },
+          { n: "tag", l: "Tag" },
+          { n: "cta", l: "CTA Label" },
+          { n: "title", l: "Title", w: 2 },
+          { n: "venue", l: "Venue" },
+          { n: "hall", l: "Hall / Booth" },
+          { n: "body", l: "Body", t: "textarea", w: 2 },
+          { n: "image", l: "Event Banner (optional)", t: "image", w: 2 },
+          { n: "attachment", l: "Event Brochure PDF (optional)", t: "file", w: 2 },
+        ];
 
   return (
     <div className="p-8 md:p-12" data-testid="admin-news">
@@ -71,10 +106,35 @@ export default function AdminNews() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {fields.map((f) => (
                   <div key={f.n} className={f.w === 2 ? "md:col-span-2" : ""}>
-                    <span className={label}>{f.l}</span>
-                    {f.t === "textarea"
-                      ? <textarea rows={5} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
-                      : <input type={f.t || "text"} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />}
+                    {f.t === "image" ? (
+                      <ImageField
+                        label={f.l}
+                        value={current[f.n] || ""}
+                        folder="news"
+                        testid={`news-${f.n}`}
+                        onChange={(v) => setCurrent({ ...current, [f.n]: v })}
+                      />
+                    ) : f.t === "file" ? (
+                      <FileField
+                        label={f.l}
+                        value={current[f.n] || ""}
+                        folder="news"
+                        accept="application/pdf,.pdf"
+                        buttonLabel="Upload PDF"
+                        testid={`news-${f.n}`}
+                        onChange={(v) => setCurrent({ ...current, [f.n]: v })}
+                      />
+                    ) : f.t === "textarea" ? (
+                      <>
+                        <span className={label}>{f.l}</span>
+                        <textarea rows={5} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
+                      </>
+                    ) : (
+                      <>
+                        <span className={label}>{f.l}</span>
+                        <input type={f.t || "text"} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
+                      </>
+                    )}
                   </div>
                 ))}
               </div>

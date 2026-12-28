@@ -2,8 +2,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowDownRight } from "lucide-react";
 import { scrollToId } from "@/hooks/useLenis";
-
-const LINES = ["INTEGRATED", "PROCESS", "SOLUTIONS"];
+import { useSiteData } from "@/contexts/SiteDataContext";
 
 const lineWrap = {
   hidden: {},
@@ -15,6 +14,15 @@ const lineVar = {
 };
 
 export default function Hero() {
+  const { getPage } = useSiteData();
+  const hero = getPage("home").sections?.hero || {};
+  const lines = Array.isArray(hero.lines) && hero.lines.length > 0 ? hero.lines : ["INTEGRATED", "PROCESS", "SOLUTIONS"];
+  const kicker = hero.kicker || "Est. 1962 — Granulation Engineering";
+  const intro =
+    hero.intro ||
+    "An innovative granulation company partnering pharmaceutical, nutraceutical and food entities worldwide — from lab scale to many tonnes a day.";
+  const ctaLabel = hero.ctaLabel || "Explore Machines";
+
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const yShapeA = useTransform(scrollYProgress, [0, 1], [0, -180]);
@@ -46,24 +54,24 @@ export default function Hero() {
         >
           <span className="h-px w-16 bg-ink/40" />
           <span className="font-mono uppercase text-xs tracking-[0.3em] text-ink/60">
-            Est. 1962 — Granulation Engineering
+            {kicker}
           </span>
         </motion.div>
 
         <motion.h1
           style={{ y: yText }}
-          aria-label="Integrated Process Solutions"
+          aria-label={lines.join(" ")}
           variants={lineWrap}
           initial="hidden"
           animate="show"
           className="font-display font-bold uppercase leading-[0.85] tracking-tighter text-[3.4rem] sm:text-7xl md:text-8xl lg:text-[8.5rem] text-ink"
         >
-          {LINES.map((line, i) => (
-            <span key={line} className="block overflow-hidden">
+          {lines.map((line, i) => (
+            <span key={`${line}-${i}`} className="block overflow-hidden">
               <motion.span variants={lineVar} className="block">
-                {i === 2 ? (
+                {i === lines.length - 1 ? (
                   <span>
-                    SOLUTIONS<span className="text-prochem-red">.</span>
+                    {line}<span className="text-prochem-red">.</span>
                   </span>
                 ) : (
                   line
@@ -80,15 +88,14 @@ export default function Hero() {
           className="mt-12 flex flex-col md:flex-row md:items-end gap-8 md:justify-between"
         >
           <p className="max-w-md text-base md:text-lg text-ink/70 leading-relaxed">
-            An innovative granulation company partnering pharmaceutical, nutraceutical and food
-            entities worldwide — from lab scale to many tonnes a day.
+            {intro}
           </p>
           <button
             data-testid="hero-cta"
             onClick={() => scrollToId("products")}
             className="group inline-flex items-center gap-3 bg-prochem-red text-white pl-8 pr-6 py-4 font-mono uppercase text-sm tracking-[0.15em] hover:bg-ink transition-colors self-start"
           >
-            Explore Machines
+            {ctaLabel}
             <ArrowDownRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:translate-y-1" />
           </button>
         </motion.div>

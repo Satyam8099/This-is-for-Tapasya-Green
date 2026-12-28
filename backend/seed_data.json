@@ -1,0 +1,5906 @@
+{
+  "categories": [
+    {
+      "slug": "granulating",
+      "name": "Granulating",
+      "tagline": "High shear granulation & binder preparation",
+      "order": 1
+    },
+    {
+      "slug": "drying",
+      "name": "Drying",
+      "tagline": "Fluid bed, tray & vacuum drying",
+      "order": 2
+    },
+    {
+      "slug": "milling",
+      "name": "Milling",
+      "tagline": "Cone mills, multi mills & sifters",
+      "order": 3
+    },
+    {
+      "slug": "blending",
+      "name": "Blending",
+      "tagline": "Tumble, ribbon & shear blending",
+      "order": 4
+    },
+    {
+      "slug": "material-handling",
+      "name": "Material Handling",
+      "tagline": "IBCs, elevators, tippers & weighing",
+      "order": 5
+    },
+    {
+      "slug": "cleaning",
+      "name": "Cleaning",
+      "tagline": "Bin washing & CIP / WIP skids",
+      "order": 6
+    }
+  ],
+  "products": [
+    {
+      "slug": "high-shear-mixer-granulator",
+      "category": "granulating",
+      "categoryName": "Granulating",
+      "name": "High Shear Mixer Granulator",
+      "tag": "Wet Granulation",
+      "hero": "/products/high-shear-mixer-granulator/1.jpg",
+      "hero1": "/products/high-shear-mixer-granulator/2.jpg",
+      "short": "Bottom-drive high-shear mixer granulator for reproducible wet granulation at pilot and commercial scale.",
+      "overview": "",
+      "gallery": [
+        "/products/high-shear-mixer-granulator/2.jpg",
+        "/products/high-shear-mixer-granulator/3.jpg",
+        "/products/high-shear-mixer-granulator/4.jpg"
+      ],
+      "datasheet": "/products/high-shear-mixer-granulator/datasheet.pdf",
+      "datasheetSize": "2.9 MB",
+      "quickSpecs": [
+        {
+          "label": "Bowl Volume",
+          "value": "10 – 1200 L"
+        },
+        {
+          "label": "Discharge",
+          "value": "Pneumatic side / bottom"
+        },
+        {
+          "label": "Chopper",
+          "value": "Independent motor"
+        },
+        {
+          "label": "Utilities",
+          "value": "CIP / WIP ready"
+        }
+      ],
+      "keyFeatures": [
+        "Bottom-driven impeller for compact footprint and cGMP sealing",
+        "Independent chopper for controlled lump breaking",
+        "Endpoint detection via load cells and impeller torque",
+        "Product bowl designed for CIP / WIP with rotating spray balls",
+        "Wet mass discharge directly into FBD or wet mill"
+      ],
+      "techSpecs": [
+        {
+          "k": "Bowl Volume",
+          "v": "10 L – 1200 L"
+        },
+        {
+          "k": "Working Volume",
+          "v": "30 – 70 %"
+        },
+        {
+          "k": "Impeller Speed",
+          "v": "50 – 300 rpm"
+        },
+        {
+          "k": "Chopper Speed",
+          "v": "1500 / 3000 rpm"
+        },
+        {
+          "k": "Motor (Impeller)",
+          "v": "3 – 75 kW"
+        },
+        {
+          "k": "Motor (Chopper)",
+          "v": "1.1 – 11 kW"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        },
+        {
+          "k": "Control",
+          "v": "PLC + HMI, 21 CFR Part 11 ready"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Bowl (L)",
+          "Working (kg)",
+          "Impeller (kW)"
+        ],
+        "rows": [
+          [
+            "HSMG-10",
+            "10",
+            "2 – 6",
+            "1.5"
+          ],
+          [
+            "HSMG-150",
+            "150",
+            "30 – 90",
+            "11"
+          ],
+          [
+            "HSMG-400",
+            "400",
+            "80 – 240",
+            "22"
+          ],
+          [
+            "HSMG-800",
+            "800",
+            "160 – 480",
+            "45"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Fine chemicals"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Pre-weighed excipients and API are charged into the bowl via IBC or manual dispensary."
+        },
+        {
+          "n": "02",
+          "title": "Dry Mix",
+          "body": "Impeller runs at low speed to homogenise the dry blend before liquid binder addition."
+        },
+        {
+          "n": "03",
+          "title": "Wet Granulation",
+          "body": "Binder solution is metered through the top port while the impeller and chopper build granules."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Wet mass is discharged through a bottom / side port directly into the FBD or wet mill."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": "2.9 MB",
+          "href": "/products/high-shear-mixer-granulator/datasheet.pdf",
+          "filename": "high-shear-mixer-granulator-datasheet.pdf"
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 1,
+      "span": "md:col-span-8",
+      "feature": true,
+      "order": 1,
+      "seo": {
+        "title": "High Shear Mixer Granulator | Prochem Tapasya",
+        "description": "Bottom-drive high-shear mixer granulator for reproducible wet granulation at pilot and commercial scale.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "high-shear-mixer-granulator-r2t",
+      "category": "granulating",
+      "categoryName": "Granulating",
+      "name": "High Shear Mixer Granulator - R2T",
+      "tag": "R2T · Lab & Pilot Scale",
+      "hero": "/products/high-shear-mixer-granulator-r2t/1.jpg",
+      "hero1": "/products/high-shear-mixer-granulator-r2t/2.jpg",
+      "short": "Compact R2T high-shear mixer granulator for formulation development, scale-up trials and small-batch production.",
+      "overview": "",
+      "gallery": [
+        "/products/high-shear-mixer-granulator-r2t/2.jpg",
+        "/products/high-shear-mixer-granulator-r2t/3.jpg",
+        "/products/high-shear-mixer-granulator-r2t/4.jpg"
+      ],
+      "datasheet": "/products/high-shear-mixer-granulator-r2t/datasheet.pdf",
+      "datasheetSize": "279 KB",
+      "quickSpecs": [
+        {
+          "label": "Bowl Volume",
+          "value": "2 – 25 L"
+        },
+        {
+          "label": "Impeller",
+          "value": "VFD driven"
+        },
+        {
+          "label": "Chopper",
+          "value": "Independent"
+        },
+        {
+          "label": "Mounting",
+          "value": "Tabletop / mobile"
+        }
+      ],
+      "keyFeatures": [
+        "Lab-scale geometry matched to production HSMG for direct scale-up",
+        "Interchangeable bowls for 2 L to 25 L working range",
+        "Full process data logging for DoE and QbD studies",
+        "cGMP tabletop execution with castors for suite-to-suite mobility",
+        "Recipe-based PLC control identical to production models"
+      ],
+      "techSpecs": [
+        {
+          "k": "Bowl Volume",
+          "v": "2 L – 25 L (interchangeable)"
+        },
+        {
+          "k": "Working Volume",
+          "v": "30 – 70 %"
+        },
+        {
+          "k": "Impeller Speed",
+          "v": "50 – 500 rpm (VFD)"
+        },
+        {
+          "k": "Chopper Speed",
+          "v": "1500 / 3000 rpm"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        },
+        {
+          "k": "Control",
+          "v": "PLC + HMI, data logging"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Bowl (L)",
+          "Working (kg)"
+        ],
+        "rows": [
+          [
+            "R2T-2",
+            "2",
+            "0.4 – 1.2"
+          ],
+          [
+            "R2T-6",
+            "6",
+            "1.2 – 3.6"
+          ],
+          [
+            "R2T-10",
+            "10",
+            "2 – 6"
+          ],
+          [
+            "R2T-25",
+            "25",
+            "5 – 15"
+          ]
+        ]
+      },
+      "applications": [
+        "Formulation development",
+        "Scale-up trials",
+        "Clinical batches"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Pre-weighed excipients and API are charged into the bowl via IBC or manual dispensary."
+        },
+        {
+          "n": "02",
+          "title": "Dry Mix",
+          "body": "Impeller runs at low speed to homogenise the dry blend before liquid binder addition."
+        },
+        {
+          "n": "03",
+          "title": "Wet Granulation",
+          "body": "Binder solution is metered through the top port while the impeller and chopper build granules."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Wet mass is discharged through a bottom / side port directly into the FBD or wet mill."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": "279 KB",
+          "href": "/products/high-shear-mixer-granulator-r2t/datasheet.pdf",
+          "filename": "high-shear-mixer-granulator-r2t-datasheet.pdf"
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 2,
+      "seo": {
+        "title": "High Shear Mixer Granulator - R2T | Prochem Tapasya",
+        "description": "Compact R2T high-shear mixer granulator for formulation development, scale-up trials and small-batch production.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "binder-preparation-vessel",
+      "category": "granulating",
+      "categoryName": "Granulating",
+      "name": "Binder Preparation Vessel",
+      "tag": "Binder / Paste Preparation",
+      "hero": "/products/binder-preparation-vessel/1.jpg",
+      "hero1": "/products/binder-preparation-vessel/2.jpg",
+      "short": "Jacketed binder preparation vessel for controlled heating, dissolution and transfer of granulation binders.",
+      "overview": "",
+      "gallery": [
+        "/products/binder-preparation-vessel/2.jpg"
+      ],
+      "datasheet": "/products/binder-preparation-vessel/datasheet.pdf",
+      "datasheetSize": "385 KB",
+      "quickSpecs": [
+        {
+          "label": "Volume",
+          "value": "25 – 1000 L"
+        },
+        {
+          "label": "Jacket",
+          "value": "Steam / electric"
+        },
+        {
+          "label": "Agitator",
+          "value": "Anchor / propeller"
+        },
+        {
+          "label": "Transfer",
+          "value": "Pump / gravity"
+        }
+      ],
+      "keyFeatures": [
+        "Jacketed construction for precise binder temperature control",
+        "High-torque agitator for pastes, starches and polymer solutions",
+        "Load-cell option for automated recipe dosing",
+        "Direct metering link to the high-shear mixer granulator",
+        "CIP spray ball and sanitary tri-clamp fittings throughout"
+      ],
+      "techSpecs": [
+        {
+          "k": "Working Volume",
+          "v": "25 L – 1000 L"
+        },
+        {
+          "k": "Jacket",
+          "v": "Steam, hot water or electric"
+        },
+        {
+          "k": "Agitator Speed",
+          "v": "20 – 120 rpm (VFD)"
+        },
+        {
+          "k": "Design Temp",
+          "v": "Up to 95 °C"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Agitator (kW)"
+        ],
+        "rows": [
+          [
+            "BPV-50",
+            "50",
+            "0.75"
+          ],
+          [
+            "BPV-200",
+            "200",
+            "1.5"
+          ],
+          [
+            "BPV-500",
+            "500",
+            "3"
+          ],
+          [
+            "BPV-1000",
+            "1000",
+            "5.5"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Pre-weighed excipients and API are charged into the bowl via IBC or manual dispensary."
+        },
+        {
+          "n": "02",
+          "title": "Dry Mix",
+          "body": "Impeller runs at low speed to homogenise the dry blend before liquid binder addition."
+        },
+        {
+          "n": "03",
+          "title": "Wet Granulation",
+          "body": "Binder solution is metered through the top port while the impeller and chopper build granules."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Wet mass is discharged through a bottom / side port directly into the FBD or wet mill."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": "385 KB",
+          "href": "/products/binder-preparation-vessel/datasheet.pdf",
+          "filename": "binder-preparation-vessel-datasheet.pdf"
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 3,
+      "seo": {
+        "title": "Binder Preparation Vessel | Prochem Tapasya",
+        "description": "Jacketed binder preparation vessel for controlled heating, dissolution and transfer of granulation binders.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "fluid-bed-equipment",
+      "category": "drying",
+      "categoryName": "Drying",
+      "name": "Fluid Bed Equipment",
+      "tag": "FBD / FBE Series",
+      "hero": "/products/fluid-bed-equipment/1.jpg",
+      "hero1": "/products/fluid-bed-equipment/2.jpg",
+      "short": "Fluid bed equipment for precise drying, granulation and coating of pharma and nutraceutical granules from lab to commercial scale.",
+      "overview": "",
+      "gallery": [
+        "/products/fluid-bed-equipment/2.jpg",
+        "/products/fluid-bed-equipment/3.jpg",
+        "/products/fluid-bed-equipment/4.jpg",
+        "/products/fluid-bed-equipment/5.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Batch",
+          "value": "5 – 500 kg"
+        },
+        {
+          "label": "Inlet Air",
+          "value": "Up to 120 °C"
+        },
+        {
+          "label": "Filters",
+          "value": "FDA polyester"
+        },
+        {
+          "label": "Explosion",
+          "value": "Vent + earthing"
+        }
+      ],
+      "keyFeatures": [
+        "Uniform hot-air distribution for consistent moisture profile",
+        "Explosion venting and inline earth continuity for safe pharma operation",
+        "Retarding chamber and shaker for fines recovery",
+        "Bottom-loading trolley with quick-clamp seal",
+        "Optional top-spray granulation and in-line LOD / NIR probes"
+      ],
+      "techSpecs": [
+        {
+          "k": "Batch Capacity",
+          "v": "5 – 500 kg"
+        },
+        {
+          "k": "Inlet Air Temperature",
+          "v": "40 – 120 °C"
+        },
+        {
+          "k": "Air Volume",
+          "v": "500 – 15 000 m³/hr"
+        },
+        {
+          "k": "Bag Filter",
+          "v": "Antistatic FDA polyester"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        },
+        {
+          "k": "Instrumentation",
+          "v": "PLC + HMI, 21 CFR Part 11"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Batch (kg)",
+          "Air (m³/hr)",
+          "Heater (kW)"
+        ],
+        "rows": [
+          [
+            "FBE-30",
+            "5 – 30",
+            "1 200",
+            "24"
+          ],
+          [
+            "FBE-120",
+            "30 – 120",
+            "3 500",
+            "60"
+          ],
+          [
+            "FBE-250",
+            "80 – 250",
+            "7 000",
+            "120"
+          ],
+          [
+            "FBE-500",
+            "150 – 500",
+            "12 000",
+            "180"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food",
+        "Chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Wet granules are charged into the product container via bottom-loading trolley."
+        },
+        {
+          "n": "02",
+          "title": "Fluidisation / Drying",
+          "body": "Filtered hot air is introduced from the plenum and fluidises the bed uniformly."
+        },
+        {
+          "n": "03",
+          "title": "Moisture Control",
+          "body": "In-line LOD / NIR probes track moisture; process endpoint is set by recipe."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Dry granules are discharged via pneumatic transfer or directly into the milling stage."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 2,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 4,
+      "seo": {
+        "title": "Fluid Bed Equipment | Prochem Tapasya",
+        "description": "Fluid bed equipment for precise drying, granulation and coating of pharma and nutraceutical granules from lab to commercial scale.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "tray-dryer",
+      "category": "drying",
+      "categoryName": "Drying",
+      "name": "Tray Dryer",
+      "tag": "Batch Drying",
+      "hero": "/products/tray-dryer/1.jpg",
+      "hero1": "/products/tray-dryer/2.jpg",
+      "short": "Hot-air tray dryer for solids, granules, powders and heat-tolerant intermediates.",
+      "overview": "",
+      "gallery": [
+        "/products/tray-dryer/2.jpg",
+        "/products/tray-dryer/3.jpg",
+        "/products/tray-dryer/4.jpg",
+        "/products/tray-dryer/5.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Trays",
+          "value": "12 – 192"
+        },
+        {
+          "label": "Air",
+          "value": "Recirculating"
+        },
+        {
+          "label": "Heater",
+          "value": "Steam / electric"
+        },
+        {
+          "label": "Temp",
+          "value": "Up to 130 °C"
+        }
+      ],
+      "keyFeatures": [
+        "Uniform air distribution with adjustable dampers",
+        "Removable trolley for batch loading",
+        "Steam, thermic-fluid or electric heating options",
+        "Insulated double-wall chamber for energy efficiency",
+        "Digital temperature control with over-temperature safety"
+      ],
+      "techSpecs": [
+        {
+          "k": "Tray Count",
+          "v": "12 / 24 / 48 / 96 / 192"
+        },
+        {
+          "k": "Tray Size",
+          "v": "812 × 406 × 32 mm (std.)"
+        },
+        {
+          "k": "Operating Temp",
+          "v": "40 – 130 °C"
+        },
+        {
+          "k": "Heating",
+          "v": "Steam / thermic fluid / electric"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 304 / 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Trays",
+          "Batch (kg)"
+        ],
+        "rows": [
+          [
+            "TD-12",
+            "12",
+            "Up to 25"
+          ],
+          [
+            "TD-48",
+            "48",
+            "Up to 120"
+          ],
+          [
+            "TD-96",
+            "96",
+            "Up to 250"
+          ],
+          [
+            "TD-192",
+            "192",
+            "Up to 500"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Chemical",
+        "Food",
+        "Nutraceutical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Wet granules are charged into the product container via bottom-loading trolley."
+        },
+        {
+          "n": "02",
+          "title": "Fluidisation / Drying",
+          "body": "Filtered hot air is introduced from the plenum and fluidises the bed uniformly."
+        },
+        {
+          "n": "03",
+          "title": "Moisture Control",
+          "body": "In-line LOD / NIR probes track moisture; process endpoint is set by recipe."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Dry granules are discharged via pneumatic transfer or directly into the milling stage."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 5,
+      "seo": {
+        "title": "Tray Dryer | Prochem Tapasya",
+        "description": "Hot-air tray dryer for solids, granules, powders and heat-tolerant intermediates.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "roto-cone-vacuum-dryer",
+      "category": "drying",
+      "categoryName": "Drying",
+      "name": "Roto Cone Vacuum Dryer",
+      "tag": "RCVD · Low-Temperature Drying",
+      "hero": "/products/roto-cone-vacuum-dryer/1.jpg",
+      "hero1": "/products/roto-cone-vacuum-dryer/2.jpg",
+      "short": "Rotating double-cone vacuum dryer for gentle, low-temperature drying of heat-sensitive APIs with solvent recovery.",
+      "overview": "",
+      "gallery": [
+        "/products/roto-cone-vacuum-dryer/2.jpg",
+        "/products/roto-cone-vacuum-dryer/3.jpg",
+        "/products/roto-cone-vacuum-dryer/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Volume",
+          "value": "50 – 4000 L"
+        },
+        {
+          "label": "Vacuum",
+          "value": "Up to 720 mmHg"
+        },
+        {
+          "label": "Temp",
+          "value": "40 – 90 °C"
+        },
+        {
+          "label": "Recovery",
+          "value": "Solvent condenser"
+        }
+      ],
+      "keyFeatures": [
+        "Rotating double-cone action for uniform, low-temperature drying",
+        "Integrated solvent condenser and receiver for recovery duties",
+        "Jacketed cone with hot water, oil or steam heating",
+        "Nitrogen bleed for inert-atmosphere drying",
+        "Dust filter with nitrogen pulse-jet cleaning"
+      ],
+      "techSpecs": [
+        {
+          "k": "Volume",
+          "v": "50 – 4000 L"
+        },
+        {
+          "k": "Vacuum",
+          "v": "Up to 720 mmHg"
+        },
+        {
+          "k": "Jacket",
+          "v": "Hot water / oil / steam"
+        },
+        {
+          "k": "Rotation",
+          "v": "2 – 8 rpm (VFD)"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)"
+        ],
+        "rows": [
+          [
+            "RCVD-100",
+            "100"
+          ],
+          [
+            "RCVD-500",
+            "500"
+          ],
+          [
+            "RCVD-1000",
+            "1000"
+          ],
+          [
+            "RCVD-4000",
+            "4000"
+          ]
+        ]
+      },
+      "applications": [
+        "API drying",
+        "Solvent recovery",
+        "Fine chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Wet granules are charged into the product container via bottom-loading trolley."
+        },
+        {
+          "n": "02",
+          "title": "Fluidisation / Drying",
+          "body": "Filtered hot air is introduced from the plenum and fluidises the bed uniformly."
+        },
+        {
+          "n": "03",
+          "title": "Moisture Control",
+          "body": "In-line LOD / NIR probes track moisture; process endpoint is set by recipe."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Dry granules are discharged via pneumatic transfer or directly into the milling stage."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 9,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 6,
+      "seo": {
+        "title": "Roto Cone Vacuum Dryer | Prochem Tapasya",
+        "description": "Rotating double-cone vacuum dryer for gentle, low-temperature drying of heat-sensitive APIs with solvent recovery.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "tap-cone-mill",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Tap Cone Mill",
+      "tag": "Conical Screen Mill",
+      "hero": "/products/tap-cone-mill/1.jpg",
+      "hero1": "/products/tap-cone-mill/2.jpg",
+      "short": "Conical screen mill for low-heat, low-dust size reduction and inline de-lumping of wet and dry granules.",
+      "overview": "",
+      "gallery": [
+        "/products/tap-cone-mill/2.jpg",
+        "/products/tap-cone-mill/3.jpg",
+        "/products/tap-cone-mill/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Screen",
+          "value": "0.2 – 20 mm"
+        },
+        {
+          "label": "Speed",
+          "value": "500 – 3000 rpm"
+        },
+        {
+          "label": "Output",
+          "value": "Up to 1000 kg/hr"
+        },
+        {
+          "label": "Motor",
+          "value": "3 – 15 HP"
+        }
+      ],
+      "keyFeatures": [
+        "Conical rotor and screen for gentle reduction with low fines",
+        "Low heat rise, ideal for thermolabile actives",
+        "Quick screen and impeller changeover",
+        "Compatible with IBC direct docking upstream and downstream",
+        "Optional dust-tight execution with WIP"
+      ],
+      "techSpecs": [
+        {
+          "k": "Screen Range",
+          "v": "0.2 – 20 mm"
+        },
+        {
+          "k": "Speed",
+          "v": "500 – 3000 rpm"
+        },
+        {
+          "k": "Output",
+          "v": "Up to 1000 kg / hr"
+        },
+        {
+          "k": "Motor",
+          "v": "3 – 15 HP"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Motor (HP)",
+          "Output (kg/hr)"
+        ],
+        "rows": [
+          [
+            "TCM-3",
+            "3",
+            "50 – 150"
+          ],
+          [
+            "TCM-7.5",
+            "7.5",
+            "200 – 500"
+          ],
+          [
+            "TCM-15",
+            "15",
+            "500 – 1000"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food",
+        "Chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 5,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 7,
+      "seo": {
+        "title": "Tap Cone Mill | Prochem Tapasya",
+        "description": "Conical screen mill for low-heat, low-dust size reduction and inline de-lumping of wet and dry granules.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "under-driven-cone-mill",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Under Driven Cone Mill",
+      "tag": "Bottom-Drive Conical Mill",
+      "hero": "/products/under-driven-cone-mill/1.jpg",
+      "hero1": "/products/under-driven-cone-mill/2.jpg",
+      "short": "Under-driven conical mill with the drive below the product zone for dust-tight, in-line size reduction.",
+      "overview": "",
+      "gallery": [
+        "/products/under-driven-cone-mill/2.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Screen",
+          "value": "0.3 – 10 mm"
+        },
+        {
+          "label": "Speed",
+          "value": "1000 – 3000 rpm"
+        },
+        {
+          "label": "Layout",
+          "value": "Vertical in-line"
+        },
+        {
+          "label": "Contact",
+          "value": "SS 316"
+        }
+      ],
+      "keyFeatures": [
+        "Bottom-drive layout keeps the product zone free of overhead drives",
+        "Compact vertical execution for direct docking under FBD or IBC",
+        "Rapid screen changeover with quick-clamp assembly",
+        "Low mechanical heat, minimises product stress",
+        "Fully cGMP with sanitary tri-clamp connections"
+      ],
+      "techSpecs": [
+        {
+          "k": "Screen Range",
+          "v": "0.3 – 10 mm"
+        },
+        {
+          "k": "Speed",
+          "v": "1000 – 3000 rpm (VFD)"
+        },
+        {
+          "k": "Motor",
+          "v": "2.2 – 11 kW"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Motor (kW)",
+          "Output (kg/hr)"
+        ],
+        "rows": [
+          [
+            "UDCM-100",
+            "2.2",
+            "100 – 300"
+          ],
+          [
+            "UDCM-300",
+            "5.5",
+            "300 – 700"
+          ],
+          [
+            "UDCM-600",
+            "11",
+            "600 – 1200"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical solid dosage",
+        "Nutraceutical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 8,
+      "seo": {
+        "title": "Under Driven Cone Mill | Prochem Tapasya",
+        "description": "Under-driven conical mill with the drive below the product zone for dust-tight, in-line size reduction.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "multi-mill",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Multi Mill",
+      "tag": "Beater Mill",
+      "hero": "/products/multi-mill/1.jpg",
+      "hero1": "/products/multi-mill/2.jpg",
+      "short": "Beater-blade multi mill for wet and dry size reduction across granulation lines.",
+      "overview": "",
+      "gallery": [
+        "/products/multi-mill/2.jpg",
+        "/products/multi-mill/3.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Motor",
+          "value": "3 – 7.5 HP"
+        },
+        {
+          "label": "Speed",
+          "value": "750 / 1500 rpm"
+        },
+        {
+          "label": "Screen",
+          "value": "0.5 – 25 mm"
+        },
+        {
+          "label": "Output",
+          "value": "25 – 250 kg/hr"
+        }
+      ],
+      "keyFeatures": [
+        "Rotating beaters with forward / reverse operation",
+        "Interchangeable screens for adjustable particle size",
+        "Portable frame with lockable castors",
+        "Fully cGMP with tool-free strip-down for cleaning",
+        "Overload cutoff and safety interlocks"
+      ],
+      "techSpecs": [
+        {
+          "k": "Motor",
+          "v": "3 / 5 / 7.5 HP"
+        },
+        {
+          "k": "Speed",
+          "v": "750 / 1500 rpm (VFD)"
+        },
+        {
+          "k": "Screen Range",
+          "v": "0.5 – 25 mm"
+        },
+        {
+          "k": "Output",
+          "v": "25 – 250 kg / hr"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Motor (HP)",
+          "Output (kg/hr)"
+        ],
+        "rows": [
+          [
+            "MM-3",
+            "3",
+            "25 – 80"
+          ],
+          [
+            "MM-5",
+            "5",
+            "80 – 150"
+          ],
+          [
+            "MM-7.5",
+            "7.5",
+            "150 – 250"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 3,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 9,
+      "seo": {
+        "title": "Multi Mill | Prochem Tapasya",
+        "description": "Beater-blade multi mill for wet and dry size reduction across granulation lines.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "sifter-cum-multi-mill",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Sifter Cum Multi Mill",
+      "tag": "Combined Sifting & Milling",
+      "hero": "/products/sifter-cum-multi-mill/1.jpg",
+      "hero1": "/products/sifter-cum-multi-mill/2.jpg",
+      "short": "Integrated sifter and multi mill on a single frame for one-pass screening and size reduction.",
+      "overview": "",
+      "gallery": [
+        "/products/sifter-cum-multi-mill/2.jpg",
+        "/products/sifter-cum-multi-mill/3.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Motor",
+          "value": "3 – 7.5 HP"
+        },
+        {
+          "label": "Sifter",
+          "value": "Vibratory deck"
+        },
+        {
+          "label": "Screen",
+          "value": "0.5 – 25 mm"
+        },
+        {
+          "label": "Layout",
+          "value": "Single frame"
+        }
+      ],
+      "keyFeatures": [
+        "Sifting and milling combined in one compact, mobile unit",
+        "Vibratory sifter removes oversize before milling",
+        "Single-point dust extraction connection",
+        "Tool-free screen changeover on both decks",
+        "Fully cGMP with strip-down-friendly contact parts"
+      ],
+      "techSpecs": [
+        {
+          "k": "Mill Motor",
+          "v": "3 / 5 / 7.5 HP"
+        },
+        {
+          "k": "Sifter Deck",
+          "v": "Single / double deck options"
+        },
+        {
+          "k": "Screen Range",
+          "v": "0.5 – 25 mm"
+        },
+        {
+          "k": "Output",
+          "v": "25 – 250 kg / hr"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Motor (HP)",
+          "Output (kg/hr)"
+        ],
+        "rows": [
+          [
+            "SCM-3",
+            "3",
+            "25 – 80"
+          ],
+          [
+            "SCM-5",
+            "5",
+            "80 – 150"
+          ],
+          [
+            "SCM-7.5",
+            "7.5",
+            "150 – 250"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 10,
+      "seo": {
+        "title": "Sifter Cum Multi Mill | Prochem Tapasya",
+        "description": "Integrated sifter and multi mill on a single frame for one-pass screening and size reduction.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "oscillating-granulator",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Oscillating Granulator",
+      "tag": "Dry Sizing",
+      "hero": "/products/oscillating-granulator/1.jpg",
+      "hero1": "/products/oscillating-granulator/2.jpg",
+      "short": "Oscillating rotor for consistent dry sizing of wet or dried granules with tight PSD.",
+      "overview": "",
+      "gallery": [
+        "/products/oscillating-granulator/2.jpg",
+        "/products/oscillating-granulator/3.jpg",
+        "/products/oscillating-granulator/4.jpg",
+        "/products/oscillating-granulator/5.jpg"
+      ],
+      "datasheet": "/products/oscillating-granulator/datasheet.pdf",
+      "datasheetSize": "458 KB",
+      "quickSpecs": [
+        {
+          "label": "Sieve Range",
+          "value": "0.5 – 6 mm"
+        },
+        {
+          "label": "Output",
+          "value": "10 – 250 kg/hr"
+        },
+        {
+          "label": "Rotor",
+          "value": "± 90° oscillation"
+        },
+        {
+          "label": "Motor",
+          "value": "1.5 / 3 HP"
+        }
+      ],
+      "keyFeatures": [
+        "Reversible oscillating rotor with sanitary bearings",
+        "Interchangeable mesh sieves for defined PSD",
+        "Low-heat operation preserves thermolabile actives",
+        "Portable frame for line integration",
+        "Tool-free changeover for cleaning"
+      ],
+      "techSpecs": [
+        {
+          "k": "Sieve Size",
+          "v": "0.5 – 6 mm"
+        },
+        {
+          "k": "Rotor Angle",
+          "v": "± 90°"
+        },
+        {
+          "k": "Output",
+          "v": "10 – 250 kg / hr"
+        },
+        {
+          "k": "Motor",
+          "v": "1.1 – 2.2 kW"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Sieve (mm)",
+          "Output (kg/hr)"
+        ],
+        "rows": [
+          [
+            "OG-100",
+            "0.5 – 4",
+            "50 – 100"
+          ],
+          [
+            "OG-200",
+            "0.5 – 6",
+            "100 – 200"
+          ],
+          [
+            "OG-300",
+            "1 – 6",
+            "150 – 250"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": "458 KB",
+          "href": "/products/oscillating-granulator/datasheet.pdf",
+          "filename": "oscillating-granulator-datasheet.pdf"
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 8,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 11,
+      "seo": {
+        "title": "Oscillating Granulator | Prochem Tapasya",
+        "description": "Oscillating rotor for consistent dry sizing of wet or dried granules with tight PSD.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "vibratory-sifter",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Vibratory Sifter",
+      "tag": "Gyro / Vibro Sifter",
+      "hero": "/products/vibratory-sifter/1.jpg",
+      "hero1": "/products/vibratory-sifter/2.jpg",
+      "short": "Gyroscopic vibratory sifter for grading, scalping and de-dusting of powders and granules.",
+      "overview": "",
+      "gallery": [
+        "/products/vibratory-sifter/2.jpg",
+        "/products/vibratory-sifter/3.jpg",
+        "/products/vibratory-sifter/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Decks",
+          "value": "1 – 3"
+        },
+        {
+          "label": "Diameter",
+          "value": "600 – 1500 mm"
+        },
+        {
+          "label": "Mesh",
+          "value": "Up to 400 mesh"
+        },
+        {
+          "label": "Output",
+          "value": "20 – 500 kg/hr"
+        }
+      ],
+      "keyFeatures": [
+        "Gyro-motion screening for sharp, multi-fraction separation",
+        "Quick-release clamp rings for tool-free screen change",
+        "Anti-blinding ball / ultrasonic de-blinding options",
+        "Dust-tight cover with flexible sleeve connections",
+        "Mobile stand with lockable castors"
+      ],
+      "techSpecs": [
+        {
+          "k": "Screen Diameter",
+          "v": "600 / 900 / 1200 / 1500 mm"
+        },
+        {
+          "k": "Decks",
+          "v": "1 – 3"
+        },
+        {
+          "k": "Mesh Range",
+          "v": "10 – 400 mesh"
+        },
+        {
+          "k": "Motor",
+          "v": "0.25 – 1.5 kW vibratory"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Diameter (mm)",
+          "Decks"
+        ],
+        "rows": [
+          [
+            "VS-600",
+            "600",
+            "1 – 2"
+          ],
+          [
+            "VS-900",
+            "900",
+            "1 – 3"
+          ],
+          [
+            "VS-1200",
+            "1200",
+            "1 – 3"
+          ],
+          [
+            "VS-1500",
+            "1500",
+            "1 – 3"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food",
+        "Chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 12,
+      "seo": {
+        "title": "Vibratory Sifter | Prochem Tapasya",
+        "description": "Gyroscopic vibratory sifter for grading, scalping and de-dusting of powders and granules.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "delumper",
+      "category": "milling",
+      "categoryName": "Milling",
+      "name": "Delumper",
+      "tag": "Lump Breaker",
+      "hero": "/products/delumper/1.jpg",
+      "hero1": "/products/delumper/2.jpg",
+      "short": "Heavy-duty delumper for breaking agglomerates and lumps in stored or conveyed powders before processing.",
+      "overview": "",
+      "gallery": [
+        "/products/delumper/2.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Throughput",
+          "value": "Up to 2000 kg/hr"
+        },
+        {
+          "label": "Rotor",
+          "value": "Twin shaft"
+        },
+        {
+          "label": "Teeth",
+          "value": "Replaceable"
+        },
+        {
+          "label": "Mounting",
+          "value": "In-line"
+        }
+      ],
+      "keyFeatures": [
+        "Twin-shaft counter-rotating teeth crush friable lumps without fines",
+        "In-line mounting under silos, IBCs or bag-dump stations",
+        "Replaceable teeth and screens for low maintenance",
+        "Low-speed, high-torque drive minimises heat and dust",
+        "cGMP execution with tool-free chamber access"
+      ],
+      "techSpecs": [
+        {
+          "k": "Throughput",
+          "v": "Up to 2000 kg / hr"
+        },
+        {
+          "k": "Rotor Speed",
+          "v": "60 – 180 rpm"
+        },
+        {
+          "k": "Motor",
+          "v": "1.5 – 7.5 kW"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Motor (kW)",
+          "Throughput (kg/hr)"
+        ],
+        "rows": [
+          [
+            "DL-200",
+            "1.5",
+            "Up to 300"
+          ],
+          [
+            "DL-400",
+            "3.7",
+            "300 – 900"
+          ],
+          [
+            "DL-600",
+            "7.5",
+            "900 – 2000"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Chemical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Feed",
+          "body": "Material is fed through the top hopper directly from FBD or IBC docking station."
+        },
+        {
+          "n": "02",
+          "title": "Size Reduction",
+          "body": "Rotating impeller drives the material against a graded screen for controlled reduction."
+        },
+        {
+          "n": "03",
+          "title": "Screening",
+          "body": "Interchangeable screens define particle-size distribution to match downstream requirements."
+        },
+        {
+          "n": "04",
+          "title": "Collection",
+          "body": "Milled material discharges into a bin, IBC or direct in-line blender inlet."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 13,
+      "seo": {
+        "title": "Delumper | Prochem Tapasya",
+        "description": "Heavy-duty delumper for breaking agglomerates and lumps in stored or conveyed powders before processing.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "v-blender",
+      "category": "blending",
+      "categoryName": "Blending",
+      "name": "'V' Blender",
+      "tag": "V-Cone Tumble Blender",
+      "hero": "/products/v-blender/1.jpg",
+      "hero1": "/products/v-blender/2.jpg",
+      "short": "V-cone tumble blender giving gentle, dust-free blending of free-flowing granules and powders.",
+      "overview": "",
+      "gallery": [
+        "/products/v-blender/2.jpg",
+        "/products/v-blender/3.jpg",
+        "/products/v-blender/4.jpg",
+        "/products/v-blender/5.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Capacity",
+          "value": "25 – 2000 L"
+        },
+        {
+          "label": "Fill",
+          "value": "~ 50 % gross"
+        },
+        {
+          "label": "Speed",
+          "value": "12 – 24 rpm"
+        },
+        {
+          "label": "Intensifier",
+          "value": "Optional"
+        }
+      ],
+      "keyFeatures": [
+        "Symmetric V geometry for consistent blend uniformity",
+        "Optional intensifier bar for lump breaking and liquid addition",
+        "Butterfly discharge valve with quick opening",
+        "Interchangeable shells for multi-product suites"
+      ],
+      "techSpecs": [
+        {
+          "k": "Capacity",
+          "v": "25 – 2000 L"
+        },
+        {
+          "k": "Speed",
+          "v": "12 – 24 rpm"
+        },
+        {
+          "k": "Motor",
+          "v": "1.5 – 11 kW"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Load (kg)"
+        ],
+        "rows": [
+          [
+            "VB-100",
+            "100",
+            "50"
+          ],
+          [
+            "VB-500",
+            "500",
+            "250"
+          ],
+          [
+            "VB-2000",
+            "2000",
+            "1000"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Container Docking",
+          "body": "IBC / bin is clamped to the blender frame; safety interlocks confirm engagement."
+        },
+        {
+          "n": "02",
+          "title": "Tumble Cycle",
+          "body": "The blender rotates the container at recipe-defined speed and revolutions."
+        },
+        {
+          "n": "03",
+          "title": "Homogeneity Check",
+          "body": "Optional in-line NIR probe or thief-sampling ports verify blend uniformity."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Container is undocked and moved to compression / encapsulation via split-butterfly valve."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 10,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 14,
+      "seo": {
+        "title": "'V' Blender | Prochem Tapasya",
+        "description": "V-cone tumble blender giving gentle, dust-free blending of free-flowing granules and powders.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "conta-blender",
+      "category": "blending",
+      "categoryName": "Blending",
+      "name": "Conta Blender",
+      "tag": "Contained Blending",
+      "hero": "/products/conta-blender/1.jpg",
+      "hero1": "/products/conta-blender/2.jpg",
+      "short": "Container-loaded tumble blender for fully contained single-pot blending in OEB-rated pharma suites.",
+      "overview": "",
+      "gallery": [
+        "/products/conta-blender/2.jpg",
+        "/products/conta-blender/3.jpg",
+        "/products/conta-blender/4.jpg",
+        "/products/conta-blender/5.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Container",
+          "value": "25 – 3000 L"
+        },
+        {
+          "label": "Speed",
+          "value": "2 – 20 rpm"
+        },
+        {
+          "label": "Load",
+          "value": "Automatic clamp"
+        },
+        {
+          "label": "OEB",
+          "value": "Up to OEB 4"
+        }
+      ],
+      "keyFeatures": [
+        "Fully contained blending inside a dedicated container",
+        "Zero cross-contamination between batches",
+        "Compatible with split-butterfly and RTP transfer valves",
+        "Recipe-based tumble control with data logging",
+        "Hydraulic bowl clamping with safety interlocks"
+      ],
+      "techSpecs": [
+        {
+          "k": "Container Range",
+          "v": "25 – 3000 L"
+        },
+        {
+          "k": "Tumble Speed",
+          "v": "2 – 20 rpm"
+        },
+        {
+          "k": "Load / Unload",
+          "v": "Automatic hydraulic clamp"
+        },
+        {
+          "k": "Control",
+          "v": "PLC / HMI, 21 CFR Part 11"
+        },
+        {
+          "k": "OEB Rating",
+          "v": "Up to OEB 4 optional"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Container (L)",
+          "Load (kg)"
+        ],
+        "rows": [
+          [
+            "CB-100",
+            "100",
+            "60"
+          ],
+          [
+            "CB-500",
+            "500",
+            "300"
+          ],
+          [
+            "CB-1500",
+            "1500",
+            "900"
+          ],
+          [
+            "CB-3000",
+            "3000",
+            "1800"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Container Docking",
+          "body": "IBC / bin is clamped to the blender frame; safety interlocks confirm engagement."
+        },
+        {
+          "n": "02",
+          "title": "Tumble Cycle",
+          "body": "The blender rotates the container at recipe-defined speed and revolutions."
+        },
+        {
+          "n": "03",
+          "title": "Homogeneity Check",
+          "body": "Optional in-line NIR probe or thief-sampling ports verify blend uniformity."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Container is undocked and moved to compression / encapsulation via split-butterfly valve."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 6,
+      "span": "md:col-span-6",
+      "feature": false,
+      "order": 15,
+      "seo": {
+        "title": "Conta Blender | Prochem Tapasya",
+        "description": "Container-loaded tumble blender for fully contained single-pot blending in OEB-rated pharma suites.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "octagonal-blender",
+      "category": "blending",
+      "categoryName": "Blending",
+      "name": "Octagonal Blender",
+      "tag": "Octagonal Tumble Blender",
+      "hero": "/products/octagonal-blender/1.jpg",
+      "hero1": "/products/octagonal-blender/2.jpg",
+      "short": "Octagonal tumble blender for uniform blending of granules with a larger fill volume than a double-cone.",
+      "overview": "",
+      "gallery": [
+        "/products/octagonal-blender/2.jpg",
+        "/products/octagonal-blender/3.jpg",
+        "/products/octagonal-blender/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Capacity",
+          "value": "50 – 5000 L"
+        },
+        {
+          "label": "Fill",
+          "value": "~ 70 %"
+        },
+        {
+          "label": "Speed",
+          "value": "8 – 15 rpm"
+        },
+        {
+          "label": "Discharge",
+          "value": "Butterfly"
+        }
+      ],
+      "keyFeatures": [
+        "Higher fill volume than a double-cone at same footprint",
+        "Baffle plates aid axial blending",
+        "Vacuum loading and pneumatic discharge options",
+        "Fully cGMP with mirror-polished interior"
+      ],
+      "techSpecs": [
+        {
+          "k": "Working Capacity",
+          "v": "50 – 5000 L"
+        },
+        {
+          "k": "Fill Volume",
+          "v": "~ 70 %"
+        },
+        {
+          "k": "Speed",
+          "v": "8 – 15 rpm"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Load (kg)"
+        ],
+        "rows": [
+          [
+            "OCB-100",
+            "100",
+            "50"
+          ],
+          [
+            "OCB-1000",
+            "1000",
+            "500"
+          ],
+          [
+            "OCB-3000",
+            "3000",
+            "1500"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Container Docking",
+          "body": "IBC / bin is clamped to the blender frame; safety interlocks confirm engagement."
+        },
+        {
+          "n": "02",
+          "title": "Tumble Cycle",
+          "body": "The blender rotates the container at recipe-defined speed and revolutions."
+        },
+        {
+          "n": "03",
+          "title": "Homogeneity Check",
+          "body": "Optional in-line NIR probe or thief-sampling ports verify blend uniformity."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Container is undocked and moved to compression / encapsulation via split-butterfly valve."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 16,
+      "seo": {
+        "title": "Octagonal Blender | Prochem Tapasya",
+        "description": "Octagonal tumble blender for uniform blending of granules with a larger fill volume than a double-cone.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "double-cone-blender",
+      "category": "blending",
+      "categoryName": "Blending",
+      "name": "Double Cone Blender",
+      "tag": "Tumble Blending",
+      "hero": "/products/double-cone-blender/1.jpg",
+      "hero1": "/products/double-cone-blender/2.jpg",
+      "short": "Symmetric twin-cone tumbler for gentle, dust-free blending of granules and fragile powders.",
+      "overview": "",
+      "gallery": [
+        "/products/double-cone-blender/2.jpg",
+        "/products/double-cone-blender/3.jpg",
+        "/products/double-cone-blender/4.jpg",
+        "/products/double-cone-blender/5.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Capacity",
+          "value": "25 – 5000 L"
+        },
+        {
+          "label": "Fill",
+          "value": "~ 60 % gross"
+        },
+        {
+          "label": "Speed",
+          "value": "6 – 15 rpm"
+        },
+        {
+          "label": "Discharge",
+          "value": "Butterfly"
+        }
+      ],
+      "keyFeatures": [
+        "Symmetric geometry for uniform, gentle blending",
+        "Minimal shear preserves particle integrity",
+        "Vacuum charging and discharge options",
+        "Optional intensifier bar for lump breaking"
+      ],
+      "techSpecs": [
+        {
+          "k": "Working Capacity",
+          "v": "25 – 5000 L"
+        },
+        {
+          "k": "Fill Volume",
+          "v": "~ 60 % of gross"
+        },
+        {
+          "k": "Speed",
+          "v": "6 – 15 rpm (VFD)"
+        },
+        {
+          "k": "Discharge",
+          "v": "Butterfly / slide valve"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Load (kg)"
+        ],
+        "rows": [
+          [
+            "DCB-50",
+            "50",
+            "20"
+          ],
+          [
+            "DCB-500",
+            "500",
+            "250"
+          ],
+          [
+            "DCB-2000",
+            "2000",
+            "1000"
+          ],
+          [
+            "DCB-5000",
+            "5000",
+            "2500"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Food",
+        "Nutraceutical",
+        "Chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Container Docking",
+          "body": "IBC / bin is clamped to the blender frame; safety interlocks confirm engagement."
+        },
+        {
+          "n": "02",
+          "title": "Tumble Cycle",
+          "body": "The blender rotates the container at recipe-defined speed and revolutions."
+        },
+        {
+          "n": "03",
+          "title": "Homogeneity Check",
+          "body": "Optional in-line NIR probe or thief-sampling ports verify blend uniformity."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Container is undocked and moved to compression / encapsulation via split-butterfly valve."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 7,
+      "span": "md:col-span-6",
+      "feature": false,
+      "order": 17,
+      "seo": {
+        "title": "Double Cone Blender | Prochem Tapasya",
+        "description": "Symmetric twin-cone tumbler for gentle, dust-free blending of granules and fragile powders.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "ribbon-blender",
+      "category": "blending",
+      "categoryName": "Blending",
+      "name": "Ribbon Blender",
+      "tag": "Horizontal Blending",
+      "hero": "/products/ribbon-blender/1.jpg",
+      "hero1": "/products/ribbon-blender/2.jpg",
+      "short": "Twin helical ribbon geometry for gentle yet thorough blending of dry powders and granules.",
+      "overview": "",
+      "gallery": [
+        "/products/ribbon-blender/2.jpg",
+        "/products/ribbon-blender/3.jpg",
+        "/products/ribbon-blender/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Capacity",
+          "value": "25 – 10 000 L"
+        },
+        {
+          "label": "Cycle",
+          "value": "5 – 15 min"
+        },
+        {
+          "label": "Discharge",
+          "value": "Flush bottom"
+        },
+        {
+          "label": "Finish",
+          "value": "Food-grade"
+        }
+      ],
+      "keyFeatures": [
+        "Twin counter-current ribbons for rapid axial and radial blending",
+        "Wide capacity envelope from trial batches to multi-tonne production",
+        "Minimal segregation of components with differing densities",
+        "Optional spray bar for controlled liquid addition"
+      ],
+      "techSpecs": [
+        {
+          "k": "Batch Capacity",
+          "v": "25 L – 10 000 L"
+        },
+        {
+          "k": "Drive",
+          "v": "Gearbox with VFD"
+        },
+        {
+          "k": "Discharge",
+          "v": "Flush bottom slide / butterfly"
+        },
+        {
+          "k": "Cycle Time",
+          "v": "5 – 15 minutes"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 304 / 316"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Motor (kW)"
+        ],
+        "rows": [
+          [
+            "RB-100",
+            "100",
+            "3"
+          ],
+          [
+            "RB-1000",
+            "1000",
+            "11"
+          ],
+          [
+            "RB-5000",
+            "5000",
+            "37"
+          ],
+          [
+            "RB-10 000",
+            "10 000",
+            "75"
+          ]
+        ]
+      },
+      "applications": [
+        "Chemical",
+        "Food",
+        "Nutraceutical",
+        "Cosmetics"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Container Docking",
+          "body": "IBC / bin is clamped to the blender frame; safety interlocks confirm engagement."
+        },
+        {
+          "n": "02",
+          "title": "Tumble Cycle",
+          "body": "The blender rotates the container at recipe-defined speed and revolutions."
+        },
+        {
+          "n": "03",
+          "title": "Homogeneity Check",
+          "body": "Optional in-line NIR probe or thief-sampling ports verify blend uniformity."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Container is undocked and moved to compression / encapsulation via split-butterfly valve."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 4,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 18,
+      "seo": {
+        "title": "Ribbon Blender | Prochem Tapasya",
+        "description": "Twin helical ribbon geometry for gentle yet thorough blending of dry powders and granules.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "plough-shear-mixer",
+      "category": "blending",
+      "categoryName": "Blending",
+      "name": "Plough Shear Mixer",
+      "tag": "High-Intensity Mixing",
+      "hero": "/products/plough-shear-mixer/1.jpg",
+      "hero1": "/products/plough-shear-mixer/2.jpg",
+      "short": "Plough shear mixer for rapid, high-intensity mixing of powders with optional choppers for de-agglomeration.",
+      "overview": "",
+      "gallery": [
+        "/products/plough-shear-mixer/2.jpg",
+        "/products/plough-shear-mixer/3.jpg",
+        "/products/plough-shear-mixer/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Capacity",
+          "value": "50 – 8000 L"
+        },
+        {
+          "label": "Cycle",
+          "value": "2 – 8 min"
+        },
+        {
+          "label": "Choppers",
+          "value": "Optional side"
+        },
+        {
+          "label": "Jacket",
+          "value": "Heating / cooling"
+        }
+      ],
+      "keyFeatures": [
+        "Plough-shaped shovels create a fluidised, three-dimensional mix",
+        "Side-mounted high-speed choppers break agglomerates and disperse liquids",
+        "Short cycle times for high throughput",
+        "Jacketed drum for heating, cooling or vacuum operation",
+        "Bomb-bay or flush discharge valve for complete emptying"
+      ],
+      "techSpecs": [
+        {
+          "k": "Working Capacity",
+          "v": "50 – 8000 L"
+        },
+        {
+          "k": "Main Drive",
+          "v": "3 – 90 kW"
+        },
+        {
+          "k": "Chopper",
+          "v": "1440 / 2880 rpm"
+        },
+        {
+          "k": "Cycle Time",
+          "v": "2 – 8 minutes"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 304 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Motor (kW)"
+        ],
+        "rows": [
+          [
+            "PSM-100",
+            "100",
+            "3"
+          ],
+          [
+            "PSM-500",
+            "500",
+            "11"
+          ],
+          [
+            "PSM-2000",
+            "2000",
+            "30"
+          ],
+          [
+            "PSM-8000",
+            "8000",
+            "90"
+          ]
+        ]
+      },
+      "applications": [
+        "Chemical",
+        "Food",
+        "Nutraceutical",
+        "Detergents"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Container Docking",
+          "body": "IBC / bin is clamped to the blender frame; safety interlocks confirm engagement."
+        },
+        {
+          "n": "02",
+          "title": "Tumble Cycle",
+          "body": "The blender rotates the container at recipe-defined speed and revolutions."
+        },
+        {
+          "n": "03",
+          "title": "Homogeneity Check",
+          "body": "Optional in-line NIR probe or thief-sampling ports verify blend uniformity."
+        },
+        {
+          "n": "04",
+          "title": "Discharge",
+          "body": "Container is undocked and moved to compression / encapsulation via split-butterfly valve."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 11,
+      "span": "md:col-span-6",
+      "feature": false,
+      "order": 19,
+      "seo": {
+        "title": "Plough Shear Mixer | Prochem Tapasya",
+        "description": "Plough shear mixer for rapid, high-intensity mixing of powders with optional choppers for de-agglomeration.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "elevator",
+      "category": "material-handling",
+      "categoryName": "Material Handling",
+      "name": "Elevator",
+      "tag": "Bin / Drum Elevator",
+      "hero": "/products/elevator/1.jpg",
+      "hero1": "/products/elevator/2.jpg",
+      "short": "Hydraulic elevator for lifting and docking IBCs, drums and bins onto process equipment at height.",
+      "overview": "",
+      "gallery": [
+        "/products/elevator/2.jpg",
+        "/products/elevator/3.jpg",
+        "/products/elevator/4.jpg"
+      ],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Load",
+          "value": "100 – 1500 kg"
+        },
+        {
+          "label": "Lift",
+          "value": "Up to 4 m"
+        },
+        {
+          "label": "Drive",
+          "value": "Hydraulic"
+        },
+        {
+          "label": "Safety",
+          "value": "Interlocked cage"
+        }
+      ],
+      "keyFeatures": [
+        "Hydraulic lift with proportional-valve control",
+        "Custom cradles for IBCs, drums and bins",
+        "Safety cage, light curtain and E-stop interlocks",
+        "Floor-fixed or portable execution",
+        "Through-floor and between-level variants available"
+      ],
+      "techSpecs": [
+        {
+          "k": "Load Capacity",
+          "v": "100 – 1500 kg"
+        },
+        {
+          "k": "Lift Height",
+          "v": "Up to 4 m"
+        },
+        {
+          "k": "Drive",
+          "v": "Hydraulic power pack"
+        },
+        {
+          "k": "Frame",
+          "v": "SS 304 / powder-coated"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Load (kg)",
+          "Height (m)"
+        ],
+        "rows": [
+          [
+            "EL-300",
+            "300",
+            "2.4"
+          ],
+          [
+            "EL-800",
+            "800",
+            "3.0"
+          ],
+          [
+            "EL-1500",
+            "1500",
+            "4.0"
+          ]
+        ]
+      },
+      "applications": [
+        "Solid dosage suites",
+        "Chemical plants"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Material is loaded from dispensary via top valve or split-butterfly interface."
+        },
+        {
+          "n": "02",
+          "title": "Transport",
+          "body": "The container is moved between suites on trolleys, elevators or tippers."
+        },
+        {
+          "n": "03",
+          "title": "Blending / Feeding",
+          "body": "Same container docks onto blenders or press hoppers without manual transfer."
+        },
+        {
+          "n": "04",
+          "title": "Cleaning",
+          "body": "Container is cleaned in a dedicated bin washer and returned to service."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 20,
+      "seo": {
+        "title": "Elevator | Prochem Tapasya",
+        "description": "Hydraulic elevator for lifting and docking IBCs, drums and bins onto process equipment at height.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "tipper",
+      "category": "material-handling",
+      "categoryName": "Material Handling",
+      "name": "Tipper",
+      "tag": "Post / Column Tipper",
+      "hero": "plant_2",
+      "hero1": "",
+      "short": "Column-type post tipper for discharging drums and IBCs into compression hoppers or blenders.",
+      "overview": "",
+      "gallery": [],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Load",
+          "value": "100 – 800 kg"
+        },
+        {
+          "label": "Lift",
+          "value": "Hydraulic"
+        },
+        {
+          "label": "Height",
+          "value": "Up to 3.5 m"
+        },
+        {
+          "label": "Cage",
+          "value": "Full guarding"
+        }
+      ],
+      "keyFeatures": [
+        "Hydraulic lift and tip with proportional control",
+        "Full safety cage and light curtain interlocks",
+        "Custom cradle for drums, IBCs or bins",
+        "Floor-fixed or portable variants"
+      ],
+      "techSpecs": [
+        {
+          "k": "Load Capacity",
+          "v": "100 – 800 kg"
+        },
+        {
+          "k": "Lift Height",
+          "v": "Up to 3.5 m"
+        },
+        {
+          "k": "Drive",
+          "v": "Hydraulic power pack"
+        },
+        {
+          "k": "Frame",
+          "v": "SS 304 / carbon epoxy"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Load (kg)",
+          "Height (m)"
+        ],
+        "rows": [
+          [
+            "TIP-200",
+            "200",
+            "2.4"
+          ],
+          [
+            "TIP-500",
+            "500",
+            "3.0"
+          ],
+          [
+            "TIP-800",
+            "800",
+            "3.5"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Chemical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Material is loaded from dispensary via top valve or split-butterfly interface."
+        },
+        {
+          "n": "02",
+          "title": "Transport",
+          "body": "The container is moved between suites on trolleys, elevators or tippers."
+        },
+        {
+          "n": "03",
+          "title": "Blending / Feeding",
+          "body": "Same container docks onto blenders or press hoppers without manual transfer."
+        },
+        {
+          "n": "04",
+          "title": "Cleaning",
+          "body": "Container is cleaned in a dedicated bin washer and returned to service."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 21,
+      "seo": {
+        "title": "Tipper | Prochem Tapasya",
+        "description": "Column-type post tipper for discharging drums and IBCs into compression hoppers or blenders.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "power-transfer-system",
+      "category": "material-handling",
+      "categoryName": "Material Handling",
+      "name": "Power Transfer System",
+      "tag": "Powered Conveying & Transfer",
+      "hero": "plant_4",
+      "hero1": "",
+      "short": "Powered transfer system for closed, dust-free movement of powders and granules between suites and equipment.",
+      "overview": "",
+      "gallery": [],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Rate",
+          "value": "50 – 2000 kg/hr"
+        },
+        {
+          "label": "Distance",
+          "value": "Up to 30 m"
+        },
+        {
+          "label": "Filter",
+          "value": "Pulse-jet"
+        },
+        {
+          "label": "Mode",
+          "value": "Vacuum / pressure"
+        }
+      ],
+      "keyFeatures": [
+        "Fully closed transfer between suites and equipment",
+        "Pulse-jet filter with automatic cleaning",
+        "Recipe-controlled batch or continuous mode",
+        "OEB-rated executions for potent APIs"
+      ],
+      "techSpecs": [
+        {
+          "k": "Transfer Rate",
+          "v": "50 – 2000 kg / hr"
+        },
+        {
+          "k": "Distance",
+          "v": "Up to 30 m horizontal / 15 m vertical"
+        },
+        {
+          "k": "Filter",
+          "v": "Pulse-jet, FDA cartridge"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Rate (kg/hr)"
+        ],
+        "rows": [
+          [
+            "PTS-200",
+            "200"
+          ],
+          [
+            "PTS-800",
+            "800"
+          ],
+          [
+            "PTS-2000",
+            "2000"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Chemical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Material is loaded from dispensary via top valve or split-butterfly interface."
+        },
+        {
+          "n": "02",
+          "title": "Transport",
+          "body": "The container is moved between suites on trolleys, elevators or tippers."
+        },
+        {
+          "n": "03",
+          "title": "Blending / Feeding",
+          "body": "Same container docks onto blenders or press hoppers without manual transfer."
+        },
+        {
+          "n": "04",
+          "title": "Cleaning",
+          "body": "Container is cleaned in a dedicated bin washer and returned to service."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 22,
+      "seo": {
+        "title": "Power Transfer System | Prochem Tapasya",
+        "description": "Powered transfer system for closed, dust-free movement of powders and granules between suites and equipment.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "ibc",
+      "category": "material-handling",
+      "categoryName": "Material Handling",
+      "name": "IBC (Intermediate Bulk Container)",
+      "tag": "Storage & Transfer Container",
+      "hero": "laboratory_3",
+      "hero1": "",
+      "short": "Stainless-steel IBCs for closed storage, transfer and blending of intermediates and finished products.",
+      "overview": "",
+      "gallery": [],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Volume",
+          "value": "25 – 3000 L"
+        },
+        {
+          "label": "Cone",
+          "value": "60° / 70°"
+        },
+        {
+          "label": "Valve",
+          "value": "Butterfly / split"
+        },
+        {
+          "label": "Finish",
+          "value": "Mirror"
+        }
+      ],
+      "keyFeatures": [
+        "Closed transfer between dispensary, granulation, blending and compression",
+        "Choice of 60° / 70° cone angle for varied flow characteristics",
+        "Compatible with split-butterfly and RTP valves for containment",
+        "Blending-rated shells for use inside conta blenders",
+        "Recessed lifting lugs and forklift channels"
+      ],
+      "techSpecs": [
+        {
+          "k": "Volume Range",
+          "v": "25 – 3000 L"
+        },
+        {
+          "k": "Cone Angle",
+          "v": "60° or 70°"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        },
+        {
+          "k": "Finish",
+          "v": "Ra ≤ 0.4 µm mirror"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Volume (L)",
+          "Cone"
+        ],
+        "rows": [
+          [
+            "IBC-100",
+            "100",
+            "60°"
+          ],
+          [
+            "IBC-500",
+            "500",
+            "60°"
+          ],
+          [
+            "IBC-1500",
+            "1500",
+            "70°"
+          ],
+          [
+            "IBC-3000",
+            "3000",
+            "70°"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Material is loaded from dispensary via top valve or split-butterfly interface."
+        },
+        {
+          "n": "02",
+          "title": "Transport",
+          "body": "The container is moved between suites on trolleys, elevators or tippers."
+        },
+        {
+          "n": "03",
+          "title": "Blending / Feeding",
+          "body": "Same container docks onto blenders or press hoppers without manual transfer."
+        },
+        {
+          "n": "04",
+          "title": "Cleaning",
+          "body": "Container is cleaned in a dedicated bin washer and returned to service."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 23,
+      "seo": {
+        "title": "IBC (Intermediate Bulk Container) | Prochem Tapasya",
+        "description": "Stainless-steel IBCs for closed storage, transfer and blending of intermediates and finished products.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "pallet-weighing-truck",
+      "category": "material-handling",
+      "categoryName": "Material Handling",
+      "name": "Pallet Weighing Truck",
+      "tag": "Mobile Weighing",
+      "hero": "laboratory_4",
+      "hero1": "",
+      "short": "Pallet truck with integrated weighing for mobile, traceable dispensing and batch verification on the shop floor.",
+      "overview": "",
+      "gallery": [],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Capacity",
+          "value": "1500 / 2000 kg"
+        },
+        {
+          "label": "Accuracy",
+          "value": "± 0.1 %"
+        },
+        {
+          "label": "Display",
+          "value": "Digital + print"
+        },
+        {
+          "label": "Build",
+          "value": "SS / painted"
+        }
+      ],
+      "keyFeatures": [
+        "Weigh while you move — eliminates separate floor-scale trips",
+        "Stainless-steel load cells with IP67 protection",
+        "Tare, accumulation and piece-count functions",
+        "Printer and bar-code options for batch records",
+        "ATEX-rated variant for solvent areas"
+      ],
+      "techSpecs": [
+        {
+          "k": "Capacity",
+          "v": "1500 / 2000 kg"
+        },
+        {
+          "k": "Accuracy",
+          "v": "± 0.1 % of applied load"
+        },
+        {
+          "k": "Fork Length",
+          "v": "1150 mm (std.)"
+        },
+        {
+          "k": "Power",
+          "v": "Rechargeable battery"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Capacity (kg)"
+        ],
+        "rows": [
+          [
+            "PWT-1500",
+            "1500"
+          ],
+          [
+            "PWT-2000",
+            "2000"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Charging",
+          "body": "Material is loaded from dispensary via top valve or split-butterfly interface."
+        },
+        {
+          "n": "02",
+          "title": "Transport",
+          "body": "The container is moved between suites on trolleys, elevators or tippers."
+        },
+        {
+          "n": "03",
+          "title": "Blending / Feeding",
+          "body": "Same container docks onto blenders or press hoppers without manual transfer."
+        },
+        {
+          "n": "04",
+          "title": "Cleaning",
+          "body": "Container is cleaned in a dedicated bin washer and returned to service."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 24,
+      "seo": {
+        "title": "Pallet Weighing Truck | Prochem Tapasya",
+        "description": "Pallet truck with integrated weighing for mobile, traceable dispensing and batch verification on the shop floor.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "bin-wash-system",
+      "category": "cleaning",
+      "categoryName": "Cleaning",
+      "name": "Bin Wash System",
+      "tag": "Automatic Bin / IBC Washer",
+      "hero": "plant_6",
+      "hero1": "",
+      "short": "Automatic bin wash system for validated cleaning and drying of IBCs, bins, drums and process containers.",
+      "overview": "",
+      "gallery": [],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Chamber",
+          "value": "Up to 3000 L bins"
+        },
+        {
+          "label": "Cycle",
+          "value": "15 – 45 min"
+        },
+        {
+          "label": "Drying",
+          "value": "HEPA hot air"
+        },
+        {
+          "label": "Layout",
+          "value": "Pass-through"
+        }
+      ],
+      "keyFeatures": [
+        "Rotating spray nozzles with 360° coverage of interior and exterior",
+        "Validated wash recipes: pre-rinse, detergent, final rinse, dry",
+        "Pass-through design maintains clean / dirty side separation",
+        "Water recirculation and dosing for reduced utility consumption",
+        "Full cycle documentation for cleaning validation"
+      ],
+      "techSpecs": [
+        {
+          "k": "Load Size",
+          "v": "IBCs / bins up to 3000 L"
+        },
+        {
+          "k": "Wash Pressure",
+          "v": "2 – 6 bar"
+        },
+        {
+          "k": "Drying",
+          "v": "HEPA-filtered hot air, 60 – 90 °C"
+        },
+        {
+          "k": "Control",
+          "v": "PLC + HMI, 21 CFR Part 11"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Max Bin (L)",
+          "Cycle (min)"
+        ],
+        "rows": [
+          [
+            "BWS-500",
+            "500",
+            "15 – 25"
+          ],
+          [
+            "BWS-1500",
+            "1500",
+            "20 – 35"
+          ],
+          [
+            "BWS-3000",
+            "3000",
+            "25 – 45"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Loading",
+          "body": "Bins, containers or machine parts are loaded into the wash chamber on a transfer trolley."
+        },
+        {
+          "n": "02",
+          "title": "Wash Cycle",
+          "body": "Rotating high-pressure spray nozzles execute the validated recipe: pre-rinse, detergent wash, final rinse."
+        },
+        {
+          "n": "03",
+          "title": "Drying",
+          "body": "HEPA-filtered hot air dries the load to a repeatable, documented endpoint."
+        },
+        {
+          "n": "04",
+          "title": "Unloading",
+          "body": "Clean load exits on the opposite side, maintaining clean / dirty side separation."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": true,
+      "featuredOrder": 12,
+      "span": "md:col-span-6",
+      "feature": false,
+      "order": 25,
+      "seo": {
+        "title": "Bin Wash System | Prochem Tapasya",
+        "description": "Automatic bin wash system for validated cleaning and drying of IBCs, bins, drums and process containers.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "cip-wip-skid",
+      "category": "cleaning",
+      "categoryName": "Cleaning",
+      "name": "CIP / WIP Skid",
+      "tag": "Clean / Wash In Place",
+      "hero": "machinery_4",
+      "hero1": "",
+      "short": "Skid-mounted CIP / WIP system delivering validated cleaning cycles to granulators, dryers, blenders and vessels.",
+      "overview": "",
+      "gallery": [],
+      "datasheet": "",
+      "datasheetSize": "",
+      "quickSpecs": [
+        {
+          "label": "Tanks",
+          "value": "1 – 3"
+        },
+        {
+          "label": "Flow",
+          "value": "5 – 30 m³/hr"
+        },
+        {
+          "label": "Heating",
+          "value": "Steam / electric"
+        },
+        {
+          "label": "Control",
+          "value": "PLC + HMI"
+        }
+      ],
+      "keyFeatures": [
+        "Single, dual or three-tank execution for rinse, detergent and recovery",
+        "Recipe-driven temperature, flow and conductivity control",
+        "Spray-ball coverage validated by riboflavin testing",
+        "Interfaces with HSMG, FBD, blenders and vessels on one utility loop",
+        "Compact skid with full documentation package"
+      ],
+      "techSpecs": [
+        {
+          "k": "Tank Volume",
+          "v": "200 – 2000 L per tank"
+        },
+        {
+          "k": "Flow Rate",
+          "v": "5 – 30 m³ / hr"
+        },
+        {
+          "k": "Temperature",
+          "v": "Up to 85 °C"
+        },
+        {
+          "k": "Instrumentation",
+          "v": "Conductivity, flow, temperature"
+        },
+        {
+          "k": "Contact Parts",
+          "v": "SS 316 / 316L"
+        }
+      ],
+      "models": {
+        "headers": [
+          "Model",
+          "Tanks",
+          "Flow (m³/hr)"
+        ],
+        "rows": [
+          [
+            "CIP-1",
+            "1",
+            "5 – 10"
+          ],
+          [
+            "CIP-2",
+            "2",
+            "10 – 20"
+          ],
+          [
+            "CIP-3",
+            "3",
+            "20 – 30"
+          ]
+        ]
+      },
+      "applications": [
+        "Pharmaceutical",
+        "Nutraceutical",
+        "Food",
+        "Chemical"
+      ],
+      "howItWorks": [
+        {
+          "n": "01",
+          "title": "Loading",
+          "body": "Bins, containers or machine parts are loaded into the wash chamber on a transfer trolley."
+        },
+        {
+          "n": "02",
+          "title": "Wash Cycle",
+          "body": "Rotating high-pressure spray nozzles execute the validated recipe: pre-rinse, detergent wash, final rinse."
+        },
+        {
+          "n": "03",
+          "title": "Drying",
+          "body": "HEPA-filtered hot air dries the load to a repeatable, documented endpoint."
+        },
+        {
+          "n": "04",
+          "title": "Unloading",
+          "body": "Clean load exits on the opposite side, maintaining clean / dirty side separation."
+        }
+      ],
+      "compliance": [
+        "cGMP construction with SS 316 / 316L product-contact parts",
+        "Ra ≤ 0.4 µm on contact surfaces, Ra ≤ 0.8 µm on non-contact",
+        "PLC + HMI ready for 21 CFR Part 11 (audit trail, user roles, e-sign)",
+        "FAT / SAT and DQ / IQ / OQ / PQ documentation package included",
+        "ATEX / hazardous-area variants available on request"
+      ],
+      "integration": [
+        "Direct docking to upstream dispensary and IBC systems",
+        "Downstream link to blending, compression or packing lines",
+        "Common PLC / SCADA fabric via OPC-UA or Modbus TCP",
+        "CIP / WIP compatible with plant utility loop"
+      ],
+      "customisation": [
+        "Working volume tailored to batch size and scale-up ratio",
+        "Contact-parts finish (Ra ≤ 0.4 / 0.6 µm) and passivation",
+        "Explosion-proof motors and IECEx / ATEX instrumentation",
+        "Data historian, MES / batch record integration",
+        "Skid-mounted, split-execution or fully-piped layouts"
+      ],
+      "faq": [
+        {
+          "q": "What is the typical lead time?",
+          "a": "Standard lead time is 12–20 weeks depending on batch size, options, finish and documentation scope."
+        },
+        {
+          "q": "Do you provide qualification documents?",
+          "a": "Yes. URS / DQ / IQ / OQ / PQ templates aligned to your protocols are included in the standard package."
+        },
+        {
+          "q": "Is the control system 21 CFR Part 11 ready?",
+          "a": "Yes. Delivered with audit trail, user roles, electronic signatures and configurable data retention."
+        },
+        {
+          "q": "What after-sales support is included?",
+          "a": "Installation, commissioning, operator training and 12 months warranty. AMC contracts and spare-part kits are available."
+        },
+        {
+          "q": "Can the machine be shipped as an export order?",
+          "a": "Yes. We handle export packing, sea / air freight coordination and remote commissioning support in over 30 countries."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Product Datasheet",
+          "type": "PDF",
+          "size": ""
+        },
+        {
+          "label": "General Arrangement Drawing",
+          "type": "PDF",
+          "size": "0.8 MB"
+        },
+        {
+          "label": "URS Template",
+          "type": "DOCX",
+          "size": "48 KB"
+        },
+        {
+          "label": "Utility Requirement Sheet",
+          "type": "PDF",
+          "size": "0.3 MB"
+        }
+      ],
+      "featured": false,
+      "featuredOrder": 999,
+      "span": "md:col-span-4",
+      "feature": false,
+      "order": 26,
+      "seo": {
+        "title": "CIP / WIP Skid | Prochem Tapasya",
+        "description": "Skid-mounted CIP / WIP system delivering validated cleaning cycles to granulators, dryers, blenders and vessels.",
+        "keywords": ""
+      }
+    }
+  ],
+  "blog_posts": [
+    {
+      "slug": "scaling-rmg-to-saizoner",
+      "category": "Engineering",
+      "title": "Scaling from an RMG to a Saizoner: Getting the endpoint right.",
+      "excerpt": "Endpoint drift is the number-one reason pilot batches don't translate to commercial output. Here's how we scope scale-up on the Saizoner platform.",
+      "author": "Prochem Tapasya Engineering",
+      "date": "2026-04-18",
+      "readTime": "6 min read",
+      "hero": "machinery_1",
+      "body": [
+        {
+          "type": "p",
+          "text": "Wet granulation is deceptively simple until scale-up. A 25 L pilot batch that behaved perfectly at 220 rpm impeller speed rarely reproduces on a 400 L Saizoner without recalibration. Endpoint torque, impeller tip speed and binder-addition profile all change with vessel geometry — and the process is more sensitive than most teams plan for."
+        },
+        {
+          "type": "h",
+          "text": "Three levers that matter more than speed"
+        },
+        {
+          "type": "p",
+          "text": "In the Saizoner geometry, the primary levers are (1) impeller tip speed rather than absolute rpm, (2) Froude number matching between vessel sizes and (3) binder-addition rate normalised to bowl working volume. Getting these three right removes 80 % of the scale-up variance we see in customer trials at our pilot lab."
+        },
+        {
+          "type": "h",
+          "text": "Instrument the batch, don't guess it"
+        },
+        {
+          "type": "p",
+          "text": "We recommend running scale-up batches with live torque and load-cell logging enabled from the start. It costs nothing, but it means the operator sees the same endpoint curve every batch — and the process team has data to defend during a regulator inspection."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Match impeller tip speed, not rpm",
+            "Normalise binder rate to working volume, not batch mass",
+            "Log torque and load cells from batch one",
+            "Freeze the recipe once three consecutive PSD reports overlap"
+          ]
+        }
+      ],
+      "status": "published",
+      "attachment": "",
+      "seo": {
+        "title": "Scaling from an RMG to a Saizoner: Getting the endpoint right.",
+        "description": "Endpoint drift is the number-one reason pilot batches don't translate to commercial output. Here's how we scope scale-up on the Saizoner platform.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "fbd-efficiency-levers",
+      "category": "Operations",
+      "title": "Fluid bed drying efficiency: five levers most plant managers miss.",
+      "excerpt": "FBDs are the biggest energy consumers on many solid dosage lines. Small changes to filter cleaning, damper trim and air-flow profile can cut cycle times by 15 to 20 %.",
+      "author": "Prochem Tapasya Process Team",
+      "date": "2026-03-05",
+      "readTime": "5 min read",
+      "hero": "plant_1",
+      "body": [
+        {
+          "type": "p",
+          "text": "A poorly tuned FBD is the single largest source of avoidable energy cost on a granulation line. In audits we've run across 40+ plants, the average cycle can be shortened by 15 – 20 % — without any capex — by adjusting five operating variables that most sites overlook."
+        },
+        {
+          "type": "h",
+          "text": "The five levers"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Filter shake frequency — over-shaking loads the bag, under-shaking chokes the bed",
+            "Inlet damper trim — most FBDs run 8 – 12 % over-drawn against nameplate",
+            "Bed temperature vs. product temperature — you're likely controlling the wrong one",
+            "Batch mass vs. bowl volume — 60 – 70 % fill is the sweet spot for most granules",
+            "Bag cleaning cycle — schedule it on turbidity, not on operator judgement"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Small, evidence-based changes here also feed into your OEE story — cycle time reductions of even 10 % typically pay back the instrumentation investment inside a quarter."
+        }
+      ],
+      "status": "published",
+      "attachment": "",
+      "seo": {
+        "title": "Fluid bed drying efficiency: five levers most plant managers miss.",
+        "description": "FBDs are the biggest energy consumers on many solid dosage lines. Small changes to filter cleaning, damper trim and air-flow profile can cut cycle times by 15 to 20 %.",
+        "keywords": ""
+      }
+    },
+    {
+      "slug": "prepping-for-usfda-audit",
+      "category": "Regulatory",
+      "title": "Preparing for a USFDA audit: what to fix before the inspector arrives.",
+      "excerpt": "Most audit findings on solid dosage lines are documentation gaps, not machine defects. Here's a practical, machine-by-machine checklist.",
+      "author": "Prochem Tapasya Quality",
+      "date": "2026-01-22",
+      "readTime": "7 min read",
+      "hero": "laboratory_1",
+      "body": [
+        {
+          "type": "p",
+          "text": "Ninety percent of 483 observations on solid-dosage machines come from documentation gaps and not from machine performance. If you've been notified of an audit, focus your last 30 days on paperwork, calibration currency and change-control traceability."
+        },
+        {
+          "type": "h",
+          "text": "Machine-side items to close before the walkthrough"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Verify calibration currency on every load cell, temperature probe and RTD",
+            "Print out the last 20 batch reports and check operator sign-offs are intact",
+            "Confirm audit trail on the PLC / HMI is enabled and not overwritten",
+            "Cross-reference URS to as-built P&IDs — flag any changes",
+            "Ensure spare-parts inventory matches the change-control log"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "What we're often asked to help with"
+        },
+        {
+          "type": "p",
+          "text": "Retrofitting older machines to 21 CFR Part 11 — audit trail, user roles, e-signature — is one of the most common upgrade requests we get in the last four weeks before an audit. It's an increasingly manageable retrofit on Siemens or Allen-Bradley control platforms, but it needs planning, not panic."
+        }
+      ],
+      "status": "published",
+      "attachment": "",
+      "seo": {
+        "title": "Preparing for a USFDA audit: what to fix before the inspector arrives.",
+        "description": "Most audit findings on solid dosage lines are documentation gaps, not machine defects. Here's a practical, machine-by-machine checklist.",
+        "keywords": ""
+      }
+    }
+  ],
+  "news_items": [
+    {
+      "date": "2026-05-12",
+      "tag": "Milestone",
+      "title": "500th Saizoner delivered.",
+      "body": "Our 500th Saizoner high-shear mixer granulator was dispatched this week — this unit joins a solid dosage line in the Middle East.",
+      "image": "",
+      "attachment": ""
+    },
+    {
+      "date": "2026-04-02",
+      "tag": "Facility",
+      "title": "New pilot suite commissioned.",
+      "body": "We opened a dedicated 25 L / 100 L pilot suite for customer trials, cutting scale-up study lead-times to under two weeks.",
+      "image": "",
+      "attachment": ""
+    },
+    {
+      "date": "2026-02-18",
+      "tag": "Recognition",
+      "title": "Featured in Indian Pharma Machinery Report 2026.",
+      "body": "Prochem Tapasya was ranked among the top three granulation OEMs by installed base in the annual industry report.",
+      "image": "",
+      "attachment": ""
+    },
+    {
+      "date": "2025-12-06",
+      "tag": "Partnership",
+      "title": "Distribution agreement signed in South East Asia.",
+      "body": "New regional distribution and service partner appointed to shorten field-service response times across five ASEAN countries.",
+      "image": "",
+      "attachment": ""
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-09-08",
+      "endDate": "2026-09-10",
+      "tag": "Trade Show",
+      "title": "CPHI South East Asia 2026",
+      "venue": "Bangkok, Thailand",
+      "hall": "Booth F-14",
+      "body": "Meet our engineering team at CPHI SEA — we'll be showcasing the Saizoner platform and the new pellet-coating suite.",
+      "cta": "Book a meeting",
+      "image": "",
+      "attachment": ""
+    },
+    {
+      "date": "2026-10-22",
+      "endDate": "2026-10-24",
+      "tag": "Trade Show",
+      "title": "P-MEC India 2026",
+      "venue": "New Delhi, India",
+      "hall": "Hall 3, Stand B-08",
+      "body": "Live machine demonstrations across granulation, drying and blending. Technical sessions daily at 11:00 and 15:00.",
+      "cta": "Add to calendar",
+      "image": "",
+      "attachment": ""
+    },
+    {
+      "date": "2026-11-14",
+      "tag": "Webinar",
+      "title": "Scale-up strategy for wet granulation.",
+      "venue": "Online · 60 minutes",
+      "hall": "Registration required",
+      "body": "Our senior process engineer walks through Saizoner scale-up methodology — Q&A included.",
+      "cta": "Register",
+      "image": "",
+      "attachment": ""
+    }
+  ],
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "seo": {
+        "title": "Prochem Tapasya | Integrated Process Solutions",
+        "description": "An innovative granulation company since 1962.",
+        "keywords": "granulation, pharma, machinery, high shear mixer granulator",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "Est. 1962 — Granulation Engineering",
+          "lines": [
+            "INTEGRATED",
+            "PROCESS",
+            "SOLUTIONS"
+          ],
+          "intro": "An innovative granulation company partnering pharmaceutical, nutraceutical and food entities worldwide — from lab scale to many tonnes a day.",
+          "ctaLabel": "Explore Machines"
+        },
+        "stats": [
+          {
+            "value": 60,
+            "suffix": "+",
+            "prefix": "",
+            "label": "Years of Engineering"
+          },
+          {
+            "value": 5,
+            "suffix": " Industries",
+            "prefix": "",
+            "label": "Pharma / Food / Chemical"
+          },
+          {
+            "value": 1,
+            "prefix": "#",
+            "suffix": "",
+            "label": "Granulation Market Leader"
+          }
+        ],
+        "manifesto": {
+          "kicker": "(About)",
+          "note": "Single-Stop Solution Provider",
+          "chapters": [
+            {
+              "n": "01",
+              "title": "Our Vision",
+              "body": "To be a world-class enterprise providing integrated solutions to the pharmaceutical and allied industries — engineered without compromise."
+            },
+            {
+              "n": "02",
+              "title": "Our Mission",
+              "body": "To offer individual solutions tailored to varied requirements, from lab scale production of a few grams to commercial output of many tonnes a day."
+            },
+            {
+              "n": "03",
+              "title": "Our Values",
+              "body": "Integrity. Ownership. Passion. Achievement orientation. Adaptability. Innovation. Team spirit. The principles that shape every machine we build."
+            }
+          ]
+        },
+        "capabilities": {
+          "heading": "Process\nCapabilities",
+          "note": "Six core competencies, one integrated line — engineered end to end.",
+          "items": [
+            {
+              "n": "01",
+              "name": "Granulating",
+              "img": "granulating",
+              "desc": "High shear mixer granulators and binder preparation for uniform particle growth."
+            },
+            {
+              "n": "02",
+              "name": "Drying",
+              "img": "drying",
+              "desc": "Fluid bed, tray and roto cone vacuum dryers for precise moisture control."
+            },
+            {
+              "n": "03",
+              "name": "Milling",
+              "img": "milling",
+              "desc": "Cone mills, multi mills and sifters for consistent, repeatable size reduction."
+            },
+            {
+              "n": "04",
+              "name": "Blending",
+              "img": "blending",
+              "desc": "V, conta, octagonal and ribbon blenders for homogeneous batches."
+            },
+            {
+              "n": "05",
+              "name": "Material Handling",
+              "img": "material",
+              "desc": "IBCs, elevators, tippers and weighing for closed, traceable transfer."
+            },
+            {
+              "n": "06",
+              "name": "Cleaning",
+              "img": "cleaning",
+              "desc": "Bin wash systems and CIP / WIP skids for validated cleaning."
+            }
+          ]
+        },
+        "products": {
+          "kicker": "(Products)",
+          "heading": "The Machine Line",
+          "note": "Twelve validated systems covering the complete solid dosage workflow — built for lab scale to commercial output."
+        },
+        "industries": [
+          "Pharmaceutical",
+          "Nutraceutical",
+          "Food",
+          "Chemical",
+          "Cosmetics"
+        ],
+        "globalOps": {
+          "kicker": "(Global Operations)",
+          "heading": "Engineered in India.",
+          "subheading": "Trusted worldwide.",
+          "note": "Our systems power solid formulation lines across continents, backed by responsive service and validated documentation wherever regulation demands it.",
+          "bgImage": "plant_1",
+          "regions": [
+            {
+              "region": "India",
+              "note": "Headquarters & Manufacturing"
+            },
+            {
+              "region": "Middle East",
+              "note": "Distribution & Service"
+            },
+            {
+              "region": "South East Asia",
+              "note": "Installed Base"
+            },
+            {
+              "region": "Africa",
+              "note": "Project Partnerships"
+            },
+            {
+              "region": "Europe",
+              "note": "Technical Collaboration"
+            }
+          ]
+        },
+        "footer": {
+          "kicker": "(Start a Project)",
+          "heading": "Engineering the\nFuture of Pharma",
+          "tagline": "An innovative granulation company offering integrated process & validated solutions since 1962.",
+          "stripText": "Granulation · Drying · Milling · Blending · Coating"
+        }
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About Us",
+      "seo": {
+        "title": "About | Prochem Tapasya",
+        "description": "Six decades of granulation engineering.",
+        "keywords": "about, history, prochem, tapasya",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "About",
+          "title": "Six decades of\ngranulation engineering.",
+          "intro": "Prochem Tapasya is an innovative granulation company offering integrated process and validated solutions to pharmaceutical, nutraceutical, food, chemical and cosmetics manufacturers worldwide — from lab scale to many tonnes a day."
+        },
+        "whoWeAre": {
+          "title": "A single-stop solution provider.",
+          "note": "Renowned for our contribution to the solid-formulation industry, our machines are used by leading names across India and 30+ export markets.",
+          "stats": [
+            {
+              "k": "60+",
+              "l": "Years of engineering"
+            },
+            {
+              "k": "30+",
+              "l": "Countries served"
+            },
+            {
+              "k": "#1",
+              "l": "HSMG"
+            }
+          ]
+        },
+        "whatWeDo": {
+          "title": "Solid formulation, end to end.",
+          "note": "From dispensary to compression, we deliver individual machines and complete integrated lines.",
+          "items": [
+            "Granulation — wet & dry, high-shear & rapid",
+            "Drying — fluid bed, tray, vacuum",
+            "Milling & sizing — multi, cone, oscillating",
+            "Blending — bin, conta, ribbon, tumble",
+            "Coating — perforated pan, pellet coating",
+            "Pelletising — extrusion & spheronisation",
+            "Micronising — air-jet & fluid-energy",
+            "Bins & material handling — IBCs, tippers, lifters"
+          ]
+        },
+        "expertise": [
+          {
+            "title": "Process Design",
+            "body": "Recipe-driven scale-up from R&D through to multi-tonne output."
+          },
+          {
+            "title": "Sanitary Fabrication",
+            "body": "SS 316 / 316L construction with Ra ≤ 0.4 µm on contact parts."
+          },
+          {
+            "title": "Validation Support",
+            "body": "URS to PQ documentation aligned to regulator expectations."
+          }
+        ],
+        "manufacturing": {
+          "title": "Built in India, to global standard.",
+          "note": "In-house fabrication, machining, polishing, assembly and testing under one roof.",
+          "image": "about",
+          "items": [
+            "Dedicated SS 316 / 316L fabrication bays",
+            "TIG welding with pickling & passivation lines",
+            "CNC machining and electropolishing",
+            "In-house paint shop and clean assembly area",
+            "Water & compressed-air quality aligned to product needs",
+            "Instrument calibration and functional test bay"
+          ]
+        },
+        "certifications": {
+          "title": "Regulatory-ready by default.",
+          "items": [
+            "cGMP",
+            "ISO 9001:2015",
+            "WHO-GMP compliant",
+            "CE marked variants",
+            "ATEX compatible",
+            "21 CFR Part 11 ready"
+          ],
+          "note": "Documentation packages include material traceability, weld maps, surface-finish reports and full DQ / IQ / OQ / PQ protocols aligned to client SOPs."
+        },
+        "approach": [
+          {
+            "n": "01",
+            "title": "Consult",
+            "body": "URS review, scale-up analysis and compliance mapping."
+          },
+          {
+            "n": "02",
+            "title": "Design",
+            "body": "3D CAD, P&IDs, process simulations and thermal calculations."
+          },
+          {
+            "n": "03",
+            "title": "Build",
+            "body": "In-house SS 316 fabrication, welding and finishing."
+          },
+          {
+            "n": "04",
+            "title": "Install",
+            "body": "On-site erection, commissioning and FAT / SAT / IQ / OQ / PQ."
+          },
+          {
+            "n": "05",
+            "title": "Support",
+            "body": "Spare parts, preventive maintenance and remote diagnostics."
+          }
+        ],
+        "companyProfilePdf": ""
+      }
+    },
+    {
+      "slug": "capabilities",
+      "title": "Capabilities",
+      "seo": {
+        "title": "Capabilities | Prochem Tapasya",
+        "description": "Engineering, manufacturing, automation and after-sales.",
+        "keywords": "capabilities, engineering",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "Capabilities",
+          "title": "Design, build,\ninstall, support.",
+          "intro": "Nine capabilities delivered under one roof — from initial URS through decades of on-site support. Every project is scoped end-to-end so you deal with a single engineering team."
+        },
+        "blocks": [
+          {
+            "kicker": "Engineering & Design",
+            "title": "Design for scale.",
+            "body": "3D CAD design, P&IDs, thermal and mechanical calculations for every machine. Recipe-driven scale-up from lab to commercial batches.",
+            "items": [
+              "3D CAD with SolidWorks / AutoCAD",
+              "P&ID and functional design specs",
+              "Scale-up analysis with rheology data",
+              "FEA on stressed components"
+            ],
+            "img": "DesignforScale"
+          },
+          {
+            "kicker": "Manufacturing",
+            "title": "In-house fabrication.",
+            "body": "Dedicated bays for SS 316 / 316L fabrication, welding, polishing and clean assembly.",
+            "items": [
+              "TIG welding with pickling & passivation",
+              "CNC machining and electropolishing",
+              "Ra ≤ 0.4 µm contact-surface finishing",
+              "Clean assembly area with utilities"
+            ],
+            "img": "InHouseFabrication"
+          },
+          {
+            "kicker": "Process Development",
+            "title": "Pilot before you produce.",
+            "body": "Customer trials at our pilot facility. Batch data, PSD reports and process parameters delivered before design freeze.",
+            "items": [
+              "Trial batches from 1 kg to 30 kg",
+              "PSD reports & particle imaging",
+              "Rheology & flow characterisation",
+              "Documented process parameter sheet"
+            ],
+            "img": "Pilotbeforeyouproduce"
+          },
+          {
+            "kicker": "Custom Engineering",
+            "title": "Bespoke, when needed.",
+            "body": "Special executions built to URS — containment, ATEX, non-standard capacities, product-specific tooling.",
+            "items": [
+              "OEB-4 / OEB-5 containment executions",
+              "ATEX / IECEx variants",
+              "Non-standard geometries and capacities",
+              "Product-contact tooling design"
+            ],
+            "img": "Bespokewhenneeded"
+          },
+          {
+            "kicker": "Automation & Controls",
+            "title": "PLC, HMI and up.",
+            "body": "Siemens or Allen-Bradley PLCs, colour HMIs, batch reports and MES integration ready for 21 CFR Part 11 environments.",
+            "items": [
+              "Siemens / Allen-Bradley PLC platforms",
+              "Colour HMI with recipe control",
+              "Audit trail, user roles and e-signature",
+              "OPC-UA / Modbus TCP interfaces"
+            ],
+            "img": "PlcHmiandup"
+          },
+          {
+            "kicker": "Testing & Validation",
+            "title": "FAT to PQ.",
+            "body": "Machine testing at our works followed by on-site SAT and full IQ / OQ / PQ. Every batch traceable via documented protocols.",
+            "items": [
+              "Factory Acceptance Testing (FAT)",
+              "Site Acceptance Testing (SAT)",
+              "DQ / IQ / OQ / PQ documentation",
+              "Regulator-ready evidence trail"
+            ],
+            "img": "FatToPq"
+          },
+          {
+            "kicker": "Installation & Commissioning",
+            "title": "On-site, on-time.",
+            "body": "Trained field engineers erect, level and commission machines on your line. Operator training included.",
+            "items": [
+              "Erection & alignment",
+              "Utility hook-up assistance",
+              "Commissioning with test batches",
+              "Operator & maintenance training"
+            ],
+            "img": "onsite"
+          },
+          {
+            "kicker": "After-Sales Support",
+            "title": "Backing you up.",
+            "body": "Genuine spare parts, AMC contracts, breakdown response and remote diagnostics.",
+            "items": [
+              "OEM spare parts",
+              "Preventive maintenance plans",
+              "Breakdown response SLAs",
+              "Remote diagnostics on request"
+            ],
+            "img": "Backingyouup"
+          },
+          {
+            "kicker": "Turnkey Solutions",
+            "title": "End-to-end lines.",
+            "body": "Complete solid-formulation lines — dispensary, granulation, drying, milling, blending, compression interfaces and packaging tie-in.",
+            "items": [
+              "Dispensary → compression scope",
+              "Common PLC / SCADA layer",
+              "Utilities & HVAC coordination",
+              "Single project responsibility"
+            ],
+            "img": "Endtoend"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "global",
+      "title": "Global",
+      "seo": {
+        "title": "Global Presence | Prochem Tapasya",
+        "description": "Engineered in India. Trusted worldwide.",
+        "keywords": "global, export",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "Global",
+          "title": "Engineered in India.\nTrusted worldwide.",
+          "intro": "Prochem Tapasya machines run across pharma, nutraceutical, food and chemical sites in 30+ countries — backed by responsive service and validated documentation."
+        },
+        "stats": [
+          {
+            "k": "30+",
+            "l": "Countries served"
+          },
+          {
+            "k": "500+",
+            "l": "Machines exported"
+          },
+          {
+            "k": "24/7",
+            "l": "Global service coverage"
+          },
+          {
+            "k": "60+",
+            "l": "Years of engineering"
+          }
+        ],
+        "regions": [
+          {
+            "region": "South Asia",
+            "countries": [
+              "India (HQ)",
+              "Bangladesh",
+              "Sri Lanka",
+              "Nepal"
+            ]
+          },
+          {
+            "region": "Middle East",
+            "countries": [
+              "UAE",
+              "Saudi Arabia",
+              "Oman",
+              "Jordan",
+              "Yemen",
+              "Iran",
+              "Turkey"
+            ]
+          },
+          {
+            "region": "Africa",
+            "countries": [
+              "Kenya",
+              "Nigeria",
+              "Egypt",
+              "South Africa",
+              "Morocco",
+              "Algeria",
+              "Ethiopia"
+            ]
+          },
+          {
+            "region": "South East Asia",
+            "countries": [
+              "Vietnam",
+              "Indonesia",
+              "Malaysia",
+              "Philippines",
+              "Thailand",
+              "Bhutan",
+              "Russia"
+            ]
+          },
+          {
+            "region": "America",
+            "countries": [
+              "Brazil",
+              "Mexico",
+              "Colombia",
+              "Canada"
+            ]
+          }
+        ],
+        "industries": [
+          "Pharmaceutical",
+          "Nutraceutical",
+          "Food",
+          "Chemical",
+          "Cosmetics"
+        ],
+        "logistics": [
+          "Export-grade wooden and steel crating (ISPM-15)",
+          "Sea and air freight coordination via preferred forwarders",
+          "Rust-preventive packing and desiccant sachets",
+          "Photo-documented handover before dispatch",
+          "Incoterms flexibility — EXW, FOB, CIF, DAP, DDP",
+          "Insurance-ready documentation and packing lists"
+        ],
+        "projects": [
+          {
+            "client": "Top-5 Indian Pharma",
+            "scope": "Complete solid-dosage line — dispensary to compression, 400 L Saizoner + FBD + coating."
+          },
+          {
+            "client": "African Nutraceutical Group",
+            "scope": "150 L RMG, 120 kg FBD, bin blender and material transfer — 12-week delivery."
+          },
+          {
+            "client": "European Contract Manufacturer",
+            "scope": "OEB-4 contained line with conta blender and split-butterfly valves."
+          },
+          {
+            "client": "South-East Asia MNC",
+            "scope": "Pellet coating suite with Wurster insert and integrated automation."
+          }
+        ],
+        "serviceImage": "global",
+        "serviceItems": [
+          "Regional service partners in key export markets",
+          "Remote diagnostics via VPN for control-system faults",
+          "Spare-part kits shipped by air on breakdown SLAs",
+          "Field engineer travel for major upgrades",
+          "Multi-language documentation on request"
+        ],
+        "standards": [
+          "cGMP",
+          "WHO-GMP",
+          "ISO 9001:2015",
+          "CE (execution variants)",
+          "ATEX / IECEx",
+          "21 CFR Part 11",
+          "USFDA-friendly documentation"
+        ]
+      }
+    },
+    {
+      "slug": "spares",
+      "title": "Spares & Service",
+      "seo": {
+        "title": "Spares & Service | Prochem Tapasya",
+        "description": "OEM parts, preventive maintenance and upgrades.",
+        "keywords": "spares, service, AMC",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "Spares & Service",
+          "title": "Keep every machine\nrunning.",
+          "intro": "Genuine OEM spares, preventive-maintenance contracts and rapid breakdown support for every Prochem Tapasya machine — regardless of installation year or geography."
+        },
+        "spareTypes": [
+          {
+            "title": "OEM Parts",
+            "body": "Genuine parts manufactured to the original drawing, material and finish spec."
+          },
+          {
+            "title": "Wear Parts",
+            "body": "Fast-moving items — screens, blades, gaskets, seals, filter bags."
+          },
+          {
+            "title": "Replacement Parts",
+            "body": "Like-for-like replacements with traceability and inspection certificate."
+          }
+        ],
+        "oemItems": [
+          "Impellers, choppers and shafts — Saizoner / RMG / RG",
+          "FBD product containers, bag filters and gaskets",
+          "Blender container clamps, seals and drive components",
+          "Coating pan drives, spray guns and nozzles",
+          "PLC / HMI panels and I/O cards",
+          "Instrumentation — load cells, RTDs, pressure transducers"
+        ],
+        "wearItems": [
+          "Screens & sieves",
+          "Beaters & blades",
+          "Filter bags",
+          "Gaskets & O-rings",
+          "Bushings & seals",
+          "Spray nozzles",
+          "Load-cell cables",
+          "Sight-glass sets"
+        ],
+        "serviceTypes": [
+          {
+            "title": "Preventive Maintenance",
+            "body": "AMC contracts with scheduled visits, part replacements and calibration."
+          },
+          {
+            "title": "Breakdown Support",
+            "body": "24 × 7 breakdown hotline with remote diagnostics and field-engineer dispatch."
+          },
+          {
+            "title": "Machine Upgrades",
+            "body": "Retrofits — HMI upgrade, PLC replacement, containment retrofits, 21 CFR compliance."
+          }
+        ],
+        "upgradeItems": [
+          "Legacy relay-logic to modern PLC (Siemens / Allen-Bradley)",
+          "Colour HMI upgrade with recipe control and audit trail",
+          "21 CFR Part 11 compliance retrofit",
+          "Containment retrofit — split-butterfly / RTP valves",
+          "Load-cell & torque monitoring for endpoint detection",
+          "Energy-efficiency retrofit on drives (VFD conversion)"
+        ],
+        "brochurePdf": ""
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "seo": {
+        "title": "Contact | Prochem Tapasya",
+        "description": "Sales, technical, spares and service enquiries.",
+        "keywords": "contact",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "Contact",
+          "title": "Let's talk\nengineering.",
+          "intro": "Sales, technical, spare parts or service — one team responds within one business day."
+        },
+        "offices": [
+          {
+            "region": "Headquarters",
+            "name": "Pune, India",
+            "address": "Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra",
+            "phone": "+91 2135686275"
+          },
+          {
+            "region": "Regional Office",
+            "name": "Mumbai India",
+            "address": "Door No. A 212, Wagle Industrial Estate, Road No. 30, Wagle Estate, Thane West - 400604, Maharashtra",
+            "phone": "+971 4 000 0000"
+          },
+          {
+            "region": "Regional Partner",
+            "name": "Manufacturing Unit",
+            "address": "Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra",
+            "phone": "+254 700 000 000"
+          }
+        ],
+        "mapEmbedUrl": "https://www.google.com/maps?q=Prochem%20Tapasya%20Private%20Limited&output=embed"
+      }
+    },
+    {
+      "slug": "blog",
+      "title": "Blog",
+      "seo": {
+        "title": "Blog | Prochem Tapasya",
+        "description": "Field notes, process observations and regulatory reads.",
+        "keywords": "blog, engineering, pharma",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "Blog",
+          "title": "Engineering\nperspectives.",
+          "intro": "Field notes, process observations and regulatory reads from the Prochem Tapasya engineering, process and quality teams."
+        }
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News & Events",
+      "seo": {
+        "title": "News & Events | Prochem Tapasya",
+        "description": "Milestones, exhibitions, webinars and industry activities.",
+        "keywords": "news, events, exhibitions",
+        "og_image": "/logo.png"
+      },
+      "sections": {
+        "hero": {
+          "kicker": "News & Events",
+          "title": "What we're\nup to.",
+          "intro": "Milestones, exhibitions, webinars and industry activities from Prochem Tapasya."
+        }
+      }
+    }
+  ],
+  "settings": {
+    "contact": {
+      "email": "info@prochemtapasya.com",
+      "aboutemail": "sales@prochemtapasya.com",
+      "phone": "+91 2135686275",
+      "whatsapp": "+91 97439 95318",
+      "address": "Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra"
+    },
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "youtube": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "seo": {
+      "site_title": "Prochem Tapasya | Integrated Process Solutions",
+      "site_description": "An innovative granulation company offering integrated process and validated solutions since 1962.",
+      "og_image": "/logo.png"
+    },
+    "company_brochure": ""
+  }
+}

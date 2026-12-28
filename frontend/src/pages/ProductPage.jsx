@@ -9,7 +9,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import useLenis from "@/hooks/useLenis";
-import { PRODUCT_DETAILS, img, CONTACT } from "@/lib/site-data";
+import { useSiteData, usePageSeo } from "@/contexts/SiteDataContext";
 import Navbar from "@/components/site/Navbar";
 import Footer from "@/components/site/Footer";
 import EnquiryForm from "@/components/site/EnquiryForm";
@@ -53,8 +53,22 @@ function SectionHeader({ index, kicker, title, note }) {
 export default function ProductPage() {
   useLenis();
   const { slug } = useParams();
+  const { productMap, contact, resolveImg } = useSiteData();
+  const img = resolveImg;
+  const CONTACT = contact;
   const [selectedModel, setSelectedModel] = useState(0);
-  const p = PRODUCT_DETAILS[slug];
+  const p = productMap[slug];
+
+  usePageSeo(
+    p
+      ? {
+          title: p.seo?.title || `${p.name} | Prochem Tapasya`,
+          description: p.seo?.description || p.short || "",
+          keywords: p.seo?.keywords || "",
+          og_image: p.hero,
+        }
+      : { title: "Product Not Found | Prochem Tapasya" },
+  );
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -570,19 +584,23 @@ export default function ProductPage() {
             note="Send us a note and we'll email the latest revision within one business day."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {p.downloads.map((d, i) => (
+            {(p.downloads || []).map((d, i) => {
+              const isApiFile = typeof d.href === "string" && d.href.includes("/api/files/");
+              const downloadHref = d.href
+                ? isApiFile && !d.href.includes("download=")
+                  ? `${d.href}${d.href.includes("?") ? "&" : "?"}download=1`
+                  : d.href
+                : `mailto:${CONTACT.email}?subject=${encodeURIComponent(`${d.label} · ${p.name}`)}`;
+              return (
               <a
-                key={d.label}
+                key={`${d.label}-${i}`}
                 data-testid={`download-${i}`}
-                href={
-                  d.href ||
-                  `mailto:${CONTACT.email}?subject=${encodeURIComponent(
-                    `${d.label} · ${p.name}`,
-                  )}`
-                }
+                href={downloadHref}
                 {...(d.href
                   ? {
                       download: d.filename || `${slug}-datasheet.pdf`,
+                      target: isApiFile ? "_blank" : undefined,
+                      rel: isApiFile ? "noopener noreferrer" : undefined,
                     }
                   : {})}
                 className="group flex items-center justify-between gap-4 border border-black/15 px-6 py-5 hover:border-ink transition-colors cursor-pointer"
@@ -600,13 +618,14 @@ export default function ProductPage() {
                   className="text-ink/40 group-hover:text-prochem-red transition-colors"
                 />
               </a>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
 
       {/* 15. RELATED PRODUCTS */}
-      {p.related.length > 0 && (
+      {(p.related || []).length > 0 && (
         <section className="bg-background" data-testid="section-related">
           <div className="mx-auto max-w-[1600px] px-6 md:px-12 py-20 md:py-28">
             <SectionHeader
@@ -616,7 +635,7 @@ export default function ProductPage() {
             />
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {p.related.map((r, i) => {
-                const rp = PRODUCT_DETAILS[r.slug];
+                const rp = productMap[r.slug];
                 if (!rp) return null;
                 return (
                   <Link
