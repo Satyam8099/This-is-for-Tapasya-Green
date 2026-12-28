@@ -7,7 +7,7 @@ import zlib
 import pytest
 import requests
 
-BASE_URL = os.environ.get("REACT_APP_BACKEND_URL", "https://prochem-home.preview.emergentagent.com").rstrip("/")
+BASE_URL = os.environ.get("REACT_APP_BACKEND_URL", "http://localhost:8000").rstrip("/")
 ADMIN_EMAIL = "panditamit946@gmail.com"
 ADMIN_PASSWORD = "AmitS@2025"
 
