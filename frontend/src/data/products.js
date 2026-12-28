@@ -1193,12 +1193,13 @@ const REAL_PHOTOS = {
   "elevator": 4,
 };
 
-// Real PDF datasheets shipped in the customer ZIP
-const DATASHEETS = {
-  "high-shear-mixer-granulator": { href: "/products/high-shear-mixer-granulator/datasheet.pdf", size: "2.9 MB" },
-  "high-shear-mixer-granulator-r2t": { href: "/products/high-shear-mixer-granulator-r2t/datasheet.pdf", size: "279 KB" },
-  "binder-preparation-vessel": { href: "/products/binder-preparation-vessel/datasheet.pdf", size: "385 KB" },
-  "oscillating-granulator": { href: "/products/oscillating-granulator/datasheet.pdf", size: "458 KB" },
+// Product datasheet PDFs follow the existing pattern: /public/products/<slug>/datasheet.pdf.
+// Optionally list exact file sizes here for display in the downloads section.
+const DATASHEET_SIZES = {
+  "high-shear-mixer-granulator": "2.9 MB",
+  "high-shear-mixer-granulator-r2t": "279 KB",
+  "binder-preparation-vessel": "385 KB",
+  "oscillating-granulator": "458 KB",
 };
 
 const realImages = (slug, n) =>
@@ -1213,7 +1214,7 @@ export const PRODUCT_DETAILS = Object.fromEntries(
       .slice(0, 3);
     const realCount = REAL_PHOTOS[p.slug] || 0;
     const real = realCount ? realImages(p.slug, realCount) : null;
-    const ds = DATASHEETS[p.slug];
+    const datasheetSize = DATASHEET_SIZES[p.slug] || "";
     return [
       p.slug,
       {
@@ -1224,9 +1225,16 @@ export const PRODUCT_DETAILS = Object.fromEntries(
         categoryName: cat?.name || "",
         howItWorks: HOW_BY_CATEGORY[p.category] || HOW_GRANULATING,
         compliance: COMMON_COMPLIANCE,
-        downloads: ds
-          ? [{ label: "Product Datasheet", type: "PDF", size: ds.size, href: ds.href }, ...COMMON_DOWNLOADS.slice(1)]
-          : COMMON_DOWNLOADS,
+        downloads: [
+          {
+            label: "Product Datasheet",
+            type: "PDF",
+            size: datasheetSize,
+            href: `/products/${p.slug}/datasheet.pdf`,
+            filename: `${p.slug}-datasheet.pdf`,
+          },
+          ...COMMON_DOWNLOADS.slice(1),
+        ],
         integration: COMMON_INTEGRATION,
         customisation: COMMON_CUSTOMISATION,
         faq: COMMON_FAQ,
