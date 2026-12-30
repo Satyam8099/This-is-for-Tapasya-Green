@@ -3,7 +3,7 @@ import axios from "axios";
 export const API_ORIGIN = (
   process.env.REACT_APP_BACKEND_URL ||
   process.env.REACT_APP_API_URL ||
-  "https://this-is-for-tapasya-green.onrender.com"
+  "https://this-is-for-tapasya-green-04mp.onrender.com"
 )
   .replace(/\/+$/, "")
   .replace(/\/api$/, "");
