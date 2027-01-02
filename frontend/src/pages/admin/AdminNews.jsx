@@ -1,12 +1,20 @@
 import { useEffect, useState } from "react";
 import api from "@/lib/api";
 import { useSiteData } from "@/contexts/SiteDataContext";
+import { useAuth } from "@/contexts/AuthContext";
 import { Save, Plus, Trash2 } from "lucide-react";
 import { ImageField, FileField } from "./ResourceManager";
 
 /* News & Events combined page — news_items and events collections */
 export default function AdminNews() {
   const { refreshSiteData } = useSiteData();
+  const { hasPermission } = useAuth();
+  const canCreate = hasPermission("news.create");
+  const canEdit = hasPermission("news.edit");
+  const canDelete = hasPermission("news.delete");
+  const canUpload = hasPermission("media.upload");
+  const isViewOnly = !canCreate && !canEdit;
+
   const [tab, setTab] = useState("news");
   const [items, setItems] = useState([]);
   const [current, setCurrent] = useState(null);
@@ -26,7 +34,10 @@ export default function AdminNews() {
       ? { date: "", tag: "", title: "", body: "", image: "", attachment: "" }
       : { date: "", endDate: "", tag: "", title: "", venue: "", hall: "", body: "", cta: "", image: "", attachment: "" };
 
+  const canSaveCurrent = current?.id ? canEdit : canCreate;
+
   const save = async () => {
+    if (!canSaveCurrent) return;
     try {
       const res = await api.put(adminEndpoint, current);
       if (res?.data?.id) {
@@ -42,6 +53,7 @@ export default function AdminNews() {
   };
 
   const remove = async (it) => {
+    if (!canDelete) return;
     if (!window.confirm("Delete?")) return;
     await api.delete(`${adminEndpoint}/${it.id}`);
     if (current?.id === it.id) setCurrent(null);
@@ -49,7 +61,7 @@ export default function AdminNews() {
     refreshSiteData();
   };
 
-  const inputCls = "w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue";
+  const inputCls = "w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue disabled:bg-slate-50 disabled:text-ink/60";
   const label = "font-mono uppercase text-[0.6rem] tracking-[0.2em] text-ink/50 block mb-1";
 
   const fields =
@@ -77,8 +89,17 @@ export default function AdminNews() {
 
   return (
     <div className="p-8 md:p-12" data-testid="admin-news">
-      <p className="font-mono uppercase text-[0.65rem] tracking-[0.3em] text-tapasya-blue">(News & Events)</p>
-      <h1 className="mt-4 font-display font-bold uppercase tracking-tighter leading-none text-4xl md:text-5xl text-ink">News & Events</h1>
+      <div className="flex items-end justify-between flex-wrap gap-4">
+        <div>
+          <p className="font-mono uppercase text-[0.65rem] tracking-[0.3em] text-tapasya-blue">(News & Events)</p>
+          <h1 className="mt-4 font-display font-bold uppercase tracking-tighter leading-none text-4xl md:text-5xl text-ink">News & Events</h1>
+        </div>
+        {isViewOnly && (
+          <span className="font-mono uppercase text-[0.6rem] tracking-widest bg-slate-100 border border-black/10 text-ink/70 px-3 py-1.5">
+            View-Only Access
+          </span>
+        )}
+      </div>
 
       <div className="mt-6 flex gap-2">
         {[{ k: "news", l: "News" }, { k: "events", l: "Events" }].map((t) => (
@@ -90,7 +111,9 @@ export default function AdminNews() {
         <div className="bg-white border border-black/10">
           <div className="p-4 border-b border-black/10 flex items-center justify-between">
             <span className="font-mono uppercase text-[0.65rem] tracking-widest text-ink/50">{tab} ({items.length})</span>
-            <button onClick={() => setCurrent(empty())} className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest"><Plus size={12} /> New</button>
+            {canCreate && (
+              <button onClick={() => setCurrent(empty())} className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest"><Plus size={12} /> New</button>
+            )}
           </div>
           <ul className="max-h-[70vh] overflow-y-auto">
             {items.map((it) => (
@@ -104,7 +127,11 @@ export default function AdminNews() {
           </ul>
         </div>
         <div className="lg:col-span-2">
-          {!current ? <div className="bg-white border border-black/10 p-6 text-ink/50">Select an item or click <b>New</b>.</div> : (
+          {!current ? (
+            <div className="bg-white border border-black/10 p-6 text-ink/50">
+              {canCreate ? <>Select an item or click <b>New</b>.</> : <>Select an item to view details.</>}
+            </div>
+          ) : (
             <div className="bg-white border border-black/10 p-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {fields.map((f) => (
@@ -114,6 +141,8 @@ export default function AdminNews() {
                         label={f.l}
                         value={current[f.n] || ""}
                         folder="news"
+                        disabled={!canSaveCurrent}
+                        allowUpload={canUpload}
                         testid={`news-${f.n}`}
                         onChange={(v) => setCurrent({ ...current, [f.n]: v })}
                       />
@@ -124,28 +153,36 @@ export default function AdminNews() {
                         folder="news"
                         accept="application/pdf,.pdf"
                         buttonLabel="Upload PDF"
+                        disabled={!canSaveCurrent}
+                        allowUpload={canUpload}
                         testid={`news-${f.n}`}
                         onChange={(v) => setCurrent({ ...current, [f.n]: v })}
                       />
                     ) : f.t === "textarea" ? (
                       <>
                         <span className={label}>{f.l}</span>
-                        <textarea rows={5} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
+                        <textarea disabled={!canSaveCurrent} rows={5} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
                       </>
                     ) : (
                       <>
                         <span className={label}>{f.l}</span>
-                        <input type={f.t || "text"} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
+                        <input disabled={!canSaveCurrent} type={f.t || "text"} className={inputCls} value={current[f.n] || ""} onChange={(e) => setCurrent({ ...current, [f.n]: e.target.value })} />
                       </>
                     )}
                   </div>
                 ))}
               </div>
-              <div className="mt-6 flex items-center gap-3 flex-wrap">
-                <button onClick={save} className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900"><Save size={14} /> Save</button>
-                {current.id && <button onClick={() => remove(current)} className="inline-flex items-center gap-2 border border-black/15 px-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white hover:border-ink"><Trash2 size={14} /> Delete</button>}
-                {msg && <span className="font-mono uppercase text-[0.6rem] tracking-widest text-green-600">{msg}</span>}
-              </div>
+              {(canSaveCurrent || (current.id && canDelete) || msg) && (
+                <div className="mt-6 flex items-center gap-3 flex-wrap">
+                  {canSaveCurrent && (
+                    <button onClick={save} className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900"><Save size={14} /> Save</button>
+                  )}
+                  {current.id && canDelete && (
+                    <button onClick={() => remove(current)} className="inline-flex items-center gap-2 border border-black/15 px-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white hover:border-ink"><Trash2 size={14} /> Delete</button>
+                  )}
+                  {msg && <span className="font-mono uppercase text-[0.6rem] tracking-widest text-green-600">{msg}</span>}
+                </div>
+              )}
             </div>
           )}
         </div>

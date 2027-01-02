@@ -38,7 +38,7 @@ class User(BaseDocument):
     email: EmailStr
     password_hash: Optional[str] = None
     name: str = "Admin"
-    role: str = "admin"  # admin | manager
+    role: str = "admin"  # dynamic role key from roles collection
     created_at: str = Field(default_factory=now_utc_iso)
 
 
@@ -63,6 +63,20 @@ class UpdateUserRequest(BaseModel):
     role: Optional[str] = None
     name: Optional[str] = None
     password: Optional[str] = None
+
+
+# --- Role ---
+class CreateRoleRequest(BaseModel):
+    key: Optional[str] = None
+    name: str
+    description: Optional[str] = ""
+    permissions: list[str] = Field(default_factory=list)
+
+
+class UpdateRoleRequest(BaseModel):
+    name: Optional[str] = None
+    description: Optional[str] = None
+    permissions: Optional[list[str]] = None
 
 
 # --- Enquiry ---

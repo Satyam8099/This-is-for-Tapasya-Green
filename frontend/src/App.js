@@ -13,10 +13,11 @@ import BlogPage from "@/pages/BlogPage";
 import BlogPostPage from "@/pages/BlogPostPage";
 import NewsPage from "@/pages/NewsPage";
 import AdminLogin from "@/pages/admin/AdminLogin";
-import AdminShell from "@/pages/admin/AdminShell";
+import AdminShell, { PermissionGate } from "@/pages/admin/AdminShell";
 import AdminDashboard from "@/pages/admin/AdminDashboard";
 import AdminEnquiries from "@/pages/admin/AdminEnquiries";
 import AdminUsers from "@/pages/admin/AdminUsers";
+import AdminRoles from "@/pages/admin/AdminRoles";
 import AdminSettings from "@/pages/admin/AdminSettings";
 import AdminBlog from "@/pages/admin/AdminBlog";
 import AdminNews from "@/pages/admin/AdminNews";
@@ -43,15 +44,16 @@ function App() {
 
             <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/admin" element={<AdminShell />}>
-              <Route index element={<AdminDashboard />} />
-              <Route path="enquiries" element={<AdminEnquiries />} />
-              <Route path="products" element={<AdminProducts />} />
-              <Route path="blog" element={<AdminBlog />} />
-              <Route path="news" element={<AdminNews />} />
-              <Route path="pages" element={<AdminPages />} />
-              <Route path="media" element={<AdminMedia />} />
-              <Route path="users" element={<AdminUsers />} />
-              <Route path="settings" element={<AdminSettings />} />
+              <Route index element={<PermissionGate anyPerms={["dashboard.view", "enquiries.view"]} redirectIfDenied><AdminDashboard /></PermissionGate>} />
+              <Route path="enquiries" element={<PermissionGate anyPerms={["enquiries.view"]}><AdminEnquiries /></PermissionGate>} />
+              <Route path="products" element={<PermissionGate anyPerms={["products.view"]}><AdminProducts /></PermissionGate>} />
+              <Route path="blog" element={<PermissionGate anyPerms={["blog.view", "blog.draft", "blog.publish"]}><AdminBlog /></PermissionGate>} />
+              <Route path="news" element={<PermissionGate anyPerms={["news.view"]}><AdminNews /></PermissionGate>} />
+              <Route path="pages" element={<PermissionGate anyPerms={["pages.view"]}><AdminPages /></PermissionGate>} />
+              <Route path="media" element={<PermissionGate anyPerms={["media.view"]}><AdminMedia /></PermissionGate>} />
+              <Route path="roles" element={<PermissionGate adminOnly><AdminRoles /></PermissionGate>} />
+              <Route path="users" element={<PermissionGate adminOnly><AdminUsers /></PermissionGate>} />
+              <Route path="settings" element={<PermissionGate anyPerms={["settings.view", "settings.edit"]}><AdminSettings /></PermissionGate>} />
             </Route>
           </Routes>
         </BrowserRouter>

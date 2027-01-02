@@ -50,6 +50,60 @@ def get_db_dep():
     return get_db
 
 
+async def resolve_user_role(db, role_key: str) -> dict:
+    from permissions import ALL_PERMISSIONS, MANAGER_DEFAULT_PERMISSIONS
+
+    key = (role_key or "").strip().lower()
+    if key == "admin":
+        role_doc = await db.roles.find_one({"key": "admin"})
+        return {
+            "key": "admin",
+            "name": (role_doc or {}).get("name") or "Admin",
+            "description": (role_doc or {}).get("description") or "Full unrestricted access including user and role management.",
+            "permissions": list(ALL_PERMISSIONS),
+            "is_admin": True,
+        }
+
+    role_doc = await db.roles.find_one({"key": key}) if key else None
+    if role_doc:
+        return {
+            "key": role_doc["key"],
+            "name": role_doc.get("name") or role_doc["key"].replace("_", " ").title(),
+            "description": role_doc.get("description") or "",
+            "permissions": list(role_doc.get("permissions") or []),
+            "is_admin": False,
+        }
+
+    # Safe fallback if the manager role doc hasn't been seeded yet
+    if key == "manager":
+        return {
+            "key": "manager",
+            "name": "Manager",
+            "description": "View-only access across the admin panel with permission to create and edit blog drafts.",
+            "permissions": list(MANAGER_DEFAULT_PERMISSIONS),
+            "is_admin": False,
+        }
+
+    # Unknown/deleted role gets no permissions
+    return {
+        "key": key,
+        "name": key.replace("_", " ").title() if key else "No Role",
+        "description": "",
+        "permissions": [],
+        "is_admin": False,
+    }
+
+
+async def enrich_user_with_role(db, user: dict) -> dict:
+    role_info = await resolve_user_role(db, user.get("role", ""))
+    user["role"] = role_info["key"]
+    user["role_name"] = role_info["name"]
+    user["role_description"] = role_info["description"]
+    user["permissions"] = role_info["permissions"]
+    user["is_admin"] = role_info["is_admin"]
+    return user
+
+
 async def get_current_user(authorization: str = Header(default="")) -> dict:
     from server import db as _db
 
@@ -59,21 +113,46 @@ async def get_current_user(authorization: str = Header(default="")) -> dict:
     payload = decode_token(token)
     if payload.get("type") != "access":
         raise HTTPException(status_code=401, detail="Invalid token type")
-    user = await _db.users.find_one({"_id": ObjectId(payload["sub"])})
+    try:
+        uid = ObjectId(payload["sub"])
+    except Exception:
+        raise HTTPException(status_code=401, detail="Invalid token subject")
+    user = await _db.users.find_one({"_id": uid})
     if not user:
         raise HTTPException(status_code=401, detail="User not found")
     user["_id"] = str(user["_id"])
     user.pop("password_hash", None)
-    return user
+    return await enrich_user_with_role(_db, user)
 
 
 async def require_admin(user: dict = Depends(get_current_user)) -> dict:
-    if user.get("role") != "admin":
+    if not user.get("is_admin") and user.get("role") != "admin":
         raise HTTPException(status_code=403, detail="Admin access required")
     return user
 
 
 async def require_staff(user: dict = Depends(get_current_user)) -> dict:
-    if user.get("role") not in ("admin", "manager"):
-        raise HTTPException(status_code=403, detail="Staff access required")
-    return user
+    if user.get("is_admin") or user.get("role") == "admin" or bool(user.get("permissions")):
+        return user
+    raise HTTPException(status_code=403, detail="Staff access required")
+
+
+def require_permission(perm: str):
+    async def _dep(user: dict = Depends(get_current_user)) -> dict:
+        if user.get("is_admin") or user.get("role") == "admin":
+            return user
+        if perm in (user.get("permissions") or []):
+            return user
+        raise HTTPException(status_code=403, detail=f"Permission denied: requires '{perm}'")
+    return _dep
+
+
+def require_any_permission(*perms: str):
+    async def _dep(user: dict = Depends(get_current_user)) -> dict:
+        if user.get("is_admin") or user.get("role") == "admin":
+            return user
+        user_perms = set(user.get("permissions") or [])
+        if any(p in user_perms for p in perms):
+            return user
+        raise HTTPException(status_code=403, detail=f"Permission denied: requires one of {', '.join(perms)}")
+    return _dep

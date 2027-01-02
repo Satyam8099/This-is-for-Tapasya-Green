@@ -19,7 +19,7 @@ const previewSrc = (value) => {
 };
 
 /* Single image field: preview + upload + manual value/key */
-export function ImageField({ label, value = "", onChange, testid = "image", folder = "general" }) {
+export function ImageField({ label, value = "", onChange, testid = "image", folder = "general", disabled = false, allowUpload = true }) {
   const [busy, setBusy] = useState(false);
   const inputRef = useRef(null);
   const src = previewSrc(value);
@@ -55,32 +55,37 @@ export function ImageField({ label, value = "", onChange, testid = "image", fold
         )}
         <div className="flex-1 min-w-0">
           <input
-            className="w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue"
+            disabled={disabled}
+            className="w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue disabled:bg-slate-50 disabled:text-ink/60"
             value={value || ""}
             onChange={(e) => onChange(e.target.value)}
             placeholder="Upload photo or paste URL / key"
             data-testid={`${testid}-input`}
           />
-          <div className="mt-2 flex items-center gap-2 flex-wrap">
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() => inputRef.current?.click()}
-              data-testid={`${testid}-upload`}
-              className="inline-flex items-center gap-1.5 border border-black/15 px-3 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white disabled:opacity-50"
-            >
-              <Upload size={12} /> {busy ? "Uploading…" : "Upload photo"}
-            </button>
-            {value && (
-              <button
-                type="button"
-                onClick={() => onChange("")}
-                className="inline-flex items-center gap-1 border border-black/15 px-2 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/60 hover:bg-slate-800 hover:text-white"
-              >
-                <X size={12} /> Clear
-              </button>
-            )}
-          </div>
+          {!disabled && (
+            <div className="mt-2 flex items-center gap-2 flex-wrap">
+              {allowUpload && (
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => inputRef.current?.click()}
+                  data-testid={`${testid}-upload`}
+                  className="inline-flex items-center gap-1.5 border border-black/15 px-3 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white disabled:opacity-50"
+                >
+                  <Upload size={12} /> {busy ? "Uploading…" : "Upload photo"}
+                </button>
+              )}
+              {value && (
+                <button
+                  type="button"
+                  onClick={() => onChange("")}
+                  className="inline-flex items-center gap-1 border border-black/15 px-2 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/60 hover:bg-slate-800 hover:text-white"
+                >
+                  <X size={12} /> Clear
+                </button>
+              )}
+            </div>
+          )}
           <input ref={inputRef} type="file" accept="image/*" className="hidden" onChange={pick} />
         </div>
       </div>
@@ -97,6 +102,8 @@ export function FileField({
   folder = "documents",
   accept = "application/pdf,.pdf,.doc,.docx,.xls,.xlsx",
   buttonLabel = "Upload PDF / File",
+  disabled = false,
+  allowUpload = true,
 }) {
   const [busy, setBusy] = useState(false);
   const inputRef = useRef(null);
@@ -122,7 +129,8 @@ export function FileField({
       {label && <span className="font-mono uppercase text-[0.6rem] tracking-[0.2em] text-ink/50 block mb-1">{label}</span>}
       <div className="space-y-2">
         <input
-          className="w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue"
+          disabled={disabled}
+          className="w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue disabled:bg-slate-50 disabled:text-ink/60"
           value={value || ""}
           onChange={(e) => onChange(e.target.value)}
           placeholder="No file attached — upload or paste URL"
@@ -140,25 +148,29 @@ export function FileField({
               >
                 <FileText size={12} /> {value.split("/").pop()} <ExternalLink size={10} />
               </a>
-              <button
-                type="button"
-                onClick={() => onChange("")}
-                data-testid={`${testid}-clear`}
-                className="inline-flex items-center gap-1 border border-black/15 px-2 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/60 hover:bg-slate-800 hover:text-white"
-              >
-                <X size={12} /> Clear
-              </button>
+              {!disabled && (
+                <button
+                  type="button"
+                  onClick={() => onChange("")}
+                  data-testid={`${testid}-clear`}
+                  className="inline-flex items-center gap-1 border border-black/15 px-2 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/60 hover:bg-slate-800 hover:text-white"
+                >
+                  <X size={12} /> Clear
+                </button>
+              )}
             </>
           )}
-          <button
-            type="button"
-            disabled={busy}
-            onClick={() => inputRef.current?.click()}
-            data-testid={`${testid}-upload`}
-            className="inline-flex items-center gap-1.5 border border-black/15 px-3 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white disabled:opacity-50"
-          >
-            <Upload size={12} /> {busy ? "Uploading…" : hasFile ? "Replace file" : buttonLabel}
-          </button>
+          {!disabled && allowUpload && (
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => inputRef.current?.click()}
+              data-testid={`${testid}-upload`}
+              className="inline-flex items-center gap-1.5 border border-black/15 px-3 py-1.5 font-mono uppercase text-[0.6rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white disabled:opacity-50"
+            >
+              <Upload size={12} /> {busy ? "Uploading…" : hasFile ? "Replace file" : buttonLabel}
+            </button>
+          )}
           <input ref={inputRef} type="file" accept={accept} className="hidden" onChange={pick} />
         </div>
       </div>
@@ -167,7 +179,7 @@ export function FileField({
 }
 
 /* Multi image field: thumb grid + multi upload + remove */
-export function ImagesField({ label, value, onChange, testid = "images", folder = "general" }) {
+export function ImagesField({ label, value, onChange, testid = "images", folder = "general", disabled = false, allowUpload = true }) {
   const [busy, setBusy] = useState(false);
   const inputRef = useRef(null);
   let arr = [];
@@ -209,26 +221,30 @@ export function ImagesField({ label, value, onChange, testid = "images", folder 
               data-testid={`${testid}-thumb-${i}`}
               className="w-20 h-20 object-cover border border-black/10 bg-slate-50"
             />
-            <button
-              type="button"
-              onClick={() => onChange(arr.filter((_, j) => j !== i))}
-              data-testid={`${testid}-remove-${i}`}
-              className="absolute -top-2 -right-2 bg-slate-800 text-white rounded-full p-0.5 md:opacity-0 md:group-hover:opacity-100 transition-opacity"
-            >
-              <X size={12} />
-            </button>
+            {!disabled && (
+              <button
+                type="button"
+                onClick={() => onChange(arr.filter((_, j) => j !== i))}
+                data-testid={`${testid}-remove-${i}`}
+                className="absolute -top-2 -right-2 bg-slate-800 text-white rounded-full p-0.5 md:opacity-0 md:group-hover:opacity-100 transition-opacity"
+              >
+                <X size={12} />
+              </button>
+            )}
           </div>
         ))}
-        <button
-          type="button"
-          disabled={busy}
-          onClick={() => inputRef.current?.click()}
-          data-testid={`${testid}-upload`}
-          className="w-20 h-20 border border-dashed border-black/25 inline-flex flex-col items-center justify-center gap-1 text-ink/50 hover:border-tapasya-blue hover:text-tapasya-blue disabled:opacity-50"
-        >
-          <Upload size={14} />
-          <span className="font-mono uppercase text-[0.5rem] tracking-widest">{busy ? "…" : "Add"}</span>
-        </button>
+        {!disabled && allowUpload && (
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => inputRef.current?.click()}
+            data-testid={`${testid}-upload`}
+            className="w-20 h-20 border border-dashed border-black/25 inline-flex flex-col items-center justify-center gap-1 text-ink/50 hover:border-tapasya-blue hover:text-tapasya-blue disabled:opacity-50"
+          >
+            <Upload size={14} />
+            <span className="font-mono uppercase text-[0.5rem] tracking-widest">{busy ? "…" : "Add"}</span>
+          </button>
+        )}
         <input ref={inputRef} type="file" accept="image/*" multiple className="hidden" onChange={pick} />
       </div>
     </div>
@@ -247,6 +263,12 @@ export default function ResourceManager({
   testidPrefix,
   uploadFolder = "general",
   stripId = true,
+  canCreate = true,
+  canEdit = true,
+  canDelete = true,
+  canUpload = true,
+  draftOnly = false,
+  showStatusBadge = false,
 }) {
   const { refreshSiteData } = useSiteData();
   const [items, setItems] = useState([]);
@@ -280,17 +302,25 @@ export default function ResourceManager({
     Object.fromEntries(
       fields.map((f) => [
         f.name,
-        f.type === "list" || f.type === "images"
-          ? []
-          : f.type === "checkbox"
-            ? Boolean(f.defaultValue)
-            : f.type === "number"
-              ? f.defaultValue ?? 0
-              : f.defaultValue ?? "",
+        draftOnly && f.name === "status"
+          ? "draft"
+          : f.type === "list" || f.type === "images"
+            ? []
+            : f.type === "checkbox"
+              ? Boolean(f.defaultValue)
+              : f.type === "number"
+                ? f.defaultValue ?? 0
+                : f.defaultValue ?? "",
       ]),
     );
 
+  const isExisting = Boolean(current?.id);
+  const isPublishedLocked = draftOnly && isExisting && (current?.status || "published") !== "draft";
+  const canSaveCurrent = !isPublishedLocked && (isExisting ? canEdit : canCreate);
+  const isViewOnly = !canCreate && !canEdit;
+
   const save = async () => {
+    if (!canSaveCurrent) return;
     const errKeys = Object.keys(jsonErrors).filter((k) => jsonErrors[k]);
     if (errKeys.length > 0) {
       setMsg({ text: `Fix invalid JSON in: ${errKeys.join(", ")}`, error: true });
@@ -300,15 +330,24 @@ export default function ResourceManager({
     setBusy(true);
     try {
       const payload = { ...current };
+      if (draftOnly) payload.status = "draft";
       if (stripId) {
         delete payload.id;
         delete payload._id;
       }
       const res = await api.put(adminEndpoint, payload);
       if (res?.data?.id) {
-        setCurrent((prev) => (prev ? { ...prev, id: res.data.id } : prev));
+        setCurrent((prev) =>
+          prev
+            ? {
+                ...prev,
+                id: res.data.id,
+                ...(res.data.status ? { status: res.data.status } : {}),
+              }
+            : prev,
+        );
       }
-      setMsg({ text: "Saved", error: false });
+      setMsg({ text: draftOnly ? "Draft saved" : "Saved", error: false });
       await load();
       refreshSiteData();
       setTimeout(() => setMsg({ text: "", error: false }), 2000);
@@ -320,6 +359,7 @@ export default function ResourceManager({
   };
 
   const remove = async (it) => {
+    if (!canDelete) return;
     if (!window.confirm("Delete this item?")) return;
     try {
       await api.delete(`${adminEndpoint}/${it.id}`);
@@ -331,44 +371,92 @@ export default function ResourceManager({
     }
   };
 
-  const inputCls = "w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue";
+  const inputCls = "w-full bg-white border border-black/15 px-3 py-2 font-mono text-sm focus:outline-none focus:border-tapasya-blue disabled:bg-slate-50 disabled:text-ink/60";
   const labelCls = "font-mono uppercase text-[0.6rem] tracking-[0.2em] text-ink/50 block mb-1";
 
   return (
     <div className="p-8 md:p-12" data-testid={`admin-${testidPrefix}`}>
-      <p className="font-mono uppercase text-[0.65rem] tracking-[0.3em] text-tapasya-blue">{kicker}</p>
-      <h1 className="mt-4 font-display font-bold uppercase tracking-tighter leading-none text-4xl md:text-5xl text-ink">{title}</h1>
+      <div className="flex items-end justify-between flex-wrap gap-4">
+        <div>
+          <p className="font-mono uppercase text-[0.65rem] tracking-[0.3em] text-tapasya-blue">{kicker}</p>
+          <h1 className="mt-4 font-display font-bold uppercase tracking-tighter leading-none text-4xl md:text-5xl text-ink">{title}</h1>
+        </div>
+        {isViewOnly && (
+          <span className="font-mono uppercase text-[0.6rem] tracking-widest bg-slate-100 border border-black/10 text-ink/70 px-3 py-1.5">
+            View-Only Access
+          </span>
+        )}
+        {draftOnly && (
+          <span className="font-mono uppercase text-[0.6rem] tracking-widest bg-amber-50 border border-amber-200 text-amber-800 px-3 py-1.5">
+            Draft-Only Mode
+          </span>
+        )}
+      </div>
+
+      {draftOnly && (
+        <div className="mt-6 bg-amber-50 border border-amber-200 px-4 py-3 text-xs text-amber-900 font-mono">
+          Your role can create and edit blog posts as <b>drafts only</b>. Published articles are view-only and cannot be modified or published.
+        </div>
+      )}
 
       <div className="mt-8 grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div className="bg-white border border-black/10">
           <div className="p-4 border-b border-black/10 flex items-center justify-between">
             <span className="font-mono uppercase text-[0.65rem] tracking-widest text-ink/50">Items ({items.length})</span>
-            <button data-testid={`${testidPrefix}-new`} onClick={() => selectItem(emptyItem())} className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest">
-              <Plus size={12} /> New
-            </button>
+            {canCreate && (
+              <button data-testid={`${testidPrefix}-new`} onClick={() => selectItem(emptyItem())} className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest">
+                <Plus size={12} /> {draftOnly ? "New Draft" : "New"}
+              </button>
+            )}
           </div>
           <ul className="max-h-[70vh] overflow-y-auto">
-            {items.map((it) => (
-              <li key={it.id} className={`border-b border-black/5 ${current?.id === it.id ? "bg-slate-800/5" : ""}`}>
-                <button onClick={() => selectItem(it)} className="w-full text-left px-4 py-3">
-                  <p className="font-display uppercase tracking-tight text-sm text-ink truncate">{it[labelKey] || it.slug || "(untitled)"}</p>
-                  {it[slugField] && <p className="font-mono text-[0.6rem] tracking-widest text-ink/40 mt-1">{it[slugField]}</p>}
-                </button>
-              </li>
-            ))}
+            {items.map((it) => {
+              const status = it.status || "published";
+              return (
+                <li key={it.id} className={`border-b border-black/5 ${current?.id === it.id ? "bg-slate-800/5" : ""}`}>
+                  <button onClick={() => selectItem(it)} className="w-full text-left px-4 py-3">
+                    <div className="flex items-start justify-between gap-2">
+                      <p className="font-display uppercase tracking-tight text-sm text-ink truncate">{it[labelKey] || it.slug || "(untitled)"}</p>
+                      {showStatusBadge && (
+                        <span
+                          className={`shrink-0 font-mono uppercase text-[0.55rem] tracking-widest px-1.5 py-0.5 ${
+                            status === "draft" ? "bg-amber-100 text-amber-800" : "bg-green-100 text-green-700"
+                          }`}
+                        >
+                          {status}
+                        </span>
+                      )}
+                    </div>
+                    {it[slugField] && <p className="font-mono text-[0.6rem] tracking-widest text-ink/40 mt-1">{it[slugField]}</p>}
+                  </button>
+                </li>
+              );
+            })}
             {items.length === 0 && <li className="p-4 text-sm text-ink/50">No items yet.</li>}
           </ul>
         </div>
 
         <div className="lg:col-span-2">
           {!current ? (
-            <div className="bg-white border border-black/10 p-6 text-ink/50">Select an item to edit or click <b>New</b>.</div>
+            <div className="bg-white border border-black/10 p-6 text-ink/50">
+              {canCreate ? (
+                <>Select an item to {canEdit ? "edit" : "view"} or click <b>{draftOnly ? "New Draft" : "New"}</b>.</>
+              ) : (
+                <>Select an item to inspect its details.</>
+              )}
+            </div>
           ) : (
             <div className="bg-white border border-black/10 p-6">
+              {isPublishedLocked && (
+                <div className="mb-5 bg-slate-50 border border-slate-200 px-4 py-2.5 text-xs font-mono text-ink/70">
+                  This post is <b>published</b>. Your role has draft-only access, so this article is read-only.
+                </div>
+              )}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {fields.map((f) => {
                   const val = current[f.name] ?? "";
                   const cs = f.colspan === 2 ? "md:col-span-2" : "";
+                  const fieldDisabled = !canSaveCurrent || (draftOnly && f.name === "status");
                   if (f.type === "image") {
                     return (
                       <div key={f.name} className={cs || "md:col-span-2"}>
@@ -376,6 +464,8 @@ export default function ResourceManager({
                           label={f.label}
                           value={val}
                           folder={f.folder || uploadFolder}
+                          disabled={!canSaveCurrent}
+                          allowUpload={canUpload}
                           onChange={(v) => setCurrent({ ...current, [f.name]: v })}
                           testid={`${testidPrefix}-${f.name}`}
                         />
@@ -391,6 +481,8 @@ export default function ResourceManager({
                           folder={f.folder || uploadFolder}
                           accept={f.accept}
                           buttonLabel={f.buttonLabel}
+                          disabled={!canSaveCurrent}
+                          allowUpload={canUpload}
                           onChange={(v) => setCurrent({ ...current, [f.name]: v })}
                           testid={`${testidPrefix}-${f.name}`}
                         />
@@ -404,6 +496,8 @@ export default function ResourceManager({
                         label={f.label}
                         value={val}
                         folder={f.folder || uploadFolder}
+                        disabled={!canSaveCurrent}
+                        allowUpload={canUpload}
                         onChange={(v) => setCurrent({ ...current, [f.name]: v })}
                         testid={`${testidPrefix}-${f.name}`}
                       />
@@ -411,9 +505,10 @@ export default function ResourceManager({
                   }
                   if (f.type === "checkbox") {
                     return (
-                      <label key={f.name} className={`flex items-center gap-2.5 pt-4 cursor-pointer ${cs}`}>
+                      <label key={f.name} className={`flex items-center gap-2.5 pt-4 ${fieldDisabled ? "cursor-default opacity-70" : "cursor-pointer"} ${cs}`}>
                         <input
                           type="checkbox"
+                          disabled={fieldDisabled}
                           checked={Boolean(val)}
                           onChange={(e) => setCurrent({ ...current, [f.name]: e.target.checked })}
                           className="h-4 w-4 accent-slate-800"
@@ -428,6 +523,7 @@ export default function ResourceManager({
                         <span className={labelCls}>{f.label}</span>
                         <input
                           type="number"
+                          disabled={fieldDisabled}
                           className={inputCls}
                           value={val}
                           onChange={(e) => setCurrent({ ...current, [f.name]: e.target.value === "" ? "" : Number(e.target.value) })}
@@ -441,6 +537,7 @@ export default function ResourceManager({
                         <span className={labelCls}>{f.label}</span>
                         <textarea
                           rows={f.rows || 5}
+                          disabled={fieldDisabled}
                           className={inputCls}
                           value={val}
                           onChange={(e) => setCurrent({ ...current, [f.name]: e.target.value })}
@@ -449,12 +546,18 @@ export default function ResourceManager({
                     );
                   }
                   if (f.type === "select") {
+                    const opts = draftOnly && f.name === "status" ? ["draft"] : f.options;
                     return (
                       <div key={f.name} className={cs}>
                         <span className={labelCls}>{f.label}</span>
-                        <select className={inputCls} value={val} onChange={(e) => setCurrent({ ...current, [f.name]: e.target.value })}>
-                          <option value="">Select…</option>
-                          {f.options.map((o) => <option key={o} value={o}>{o}</option>)}
+                        <select
+                          disabled={fieldDisabled}
+                          className={inputCls}
+                          value={draftOnly && f.name === "status" ? "draft" : val}
+                          onChange={(e) => setCurrent({ ...current, [f.name]: e.target.value })}
+                        >
+                          {!(draftOnly && f.name === "status") && <option value="">Select…</option>}
+                          {opts.map((o) => <option key={o} value={o}>{o}</option>)}
                         </select>
                       </div>
                     );
@@ -470,6 +573,7 @@ export default function ResourceManager({
                         </div>
                         <textarea
                           rows={f.rows || 6}
+                          disabled={fieldDisabled}
                           className={`${inputCls} font-mono ${err ? "border-red-500 focus:border-red-500" : ""}`}
                           value={text}
                           onChange={(e) => {
@@ -497,6 +601,7 @@ export default function ResourceManager({
                       <span className={labelCls}>{f.label}</span>
                       <input
                         type={f.type || "text"}
+                        disabled={fieldDisabled}
                         placeholder={f.placeholder}
                         className={inputCls}
                         value={val}
@@ -507,21 +612,25 @@ export default function ResourceManager({
                 })}
               </div>
 
-              <div className="mt-6 flex items-center gap-3 flex-wrap">
-                <button disabled={busy} onClick={save} data-testid={`${testidPrefix}-save`} className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50">
-                  <Save size={14} /> {busy ? "Saving…" : "Save"}
-                </button>
-                {current.id && (
-                  <button onClick={() => remove(current)} className="inline-flex items-center gap-2 border border-black/15 px-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white hover:border-ink">
-                    <Trash2 size={14} /> Delete
-                  </button>
-                )}
-                {msg.text && (
-                  <span className={`font-mono uppercase text-[0.6rem] tracking-widest ${msg.error ? "text-red-600" : "text-green-600"}`}>
-                    {msg.text}
-                  </span>
-                )}
-              </div>
+              {(canSaveCurrent || (current.id && canDelete) || msg.text) && (
+                <div className="mt-6 flex items-center gap-3 flex-wrap">
+                  {canSaveCurrent && (
+                    <button disabled={busy} onClick={save} data-testid={`${testidPrefix}-save`} className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50">
+                      <Save size={14} /> {busy ? "Saving…" : draftOnly ? "Save Draft" : "Save"}
+                    </button>
+                  )}
+                  {current.id && canDelete && (
+                    <button onClick={() => remove(current)} className="inline-flex items-center gap-2 border border-black/15 px-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:bg-slate-800 hover:text-white hover:border-ink">
+                      <Trash2 size={14} /> Delete
+                    </button>
+                  )}
+                  {msg.text && (
+                    <span className={`font-mono uppercase text-[0.6rem] tracking-widest ${msg.error ? "text-red-600" : "text-green-600"}`}>
+                      {msg.text}
+                    </span>
+                  )}
+                </div>
+              )}
             </div>
           )}
         </div>

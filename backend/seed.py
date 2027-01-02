@@ -121,3 +121,17 @@ async def seed_defaults(db):
             updates["contact.aboutemail"] = default_settings.get("contact", {}).get("aboutemail", "")
         if updates:
             await db.settings.update_one({"_id": "site"}, {"$set": updates})
+
+    # 3. Seed default RBAC roles idempotently (never overwrite customized manager permissions)
+    from permissions import DEFAULT_ROLES, ALL_PERMISSIONS
+
+    for role in DEFAULT_ROLES:
+        existing_role = await db.roles.find_one({"key": role["key"]})
+        if not existing_role:
+            await db.roles.insert_one({**role, "created_at": now, "updated_at": now})
+        elif role["key"] == "admin":
+            # Ensure admin role always retains full permission catalog
+            await db.roles.update_one(
+                {"_id": existing_role["_id"]},
+                {"$set": {"permissions": list(ALL_PERMISSIONS), "is_system": True}},
+            )

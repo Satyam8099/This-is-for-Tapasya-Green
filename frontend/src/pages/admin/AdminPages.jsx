@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import api from "@/lib/api";
 import { useSiteData } from "@/contexts/SiteDataContext";
+import { useAuth } from "@/contexts/AuthContext";
 import { DEFAULT_PAGES } from "@/data/defaultPages";
 import { ImageField, FileField } from "./ResourceManager";
 import { Save, Plus, Trash2, ExternalLink, ChevronDown, ChevronRight } from "lucide-react";
@@ -42,7 +43,7 @@ function cloneEmpty(template) {
 }
 
 /* Recursive visual editor for arbitrary section data */
-function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" }) {
+function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "", disabled = false, allowUpload = true }) {
   const [open, setOpen] = useState(depth < 1);
 
   if (isImageKey(fieldKey) && (typeof value === "string" || value == null)) {
@@ -51,6 +52,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
         label={label}
         value={value || ""}
         folder="pages"
+        disabled={disabled}
+        allowUpload={allowUpload}
         testid={testid || `page-img-${fieldKey}`}
         onChange={onChange}
       />
@@ -65,6 +68,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
         folder="pages"
         accept="application/pdf,.pdf,.doc,.docx"
         buttonLabel="Upload PDF"
+        disabled={disabled}
+        allowUpload={allowUpload}
         testid={testid || `page-file-${fieldKey}`}
         onChange={onChange}
       />
@@ -91,16 +96,18 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
             {open ? <ChevronDown size={13} /> : <ChevronRight size={13} />}
             {label} ({value.length})
           </button>
-          <button
-            type="button"
-            onClick={() => {
-              setOpen(true);
-              addItem();
-            }}
-            className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest hover:underline"
-          >
-            <Plus size={12} /> Add item
-          </button>
+          {!disabled && (
+            <button
+              type="button"
+              onClick={() => {
+                setOpen(true);
+                addItem();
+              }}
+              className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest hover:underline"
+            >
+              <Plus size={12} /> Add item
+            </button>
+          )}
         </div>
 
         {open && (
@@ -112,7 +119,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
                 <div className="flex-1 min-w-0 space-y-3">
                   {isPrimitiveArray ? (
                     <input
-                      className={inputCls}
+                      disabled={disabled}
+                      className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
                       value={item ?? ""}
                       onChange={(e) => {
                         const next = [...value];
@@ -128,6 +136,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
                         label={humanize(k)}
                         value={v}
                         depth={depth + 1}
+                        disabled={disabled}
+                        allowUpload={allowUpload}
                         testid={`${testid}-${idx}-${k}`}
                         onChange={(newVal) => {
                           const next = [...value];
@@ -138,14 +148,16 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
                     ))
                   )}
                 </div>
-                <button
-                  type="button"
-                  onClick={() => onChange(value.filter((_, j) => j !== idx))}
-                  className="text-ink/40 hover:text-red-600 p-1 shrink-0"
-                  title="Remove item"
-                >
-                  <Trash2 size={14} />
-                </button>
+                {!disabled && (
+                  <button
+                    type="button"
+                    onClick={() => onChange(value.filter((_, j) => j !== idx))}
+                    className="text-ink/40 hover:text-red-600 p-1 shrink-0"
+                    title="Remove item"
+                  >
+                    <Trash2 size={14} />
+                  </button>
+                )}
               </div>
             ))}
           </div>
@@ -174,6 +186,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
                 label={humanize(k)}
                 value={v}
                 depth={depth + 1}
+                disabled={disabled}
+                allowUpload={allowUpload}
                 testid={`${testid}-${k}`}
                 onChange={(newVal) => onChange({ ...value, [k]: newVal })}
               />
@@ -189,8 +203,9 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
       <div>
         <span className={labelCls}>{label}</span>
         <input
+          disabled={disabled}
           type="number"
-          className={inputCls}
+          className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
           value={value}
           onChange={(e) => onChange(e.target.value === "" ? 0 : Number(e.target.value))}
         />
@@ -200,8 +215,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
 
   if (typeof value === "boolean") {
     return (
-      <label className="flex items-center gap-2 cursor-pointer">
-        <input type="checkbox" checked={value} onChange={(e) => onChange(e.target.checked)} className="h-4 w-4 accent-slate-800" />
+      <label className={`flex items-center gap-2 ${disabled ? "cursor-default opacity-70" : "cursor-pointer"}`}>
+        <input disabled={disabled} type="checkbox" checked={value} onChange={(e) => onChange(e.target.checked)} className="h-4 w-4 accent-slate-800" />
         <span className="font-mono uppercase text-[0.65rem] tracking-[0.2em] text-ink/70">{label}</span>
       </label>
     );
@@ -212,8 +227,9 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
       <div>
         <span className={labelCls}>{label}</span>
         <textarea
+          disabled={disabled}
           rows={Math.min(6, Math.max(2, String(value || "").split("\n").length + 1))}
-          className={inputCls}
+          className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
           value={value ?? ""}
           onChange={(e) => onChange(e.target.value)}
         />
@@ -225,7 +241,8 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
     <div>
       <span className={labelCls}>{label}</span>
       <input
-        className={inputCls}
+        disabled={disabled}
+        className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
         value={value ?? ""}
         onChange={(e) => onChange(e.target.value)}
       />
@@ -235,6 +252,13 @@ function SchemaField({ fieldKey, label, value, onChange, depth = 0, testid = "" 
 
 export default function AdminPages() {
   const { refreshSiteData } = useSiteData();
+  const { hasPermission } = useAuth();
+  const canCreate = hasPermission("pages.create");
+  const canEdit = hasPermission("pages.edit");
+  const canDelete = hasPermission("pages.delete");
+  const canUpload = hasPermission("media.upload");
+  const isViewOnly = !canCreate && !canEdit;
+
   const [pages, setPages] = useState([]);
   const [current, setCurrent] = useState(null);
   const [mode, setMode] = useState("visual"); // visual | json
@@ -290,8 +314,10 @@ export default function AdminPages() {
     setJsonError("");
   };
 
+  const canSaveCurrent = current?.id ? canEdit : canCreate;
+
   const save = async () => {
-    if (!current?.slug) return;
+    if (!current?.slug || !canSaveCurrent) return;
     if (mode === "json" && jsonError) {
       setMsg({ text: "Fix invalid JSON before saving", error: true });
       return;
@@ -319,7 +345,7 @@ export default function AdminPages() {
   };
 
   const remove = async (p) => {
-    if (!p.id) return;
+    if (!p.id || !canDelete) return;
     if (!window.confirm(`Delete page "${p.title || p.slug}"? Built-in pages will revert to defaults.`)) return;
     await api.delete(`/admin/pages/${p.id}`);
     const list = await load();
@@ -337,35 +363,44 @@ export default function AdminPages() {
         <h1 className="font-display font-bold uppercase tracking-tighter leading-none text-4xl md:text-5xl text-ink">
           Page Content
         </h1>
-        {current && ROUTE_MAP[current.slug] && (
-          <a
-            href={ROUTE_MAP[current.slug]}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 border border-black/15 px-4 py-2 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:border-tapasya-blue hover:text-tapasya-blue"
-          >
-            View Live Page <ExternalLink size={12} />
-          </a>
-        )}
+        <div className="flex items-center gap-3 flex-wrap">
+          {isViewOnly && (
+            <span className="font-mono uppercase text-[0.6rem] tracking-widest bg-slate-100 border border-black/10 text-ink/70 px-3 py-1.5">
+              View-Only Access
+            </span>
+          )}
+          {current && ROUTE_MAP[current.slug] && (
+            <a
+              href={ROUTE_MAP[current.slug]}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 border border-black/15 px-4 py-2 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:border-tapasya-blue hover:text-tapasya-blue"
+            >
+              View Live Page <ExternalLink size={12} />
+            </a>
+          )}
+        </div>
       </div>
 
       <div className="mt-8 grid grid-cols-1 lg:grid-cols-4 gap-6">
         <div className="bg-white border border-black/10 h-fit">
           <div className="p-4 border-b border-black/10 flex items-center justify-between">
             <span className="font-mono uppercase text-[0.65rem] tracking-widest text-ink/50">Pages ({pages.length})</span>
-            <button
-              type="button"
-              onClick={() => {
-                const slug = window.prompt("Enter new page slug (lowercase, e.g. careers):");
-                if (!slug) return;
-                const clean = slug.trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-");
-                if (!clean) return;
-                selectPage({ slug: clean, title: humanize(clean), seo: { title: "", description: "", keywords: "", og_image: "" }, sections: { hero: { kicker: humanize(clean), title: "", intro: "" } } });
-              }}
-              className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest"
-            >
-              <Plus size={12} /> New
-            </button>
+            {canCreate && (
+              <button
+                type="button"
+                onClick={() => {
+                  const slug = window.prompt("Enter new page slug (lowercase, e.g. careers):");
+                  if (!slug) return;
+                  const clean = slug.trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-");
+                  if (!clean) return;
+                  selectPage({ slug: clean, title: humanize(clean), seo: { title: "", description: "", keywords: "", og_image: "" }, sections: { hero: { kicker: humanize(clean), title: "", intro: "" } } });
+                }}
+                className="inline-flex items-center gap-1 text-tapasya-blue font-mono uppercase text-[0.6rem] tracking-widest"
+              >
+                <Plus size={12} /> New
+              </button>
+            )}
           </div>
           <ul>
             {pages.map((p) => (
@@ -381,7 +416,7 @@ export default function AdminPages() {
 
         <div className="lg:col-span-3 space-y-6">
           {!current ? (
-            <div className="bg-white border border-black/10 p-6 text-ink/50">Select a page to edit.</div>
+            <div className="bg-white border border-black/10 p-6 text-ink/50">Select a page to view.</div>
           ) : (
             <>
               {/* Top Meta & SEO */}
@@ -394,7 +429,8 @@ export default function AdminPages() {
                   <div>
                     <span className={labelCls}>Admin Title</span>
                     <input
-                      className={inputCls}
+                      disabled={!canSaveCurrent}
+                      className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
                       value={current.title || ""}
                       onChange={(e) => setCurrent({ ...current, title: e.target.value })}
                     />
@@ -406,7 +442,8 @@ export default function AdminPages() {
                     <div>
                       <span className={labelCls}>Meta Title</span>
                       <input
-                        className={inputCls}
+                        disabled={!canSaveCurrent}
+                        className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
                         value={current.seo?.title || ""}
                         onChange={(e) => setCurrent({ ...current, seo: { ...current.seo, title: e.target.value } })}
                       />
@@ -414,7 +451,8 @@ export default function AdminPages() {
                     <div>
                       <span className={labelCls}>Keywords</span>
                       <input
-                        className={inputCls}
+                        disabled={!canSaveCurrent}
+                        className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
                         value={current.seo?.keywords || ""}
                         onChange={(e) => setCurrent({ ...current, seo: { ...current.seo, keywords: e.target.value } })}
                       />
@@ -422,8 +460,9 @@ export default function AdminPages() {
                     <div className="md:col-span-2">
                       <span className={labelCls}>Meta Description</span>
                       <textarea
+                        disabled={!canSaveCurrent}
                         rows={2}
-                        className={inputCls}
+                        className={`${inputCls} disabled:bg-slate-50 disabled:text-ink/60`}
                         value={current.seo?.description || ""}
                         onChange={(e) => setCurrent({ ...current, seo: { ...current.seo, description: e.target.value } })}
                       />
@@ -433,6 +472,8 @@ export default function AdminPages() {
                         label="OG Share Image"
                         value={current.seo?.og_image || ""}
                         folder="pages"
+                        disabled={!canSaveCurrent}
+                        allowUpload={canUpload}
                         testid={`pages-${current.slug}-og`}
                         onChange={(v) => setCurrent({ ...current, seo: { ...current.seo, og_image: v } })}
                       />
@@ -460,30 +501,34 @@ export default function AdminPages() {
                     </button>
                   ))}
                 </div>
-                <div className="flex items-center gap-3">
-                  <button
-                    disabled={busy}
-                    onClick={save}
-                    data-testid="pages-save"
-                    className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50"
-                  >
-                    <Save size={14} /> {busy ? "Saving…" : "Save Page"}
-                  </button>
-                  {current.id && !PAGE_SLUGS.includes(current.slug) && (
-                    <button
-                      type="button"
-                      onClick={() => remove(current)}
-                      className="inline-flex items-center gap-2 border border-black/15 px-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:bg-red-600 hover:text-white hover:border-red-600"
-                    >
-                      <Trash2 size={14} /> Delete
-                    </button>
-                  )}
-                  {msg.text && (
-                    <span className={`font-mono uppercase text-[0.6rem] tracking-widest ${msg.error ? "text-red-600" : "text-green-600"}`}>
-                      {msg.text}
-                    </span>
-                  )}
-                </div>
+                {(canSaveCurrent || (current.id && !PAGE_SLUGS.includes(current.slug) && canDelete) || msg.text) && (
+                  <div className="flex items-center gap-3">
+                    {canSaveCurrent && (
+                      <button
+                        disabled={busy}
+                        onClick={save}
+                        data-testid="pages-save"
+                        className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50"
+                      >
+                        <Save size={14} /> {busy ? "Saving…" : "Save Page"}
+                      </button>
+                    )}
+                    {current.id && !PAGE_SLUGS.includes(current.slug) && canDelete && (
+                      <button
+                        type="button"
+                        onClick={() => remove(current)}
+                        className="inline-flex items-center gap-2 border border-black/15 px-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest text-ink/70 hover:bg-red-600 hover:text-white hover:border-red-600"
+                      >
+                        <Trash2 size={14} /> Delete
+                      </button>
+                    )}
+                    {msg.text && (
+                      <span className={`font-mono uppercase text-[0.6rem] tracking-widest ${msg.error ? "text-red-600" : "text-green-600"}`}>
+                        {msg.text}
+                      </span>
+                    )}
+                  </div>
+                )}
               </div>
 
               {mode === "visual" ? (
@@ -495,6 +540,8 @@ export default function AdminPages() {
                       label={humanize(secKey)}
                       value={secVal}
                       depth={0}
+                      disabled={!canSaveCurrent}
+                      allowUpload={canUpload}
                       testid={`pages-${current.slug}-${secKey}`}
                       onChange={(newVal) => updateSections({ ...current.sections, [secKey]: newVal })}
                     />
@@ -507,8 +554,9 @@ export default function AdminPages() {
                     {jsonError && <span className="font-mono text-xs text-red-600">{jsonError}</span>}
                   </div>
                   <textarea
+                    disabled={!canSaveCurrent}
                     rows={22}
-                    className={`${inputCls} font-mono ${jsonError ? "border-red-500 focus:border-red-500" : ""}`}
+                    className={`${inputCls} font-mono disabled:bg-slate-50 disabled:text-ink/60 ${jsonError ? "border-red-500 focus:border-red-500" : ""}`}
                     value={rawJson}
                     onChange={(e) => {
                       const v = e.target.value;
@@ -525,20 +573,22 @@ export default function AdminPages() {
                 </div>
               )}
 
-              <div className="flex items-center gap-3 pb-8">
-                <button
-                  disabled={busy}
-                  onClick={save}
-                  className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50"
-                >
-                  <Save size={14} /> {busy ? "Saving…" : "Save Page"}
-                </button>
-                {msg.text && (
-                  <span className={`font-mono uppercase text-[0.6rem] tracking-widest ${msg.error ? "text-red-600" : "text-green-600"}`}>
-                    {msg.text}
-                  </span>
-                )}
-              </div>
+              {canSaveCurrent && (
+                <div className="flex items-center gap-3 pb-8">
+                  <button
+                    disabled={busy}
+                    onClick={save}
+                    className="inline-flex items-center gap-2 bg-slate-800 text-white pl-5 pr-4 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50"
+                  >
+                    <Save size={14} /> {busy ? "Saving…" : "Save Page"}
+                  </button>
+                  {msg.text && (
+                    <span className={`font-mono uppercase text-[0.6rem] tracking-widest ${msg.error ? "text-red-600" : "text-green-600"}`}>
+                      {msg.text}
+                    </span>
+                  )}
+                </div>
+              )}
             </>
           )}
         </div>

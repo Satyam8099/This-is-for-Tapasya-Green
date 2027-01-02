@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import api, { formatApiError } from "@/lib/api";
 
 const AuthContext = createContext(null);
@@ -13,25 +13,30 @@ export function AuthProvider({ children }) {
   });
   const [ready, setReady] = useState(false);
 
+  const refreshMe = useCallback(async () => {
+    const token = localStorage.getItem("pt_token");
+    if (!token) return null;
+    try {
+      const r = await api.get("/auth/me");
+      setUser(r.data);
+      localStorage.setItem("pt_user", JSON.stringify(r.data));
+      return r.data;
+    } catch {
+      localStorage.removeItem("pt_token");
+      localStorage.removeItem("pt_user");
+      setUser(null);
+      return null;
+    }
+  }, []);
+
   useEffect(() => {
     const token = localStorage.getItem("pt_token");
     if (!token) {
       setReady(true);
       return;
     }
-    api
-      .get("/auth/me")
-      .then((r) => {
-        setUser(r.data);
-        localStorage.setItem("pt_user", JSON.stringify(r.data));
-      })
-      .catch(() => {
-        localStorage.removeItem("pt_token");
-        localStorage.removeItem("pt_user");
-        setUser(null);
-      })
-      .finally(() => setReady(true));
-  }, []);
+    refreshMe().finally(() => setReady(true));
+  }, [refreshMe]);
 
   const login = async (email, password) => {
     try {
@@ -51,7 +56,45 @@ export function AuthProvider({ children }) {
     setUser(null);
   };
 
-  return <AuthContext.Provider value={{ user, ready, login, logout }}>{children}</AuthContext.Provider>;
+  const isAdmin = Boolean(user?.is_admin || user?.role === "admin");
+
+  const hasPermission = useCallback(
+    (perm) => {
+      if (!user) return false;
+      if (user.is_admin || user.role === "admin") return true;
+      if (!perm) return true;
+      return Array.isArray(user.permissions) && user.permissions.includes(perm);
+    },
+    [user],
+  );
+
+  const hasAnyPermission = useCallback(
+    (...perms) => {
+      if (!user) return false;
+      if (user.is_admin || user.role === "admin") return true;
+      if (perms.length === 0) return true;
+      const list = Array.isArray(user.permissions) ? user.permissions : [];
+      return perms.some((p) => list.includes(p));
+    },
+    [user],
+  );
+
+  return (
+    <AuthContext.Provider
+      value={{
+        user,
+        ready,
+        login,
+        logout,
+        refreshMe,
+        isAdmin,
+        hasPermission,
+        hasAnyPermission,
+      }}
+    >
+      {children}
+    </AuthContext.Provider>
+  );
 }
 
 export const useAuth = () => useContext(AuthContext);

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import api, { resolveAssetUrl } from "@/lib/api";
+import { useAuth } from "@/contexts/AuthContext";
 import { Upload, Trash2, Copy, Check, FileText, ExternalLink, Image as ImageIcon } from "lucide-react";
 
 const formatSize = (bytes = 0) => {
@@ -11,6 +12,9 @@ const formatSize = (bytes = 0) => {
 const FOLDERS = ["products", "pages", "blog", "news", "documents", "general"];
 
 export default function AdminMedia() {
+  const { hasPermission } = useAuth();
+  const canUpload = hasPermission("media.upload");
+  const canDelete = hasPermission("media.delete");
   const [files, setFiles] = useState([]);
   const [kind, setKind] = useState("all");
   const [folder, setFolder] = useState("documents");
@@ -31,6 +35,7 @@ export default function AdminMedia() {
   }, [kind]);
 
   const onPick = async (e) => {
+    if (!canUpload) return;
     const selected = Array.from(e.target.files || []);
     e.target.value = "";
     if (!selected.length) return;
@@ -64,6 +69,7 @@ export default function AdminMedia() {
   };
 
   const remove = async (file) => {
+    if (!canDelete) return;
     if (!window.confirm(`Delete "${file.original_filename}" permanently from MongoDB GridFS?`)) return;
     await api.delete(`/admin/uploads/${file.id}`);
     await load();
@@ -76,34 +82,40 @@ export default function AdminMedia() {
         <h1 className="font-display font-bold uppercase tracking-tighter leading-none text-4xl md:text-5xl text-ink">
           Media Library
         </h1>
-        <div className="flex items-center gap-3 flex-wrap">
-          <select
-            value={folder}
-            onChange={(e) => setFolder(e.target.value)}
-            className="bg-white border border-black/15 px-3 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest focus:outline-none focus:border-tapasya-blue"
-          >
-            {FOLDERS.map((f) => (
-              <option key={f} value={f}>Folder: {f}</option>
-            ))}
-          </select>
-          <button
-            type="button"
-            disabled={busy}
-            onClick={() => inputRef.current?.click()}
-            data-testid="media-upload-btn"
-            className="inline-flex items-center gap-2 bg-slate-800 text-white px-5 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50"
-          >
-            <Upload size={14} /> {busy ? "Uploading…" : "Upload Images / PDFs"}
-          </button>
-          <input
-            ref={inputRef}
-            type="file"
-            multiple
-            accept="image/*,.pdf,.doc,.docx,.xls,.xlsx"
-            className="hidden"
-            onChange={onPick}
-          />
-        </div>
+        {canUpload ? (
+          <div className="flex items-center gap-3 flex-wrap">
+            <select
+              value={folder}
+              onChange={(e) => setFolder(e.target.value)}
+              className="bg-white border border-black/15 px-3 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest focus:outline-none focus:border-tapasya-blue"
+            >
+              {FOLDERS.map((f) => (
+                <option key={f} value={f}>Folder: {f}</option>
+              ))}
+            </select>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => inputRef.current?.click()}
+              data-testid="media-upload-btn"
+              className="inline-flex items-center gap-2 bg-slate-800 text-white px-5 py-2.5 font-mono uppercase text-[0.65rem] tracking-widest hover:bg-slate-900 disabled:opacity-50"
+            >
+              <Upload size={14} /> {busy ? "Uploading…" : "Upload Images / PDFs"}
+            </button>
+            <input
+              ref={inputRef}
+              type="file"
+              multiple
+              accept="image/*,.pdf,.doc,.docx,.xls,.xlsx"
+              className="hidden"
+              onChange={onPick}
+            />
+          </div>
+        ) : !canDelete ? (
+          <span className="font-mono uppercase text-[0.6rem] tracking-widest bg-slate-100 border border-black/10 text-ink/70 px-3 py-1.5">
+            View-Only Access
+          </span>
+        ) : null}
       </div>
 
       <div className="mt-6 flex items-center justify-between flex-wrap gap-4">
@@ -178,14 +190,16 @@ export default function AdminMedia() {
                     >
                       <ExternalLink size={12} />
                     </a>
-                    <button
-                      type="button"
-                      onClick={() => remove(f)}
-                      className="inline-flex items-center justify-center border border-black/15 p-1.5 text-ink/70 hover:bg-red-600 hover:text-white hover:border-red-600"
-                      title="Delete file"
-                    >
-                      <Trash2 size={12} />
-                    </button>
+                    {canDelete && (
+                      <button
+                        type="button"
+                        onClick={() => remove(f)}
+                        className="inline-flex items-center justify-center border border-black/15 p-1.5 text-ink/70 hover:bg-red-600 hover:text-white hover:border-red-600"
+                        title="Delete file"
+                      >
+                        <Trash2 size={12} />
+                      </button>
+                    )}
                   </div>
                 </div>
               </div>

@@ -3,7 +3,7 @@ from bson import ObjectId
 from datetime import datetime, timezone
 
 from models import EnquiryCreate, EnquiryUpdate
-from auth import require_staff
+from auth import require_permission, require_any_permission
 
 router = APIRouter()
 
@@ -39,7 +39,11 @@ async def create_enquiry(payload: EnquiryCreate):
 
 # ---------------- Admin ----------------
 @router.get("/admin/enquiries", tags=["admin"])
-async def list_enquiries(type: str | None = None, status: str | None = None, staff=Depends(require_staff)):
+async def list_enquiries(
+    type: str | None = None,
+    status: str | None = None,
+    staff=Depends(require_permission("enquiries.view")),
+):
     from server import db
     q = {}
     if type:
@@ -53,7 +57,7 @@ async def list_enquiries(type: str | None = None, status: str | None = None, sta
 
 
 @router.get("/admin/enquiries/stats", tags=["admin"])
-async def enquiry_stats(staff=Depends(require_staff)):
+async def enquiry_stats(staff=Depends(require_any_permission("dashboard.view", "enquiries.view"))):
     from server import db
     pipeline = [{"$group": {"_id": "$type", "count": {"$sum": 1}}}]
     by_type = {r["_id"]: r["count"] async for r in db.enquiries.aggregate(pipeline)}
@@ -67,7 +71,11 @@ async def enquiry_stats(staff=Depends(require_staff)):
 
 
 @router.patch("/admin/enquiries/{eid}", tags=["admin"])
-async def update_enquiry(eid: str, payload: EnquiryUpdate, staff=Depends(require_staff)):
+async def update_enquiry(
+    eid: str,
+    payload: EnquiryUpdate,
+    staff=Depends(require_permission("enquiries.edit")),
+):
     from server import db
     upd = payload.model_dump(exclude_none=True)
     if not upd:
@@ -77,7 +85,7 @@ async def update_enquiry(eid: str, payload: EnquiryUpdate, staff=Depends(require
 
 
 @router.delete("/admin/enquiries/{eid}", tags=["admin"])
-async def delete_enquiry(eid: str, staff=Depends(require_staff)):
+async def delete_enquiry(eid: str, staff=Depends(require_permission("enquiries.delete"))):
     from server import db
     await db.enquiries.delete_one({"_id": ObjectId(eid)})
     return {"ok": True}

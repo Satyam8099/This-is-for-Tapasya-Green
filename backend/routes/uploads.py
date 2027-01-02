@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Response, UploadFile
 
-from auth import require_staff
+from auth import require_permission
 from storage import APP_NAME, delete_object, get_object, put_object
 
 router = APIRouter()
@@ -50,7 +50,7 @@ def _serialize_file(doc: dict) -> dict:
 async def upload_file(
     file: UploadFile = File(...),
     folder: str = Form("products"),
-    staff=Depends(require_staff),
+    staff=Depends(require_permission("media.upload")),
 ):
     from server import db
 
@@ -107,7 +107,7 @@ async def list_uploads(
     kind: str | None = Query(None, description="image | pdf | document"),
     folder: str | None = Query(None),
     limit: int = Query(200, ge=1, le=500),
-    staff=Depends(require_staff),
+    staff=Depends(require_permission("media.view")),
 ):
     from server import db
 
@@ -126,7 +126,7 @@ async def list_uploads(
 
 
 @router.delete("/admin/uploads/{file_id}", tags=["admin"])
-async def delete_upload(file_id: str, staff=Depends(require_staff)):
+async def delete_upload(file_id: str, staff=Depends(require_permission("media.delete"))):
     from server import db
 
     record = await db.files.find_one({"id": file_id, "is_deleted": False})

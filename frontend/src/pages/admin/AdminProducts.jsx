@@ -1,6 +1,8 @@
+import { useAuth } from "@/contexts/AuthContext";
 import ResourceManager from "./ResourceManager";
 
 export default function AdminProducts() {
+  const { hasPermission } = useAuth();
   return (
     <ResourceManager
       title="Products"
@@ -10,6 +12,10 @@ export default function AdminProducts() {
       testidPrefix="products"
       labelKey="name"
       uploadFolder="products"
+      canCreate={hasPermission("products.create")}
+      canEdit={hasPermission("products.edit")}
+      canDelete={hasPermission("products.delete")}
+      canUpload={hasPermission("media.upload")}
       fields={[
         { name: "slug", label: "Slug" },
         { name: "category", label: "Category", type: "select", options: ["granulating", "drying", "milling", "blending", "material-handling", "cleaning"] },

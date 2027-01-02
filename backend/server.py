@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 
 from auth import hash_password, verify_password
 from routes.users import router as users_router
+from routes.roles import router as roles_router
 from routes.enquiries import router as enquiries_router
 from routes.content import router as content_router
 from routes.uploads import router as uploads_router
@@ -40,6 +41,7 @@ async def root():
 
 
 api_router.include_router(users_router)
+api_router.include_router(roles_router)
 api_router.include_router(enquiries_router)
 api_router.include_router(content_router)
 api_router.include_router(uploads_router)
@@ -66,6 +68,7 @@ async def on_startup():
     # Indexes
     try:
         await db.users.create_index("email", unique=True)
+        await db.roles.create_index("key", unique=True)
         await db.enquiries.create_index([("created_at", -1)])
         await db.products.create_index("slug", unique=True)
         await db.categories.create_index("slug", unique=True)
